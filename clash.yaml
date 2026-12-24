@@ -1,0 +1,3443 @@
+# LFBIBI-DL - Clash Verge / Mihomo / FlClash
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: "芬兰+V2CROSS.COM"
+    type: vless
+    server: "6eceedt.tr2.safetunn.shop"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+  - name: "未知 VLESS-19 | free-nodes"
+    type: vless
+    server: "153.56.231.249"
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    udp: true
+    tls: true
+    servername: "b1fca7g.pl11.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ"
+      short-id: "761e084bfa7e0c78"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "9de69a52a650"
+  - name: "未知 VLESS-37 | free-nodes"
+    type: vless
+    server: "13.141.51.162"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "DE SS-52 | free-nodes"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪 德国 | DEU"
+    type: vless
+    server: "82.198.12.187"
+    port: 443
+    uuid: "bebdd83f-bcd8-45be-8aec-81fea9eb9f26"
+    udp: true
+    tls: true
+    servername: "gta6dlc.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "w4ZiG3DmgVrYACxQF1TM50DMNVlALm1lJm8-03-hiAM"
+      short-id: "4304d699c8dcbffa"
+  - name: "🇩🇪 德国 | DEU #2"
+    type: vless
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    tls: true
+    servername: "stream.study.golangwikito.cfd"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: ""
+  - name: "🇩🇪 德国 | DEU #3"
+    type: vless
+    server: "170.62.194.104"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "🇩🇪 德国 | DEU #4"
+    type: vless
+    server: "170.62.194.103"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "🇩🇪 德国 | DEU #5"
+    type: vless
+    server: "leviko-de3481.shopingggg.ir"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "🇺🇸 美国 | USA"
+    type: vmess
+    server: "38.68.134.232"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸 美国 | USA #2"
+    type: ss
+    server: "172.111.38.232"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸 美国 | USA #3"
+    type: vless
+    server: "169.197.140.157"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇸 美国 | USA #4"
+    type: vmess
+    server: "104.247.222.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸 美国 | USA #5"
+    type: vless
+    server: "137.175.6.35"
+    port: 443
+    uuid: "d83ed898-35c6-4609-b818-2b96c26e253d"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "-qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU"
+      short-id: "757dc37bbfc27a79"
+  - name: "🇦🇺[openproxylist.com] ss-AU"
+    type: ss
+    server: "158.173.18.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] ss-DE"
+    type: ss
+    server: "82.153.62.54"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇪[openproxylist.com] ss-SE"
+    type: ss
+    server: "151.247.88.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇪[openproxylist.com] ss-SE #2"
+    type: ss
+    server: "151.247.88.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇮🇱[openproxylist.com] ss-IL"
+    type: ss
+    server: "79.176.255.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] vmess"
+    type: vmess
+    server: "40.160.12.168"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇮🇪[openproxylist.com] vmess-IE"
+    type: vmess
+    server: "149.34.243.244"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇫🇷[openproxylist.com] vmess-FR"
+    type: vmess
+    server: "91.134.35.39"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇯🇵[openproxylist.com] ss-JP"
+    type: ss
+    server: "8.211.174.60"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #2"
+    type: ss
+    server: "8.216.16.102"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss"
+    type: ss
+    server: "8.216.9.217"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-33"
+    type: trojan
+    server: "trs12.bolab.net"
+    port: 443
+    password: "14bdba6dede262387ebdebaa706e1c90"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-36"
+    type: trojan
+    server: "resources.findlocaljobnetworkandbuildcommunityconnections.com"
+    port: 443
+    password: "f0eb8c92ce8946aaba856569cff1a16b"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-37"
+    type: trojan
+    server: "nl-4.tr202512.com"
+    port: 443
+    password: "M08tvzYWtUEJNtbpHp"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-39"
+    type: trojan
+    server: "trojan2.udpgw.com"
+    port: 443
+    password: "973ef350-f6a5-11ec-9274-1239d0255272"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-40"
+    type: trojan
+    server: "sg1-trojan.bonds.id"
+    port: 443
+    password: "71086710-33eb-11ed-adce-1239d0255272"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-41"
+    type: trojan
+    server: "w12.udpgw.com"
+    port: 443
+    password: "08964210-e7b8-11ec-95aa-1239d0255272"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-42"
+    type: trojan
+    server: "jp.iamnotagoodman.com"
+    port: 443
+    password: "8aab51da-6b67-4bd2-b6e6-5ab3008cf53e"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-60"
+    type: vless
+    server: "ipw.gfdv54cvghhgfhgj-njhgj64.info"
+    port: 8443
+    uuid: "96a1b724-68d2-4f4d-ab25-38ecd83577bc"
+    udp: true
+    tls: true
+    servername: "IyFpLkXk10.jOoLaJoOlA.OrG"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "IyFpLkXk10.jOoLaJoOlA.OrG"
+  - name: "@Alirewa-S1-69"
+    type: vless
+    server: "love.ns.cloudflare.com"
+    port: 443
+    uuid: "8ad6f598-cd8d-4fca-848e-05fc9be15ff3"
+    udp: true
+    tls: true
+    servername: "deicl.redstone-vex.sbs"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/sea"
+      headers:
+        Host: "deicl.redstone-vex.sbs"
+  - name: "@Alirewa-S1-71"
+    type: vless
+    server: "germany2.avrilon.us"
+    port: 443
+    uuid: "d0e2ae3e-0be7-4dcf-9abb-dcc82aabc076"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "qapartners.sec.samsung.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "rA_ItMaIiG_OUjcaTLpxOoF-OHh4WJsNUfWh7QUn_xU"
+      short-id: "0a3ff4a7"
+  - name: "@Alirewa-S1-81"
+    type: vless
+    server: "wwww.qarvian.ir"
+    port: 443
+    uuid: "153900df-5824-4b55-98c4-418c5baea523"
+    udp: true
+    tls: true
+    servername: "firefox.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net."
+  - name: "🔒 VL-WS-NONE 🏴‍☠️ NA-172.67.217.107:8880"
+    type: vless
+    server: "172.67.217.107"
+    port: 8880
+    uuid: "8e52f39a-1e22-45a7-a943-a54beb1868ab"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram-------V2rayi_net_-_-_-_-Telegram-------V2rayi_net/?ed=2048"
+      headers:
+        Host: "buyz.ribiwa9933.workers.dev.japuz.ir"
+  - name: "🏳[www.v2nodes.com] vless- #6"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "1c5c61e1-af38-4424-a445-fe0f607de15c"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/put"
+      headers:
+        Host: "ds6fb3q8fg3nh.cloudfront.net"
+  - name: "伊朗 V2CROSS.COM"
+    type: vmess
+    server: "151.242.31.105"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇵🇱 波兰 | POL"
+    type: vless
+    server: "5852aax.pl7.fernpath.top"
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    udp: true
+    tls: true
+    servername: "5852aax.pl7.fernpath.top"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8"
+      short-id: "c03a3603d7c73b68"
+  - name: "🇵🇱 波兰 | POL #2"
+    type: ss
+    server: "84.20.4.84"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] vmess-US"
+    type: vmess
+    server: "176.116.35.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇦[openproxylist.com] ss-CA"
+    type: ss
+    server: "178.93.212.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH"
+    type: ss
+    server: "79.127.184.118"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR"
+    type: ss
+    server: "23.162.152.22"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-6"
+    type: trojan
+    server: "cnamemt.ciscocdn1.live"
+    port: 443
+    password: "4d706727-996f-4427-930d-60f3bd414cf9"
+    udp: true
+    tls: true
+    servername: "c2mt.ciscocdn1.live"
+    network: ws
+    ws-opts:
+      path: "/rDCYQta83d0oPABKBhcIX"
+      headers:
+        Host: "c2mt.ciscocdn1.live"
+  - name: "@Alirewa-S1-7"
+    type: trojan
+    server: "cnamemc1.cdncisco4.co"
+    port: 443
+    password: "63779501-4c22-4a03-83d3-9f611b227e7b"
+    udp: true
+    tls: true
+    servername: "c1mc.cdncisco4.co"
+    network: ws
+    ws-opts:
+      path: "/422Kdfwzf49IxeZJa"
+      headers:
+        Host: "c1mc.cdncisco4.co"
+  - name: "@Alirewa-S1-8"
+    type: trojan
+    server: "cnamemc.ciscocdn1.live"
+    port: 443
+    password: "5de2dfab-28e4-4773-b0d3-8d43da0d9ac3"
+    udp: true
+    tls: true
+    servername: "c3mc.ciscocdn1.live"
+    network: ws
+    ws-opts:
+      path: "/ywQ9KSLI4ZBm9wOAXUaN"
+      headers:
+        Host: "c3mc.ciscocdn1.live"
+  - name: "@Alirewa-S1-12"
+    type: trojan
+    server: "hk1.sanfen001.pics"
+    port: 443
+    password: "8800c518-e68a-4441-a45c-cd67855784c8"
+    udp: true
+    tls: true
+    servername: "hk1.sanfen001.pics"
+  - name: "@Alirewa-S1-34"
+    type: trojan
+    server: "trus.moonfree.top"
+    port: 443
+    password: "4863e1b2-ec2f-4c71-b862-ce533028e57e"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-35"
+    type: trojan
+    server: "happy-mutt.rooster465.autos"
+    port: 443
+    password: "ND91608427"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-55"
+    type: vless
+    server: "lve.chick-chirik.com"
+    port: 443
+    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "lv-forward-test.chick-chirik.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI"
+      short-id: "14cb261561314187"
+  - name: "@Alirewa-S1-65"
+    type: vless
+    server: "static.lotussec.com"
+    port: 443
+    uuid: "14b48651-3738-4926-bc09-4c04e87ff80b"
+    udp: true
+    tls: true
+    servername: "static.lotussec.com"
+    client-fingerprint: "firefox"
+    alpn: ["h2"]
+  - name: "@Alirewa-S1-70"
+    type: vless
+    server: "qq.utiltools.ru"
+    port: 443
+    uuid: "eb78e1f0-d921-4ca9-a889-261fcc5a0547"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "qq.utiltools.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI"
+      short-id: ""
+  - name: "@Alirewa-S1-85"
+    type: vless
+    server: "ipfaast5.kingmna.com"
+    port: 443
+    uuid: "3921ead0-84a9-4ea6-8e1c-e15510bd67e5"
+    udp: true
+    tls: true
+    servername: "office.net"
+    client-fingerprint: "chrome"
+  - name: "@Alirewa-S1-96"
+    type: vless
+    server: "52ca57t.fi25.corvelin.icu"
+    port: 443
+    uuid: "2fd63417-41cd-49a4-837f-19b897ac218f"
+    udp: true
+    tls: true
+    servername: "52ca57t.fi25.corvelin.icu"
+    reality-opts:
+      public-key: "5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4"
+      short-id: "145200d3c7a89bb8"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #3"
+    type: vless
+    server: "sc-thenetherlands1.09vpn.com"
+    port: 80
+    uuid: "40cc9b52-25b8-4cd5-8b45-715ae26e6baf"
+    udp: true
+  - name: "🇸🇦[www.v2nodes.com] vless-SA-1..."
+    type: vless
+    server: "81.208.170.142"
+    port: 1500
+    uuid: "e332f028-d343-5b44-8016-b3130f39e133"
+    udp: true
+    tls: true
+    servername: "www.ebay.com"
+    client-fingerprint: "chrome"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🏳[openproxylist.com] ss #2"
+    type: ss
+    server: "178.93.212.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-59"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "338764e6-0e53-4d51-8057-80ce8d49a963"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+  - name: "@Alirewa-S1-62"
+    type: vless
+    server: "aule.manwe.ir"
+    port: 443
+    uuid: "924bc126-2f7b-4111-ba37-28384a253857"
+    udp: true
+    tls: true
+    servername: "Varda.Manwe.ir"
+    client-fingerprint: "randomized"
+  - name: "@Alirewa-S1-67"
+    type: vless
+    server: "tgfree.rush-server.com"
+    port: 443
+    uuid: "ebd1c0d6-7ff4-4b9f-8692-237517a27a64"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anyfile2file.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0"
+      short-id: "64c1fe36c7846400"
+  - name: "@Alirewa-S1-80"
+    type: vless
+    server: "wwww.qarvian.ir"
+    port: 443
+    uuid: "d1cafeeb-2861-4d1e-a462-38f16442f5b2"
+    udp: true
+    tls: true
+    servername: "google.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_i.global.ssl.fastly.net."
+  - name: "@Alirewa-S1-84"
+    type: vless
+    server: "render.com"
+    port: 443
+    uuid: "e328b4a8-ccb7-49f0-a471-f0bd0502c04d"
+    udp: true
+    tls: true
+    servername: "us-cdn.nexavps.com.tr"
+    client-fingerprint: "chrome"
+  - name: "🇱🇹[www.v2nodes.com] vless-LT-1..."
+    type: vless
+    server: "app.streamru19.net"
+    port: 443
+    uuid: "72bbc413-5e5a-4ccc-900e-6be220b0de03"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "app.streamru19.net"
+    client-fingerprint: "firefox"
+  - name: "德国+V2CROSS.COM"
+    type: vless
+    server: "212.2.39.52"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "FR VLESS-12 | free-nodes"
+    type: vless
+    server: "us-tube-01.kolhoz.fuck-rkn.xyz"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "crops-video.download"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+  - name: "DE VLESS-14 | free-nodes"
+    type: vless
+    server: "vde.b.qaz.it.com"
+    port: 9543
+    uuid: "a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "storage.yandexcloud.net"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
+  - name: "🇵🇱 波兰 | POL #3"
+    type: vless
+    server: "31.77.56.142"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    servername: "pl1.relayhub.icu"
+    client-fingerprint: "firefox"
+  - name: "🇺🇸[openproxylist.com] ss-US"
+    type: ss
+    server: "158.173.4.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-58"
+    type: vless
+    server: "dn2.pconnectq.ir"
+    port: 443
+    uuid: "9cb18d5e-69e9-4338-9338-de7d523ba4de"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.tencent.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "hiwmkUU64-16Xlxtp8WrbmG6y4j1_RGr09GGXmYbPw4"
+      short-id: "012e1adb09710097"
+  - name: "@Alirewa-S1-90"
+    type: vless
+    server: "sawyers-debrief.sports-streams.org"
+    port: 443
+    uuid: "6075a465-3bbf-4b05-9cbc-e5af884bc4ea"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
+    type: vless
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇱🇰[openproxylist.com] ss-LK"
+    type: ss
+    server: "95.134.118.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG #1"
+    type: vless
+    server: "www.getlucky.com"
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram🇨🇳 @WangCai2fp=chromesecurity=tls"
+      headers:
+        Host: "vp60.cc.cd"
+  - name: "🇪🇪[www.v2nodes.com] vless-EE-1..."
+    type: vless
+    server: "daa92e0e9a3f276b529e6a07.excloud.fun"
+    port: 25012
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    udp: true
+    tls: true
+    servername: "daa92e0e9a3f276b529e6a07.excloud.fun"
+    client-fingerprint: "chrome"
+    alpn: ["h2"]
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1..."
+    type: vless
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    udp: true
+    flow: "xtls-rprx-vision-udp443-udp443"
+    tls: true
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+  - name: "@Alirewa-S1-44"
+    type: vless
+    server: "redirect.w0lf-gold.ir"
+    port: 443
+    uuid: "ce0df140-3b5b-4b48-8468-3689044af797"
+    udp: true
+    tls: true
+    servername: "russia.com"
+    client-fingerprint: "chrome"
+    alpn: ["h2"]
+    reality-opts:
+      public-key: "LoNYZgZ6WvqA2qkrVwkz4RHWnjoFTzw4h59F0GeAqh0"
+      short-id: "05a6d4aa5e314637"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "djshdgduuxdhgsgstXxCxshcV"
+  - name: "@Alirewa-S1-9"
+    type: trojan
+    server: "fi.zhabulik.ru"
+    port: 443
+    password: "WFer-5gN21nfHbVB2N8s71Z74EPUfzVj"
+    udp: true
+    tls: true
+    servername: "fi.zhabulik.ru"
+    client-fingerprint: "firefox"
+    alpn: ["h2", "http/1.1"]
+  - name: "@Alirewa-S1-10"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    udp: true
+    tls: true
+    servername: "logical-kodiak.otter826.click"
+  - name: "@Alirewa-S1-88"
+    type: vless
+    server: "2cdc04635bd73d472cdc04635bd73d472cdc04635bd73d47.poeq.ir"
+    port: 8080
+    uuid: "f22caf15-29f0-48d6-8e2e-f46bec47f682"
+    udp: true
+    tls: true
+    servername: "aparat.com"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA"
+      short-id: "4cc7250e6e133f94"
+  - name: "🇪🇪[openproxylist.com] ss-EE"
+    type: ss
+    server: "158.173.197.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
+    type: vless
+    server: "188.114.99.119"
+    port: 443
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    udp: true
+    tls: true
+    servername: "73FF2b24.BpB-panEl-B1q.PAgeS.dEV"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/M7OU55KeTRvP46UJ?ed=2560"
+      headers:
+        Host: "73fF2B24.BPb-paneL-b1Q.PagEs.DEV"
+  - name: "@Alirewa-S1-92"
+    type: vless
+    server: "shop.gelatocafe.ir"
+    port: 2053
+    uuid: "dc576eee-2bf5-4c4a-8565-c637681d0bf5"
+    udp: true
+    tls: true
+    servername: "aws-us-west-2.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8YZDVpEt6vTCxOHV5VrgeqeBgYQoYHuiXRwdxPLC-Xo"
+      short-id: "a519fe1a"
+  - name: "🇩🇪DE_9|1.9MB/s"
+    type: vmess
+    server: "64.204.147.197"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
+    type: vless
+    server: "188.114.98.18"
+    port: 443
+    uuid: "dffd0356-baca-4802-98da-733bdb4a010e"
+    udp: true
+    tls: true
+    servername: "afjdh053dda.72386902d6.workers.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "afjdh053dda.72386902d6.workers.dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.255:443"
+    type: vless
+    server: "188.114.98.255"
+    port: 443
+    uuid: "fbc0ecd4-9fd3-4533-8df7-33d29493ff65"
+    udp: true
+    tls: true
+    servername: "mwa100100m.a2c6ec2a96.workers.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "mwa100100m.a2c6ec2a96.workers.dev"
+  - name: "@Alirewa-S1-100"
+    type: vless
+    server: "xjg4zfya30.nextcloud.slowcozy.app"
+    port: 443
+    uuid: "1faf34a0-4182-73c4-9db7-545d5ed49723"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "usw.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ"
+      short-id: "3c49"
+  - name: "@Alirewa-S1-87"
+    type: vless
+    server: "inch.crossnet.ir"
+    port: 443
+    uuid: "0715d43a-cead-ee8a-6b5e-e9a3541e2645"
+    udp: true
+    tls: true
+    servername: "dsu74qvl1a52h.cloudfront.net"
+    client-fingerprint: "chrome"
+    alpn: ["h3", "h2"]
+    network: ws
+    ws-opts:
+      path: "/v2ray-my-custom-path-999"
+      headers:
+        Host: "dsu74qvl1a52h.cloudfront.net"
+  - name: "@Alirewa-S1-91"
+    type: vless
+    server: "lfk45ky1.zibayeman.com"
+    port: 8443
+    uuid: "75689fde-9424-4005-aece-5718bb202b8a"
+    udp: true
+    tls: true
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
+  - name: "🇫🇷 法国 01"
+    type: ss
+    server: "167.17.64.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇦🇹 奥地利 02"
+    type: ss
+    server: "152.53.1.57"
+    port: 8388
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "@Alirewa-S1-86"
+    type: vless
+    server: "vip.black-tuunel.shop"
+    port: 443
+    uuid: "b37f0ada-79ea-4bf6-9bfd-858e8ff7e6c4"
+    udp: true
+    tls: true
+    servername: "vip.black-tuunel.shop"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Black-tunnel"
+      headers:
+        Host: "vip.black-tuunel.shop"
+  - name: "@Alirewa-S1-98"
+    type: vless
+    server: "api2.safebridge.ir"
+    port: 8443
+    uuid: "9955847f-fa71-4179-8123-1a30c275f51a"
+    udp: true
+    tls: true
+    servername: "uk.safebridge.ir"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "uk.safebridge.ir"
+  - name: "@Alirewa-S1-99"
+    type: vless
+    server: "ir10.mobileemdad.top"
+    port: 443
+    uuid: "c1a633cd-c888-41af-9d0d-bec19d040fbc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "play.google.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ"
+      short-id: "f88610dd"
+  - name: "🇲🇽 墨西哥 | MEX 3"
+    type: vmess
+    server: "151.242.20.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "@Alirewa-S1-75"
+    type: vless
+    server: "de166.mech-pro.online"
+    port: 443
+    uuid: "976f82d9-0e6b-40ed-9c09-cafd06c4bc98"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de166.mech-pro.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI"
+      short-id: "16e0f049"
+  - name: "@Alirewa-S1-97"
+    type: vless
+    server: "tr.zweshop.ir"
+    port: 443
+    uuid: "7cf8e1e5-6124-4953-bafb-75832b40abc0"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A"
+      short-id: "e254ee3a57dfab7d"
+  - name: "@Alirewa-S1-93"
+    type: vless
+    server: "a58n97qm.newdomain.pro"
+    port: 443
+    uuid: "b432a23a-acff-425c-bf69-70480cd6ed09"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "noda2.worldfly.io"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8"
+      short-id: "24bdc58c105351b9"
+  - name: "@Alirewa-S1-95"
+    type: vless
+    server: "3635cct.nl20.h1clayd.shop"
+    port: 443
+    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "3635cct.nl20.h1clayd.shop"
+    reality-opts:
+      public-key: "3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c"
+      short-id: "ba451acdec853fb8"
+  - name: "@Alirewa-S1-94"
+    type: vless
+    server: "www.wjzhx.com"
+    port: 443
+    uuid: "bf9cb7b9-48d8-480a-b391-17b324565b53"
+    udp: true
+    tls: true
+    servername: "www.wjzhx.com"
+    client-fingerprint: "firefox"
+  - name: "@Alirewa-S1-83"
+    type: vless
+    server: "tg.riotvpn.eu"
+    port: 443
+    uuid: "a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a"
+    udp: true
+    tls: true
+    servername: "ads.x5.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
+      short-id: "2f49bccf11150ef2"
+  - name: "@Alirewa-S1-89"
+    type: vless
+    server: "54a2930ba989.salzivo.ir"
+    port: 443
+    uuid: "73b6b7ac-e4e7-46c2-9361-6b0dd108ce1b"
+    udp: true
+    tls: true
+    servername: "office.net"
+    client-fingerprint: "chrome"
+  - name: "@Alirewa-S1-82"
+    type: vless
+    server: "wwww.qarvian.ir"
+    port: 443
+    uuid: "780aa2f6-1a02-4fa2-bcd0-fa7d469bdff7"
+    udp: true
+    tls: true
+    servername: "cdn.akamai.steamstatic.com"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
+  - name: "新西兰+V2CROSS.COM"
+    type: vless
+    server: "202.50.253.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "伊朗+V2CROSS.COM"
+    type: vless
+    server: "5.161.18.186"
+    port: 443
+    uuid: "3c86ce8d-764e-4268-8271-2b6315919a4c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ya.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M"
+      short-id: "82ac653a007b1ae8"
+  - name: "爱沙尼亚+V2CROSS.COM"
+    type: vless
+    server: "196.196.148.227"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "美国"
+    type: vmess
+    server: "40.27.216.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "美国+V2CROSS.COM"
+    type: vless
+    server: "170.62.194.102"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "美国+V2CROSS.COM #2"
+    type: vless
+    server: "170.62.194.101"
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "anytype.io"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
+      short-id: "eb3f70d5c2adb308"
+  - name: "未知 SS-01 | free-nodes"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "FR VLESS-03 | free-nodes"
+    type: vless
+    server: "104.224.47.81"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+  - name: "未知 SS-04 | free-nodes"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "未知 SS-05 | free-nodes"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "未知 SS-06 | free-nodes"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "未知 SS-07 | free-nodes"
+    type: ss
+    server: "202.50.253.90"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "GB TROJAN-08 | free-nodes"
+    type: trojan
+    server: "159.194.246.98"
+    port: 2095
+    password: "5GLNLmNZFM"
+    udp: true
+    tls: true
+    servername: "159.194.246.98"
+    client-fingerprint: "chrome"
+  - name: "DE VLESS-09 | free-nodes"
+    type: vless
+    server: "3e043ex.de40.hopnode.icu"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    servername: "3e043ex.de40.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk"
+      short-id: "8c69d2534718cd95"
+  - name: "未知 VLESS-10 | free-nodes"
+    type: vless
+    server: "177.3.209.36"
+    port: 443
+    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
+    udp: true
+    tls: true
+    servername: "se3.mmgse.dynv6.net"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/ws-direct-se3"
+      headers:
+        Host: "se3.mmgse.dynv6.net"
+  - name: "未知 VLESS-11 | free-nodes"
+    type: vless
+    server: "153.56.231.190"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "3312eax.fi20.nodegate.club"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc"
+      short-id: "cb695ffa6f1d4924"
+  - name: "未知 VLESS-13 | free-nodes"
+    type: vless
+    server: "196.196.149.13"
+    port: 25661
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "drive-spain.peregrine-sub.net"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4"
+      short-id: "515609a16c7e755d"
+  - name: "FR VLESS-15 | free-nodes"
+    type: vless
+    server: "46.8.220.11"
+    port: 443
+    uuid: "ca416814-a49f-4994-8558-b0475df6b217"
+    udp: true
+    tls: true
+    servername: "tvsportslive.fr"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q"
+      short-id: "4a6efd81"
+  - name: "未知 VLESS-18 | free-nodes"
+    type: vless
+    server: "196.242.10.64"
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    udp: true
+    tls: true
+    servername: "00a70eg.il1.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI"
+      short-id: "93dc5bd3c245edc3"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "6b8f273de0a8"
+  - name: "未知 VLESS-20 | free-nodes"
+    type: vless
+    server: "89.40.1.66"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "4f008dg.pl9.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo"
+      short-id: "5a315c38f545398e"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "c93d46252fef"
+  - name: "未知 VLESS-21 | free-nodes"
+    type: vless
+    server: "94.228.222.89"
+    port: 443
+    uuid: "792adb6f-cf3d-0001-92a7-018295ec24e6"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "key-master-saver.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
+  - name: "未知 VLESS-22 | free-nodes"
+    type: vless
+    server: "196.240.4.22"
+    port: 443
+    uuid: "4c922a45-0f84-449e-8bc9-99d9e2b7cf06"
+    udp: true
+    tls: true
+    servername: "4c922a45.ferrin.uk"
+    client-fingerprint: "firefox"
+    alpn: ["h2"]
+  - name: "DE VLESS-23 | free-nodes"
+    type: vless
+    server: "92.243.74.21"
+    port: 443
+    uuid: "b4887bab-f981-43d3-8d74-43390cc7bc10"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "gm2.omgcloud.ru"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw"
+      short-id: ""
+  - name: "FR TROJAN-24 | free-nodes"
+    type: trojan
+    server: "159.194.246.98"
+    port: 2083
+    password: "5GLNLmNZFM"
+    udp: true
+    tls: true
+    servername: "159.194.246.98"
+    client-fingerprint: "chrome"
+  - name: "RU VLESS-26 | free-nodes"
+    type: vless
+    server: "48.102.213.255"
+    port: 443
+    uuid: "9a14a0b0-fe92-4d5e-aeb6-2367c8440207"
+    udp: true
+    tls: true
+    servername: "ru1.meowcat.me"
+    client-fingerprint: "chrome"
+    alpn: ["h2"]
+  - name: "JP VLESS-27 | free-nodes"
+    type: vless
+    server: "104.18.32.1"
+    port: 443
+    uuid: "80594c83-d684-48e5-a5fc-ee08fcba622c"
+    udp: true
+    tls: true
+    servername: "vless.kingdudu.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless-cf-ws"
+      headers:
+        Host: "vless.kingdudu.top"
+  - name: "TW TROJAN-29 | free-nodes"
+    type: trojan
+    server: "zephyr-tw2.bpca2026.top"
+    port: 443
+    password: "2c366360-0333-4738-9423-6d5b378e3594"
+    udp: true
+    tls: true
+    servername: "zephyr-tw2.bpca2026.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "zephyr-tw2.bpca2026.top"
+  - name: "US VLESS-31 | free-nodes"
+    type: vless
+    server: "164.5.225.118"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "16b245t.us15.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc"
+      short-id: "3cf39a81d92c6ad4"
+  - name: "未知 VLESS-32 | free-nodes"
+    type: vless
+    server: "164.5.225.125"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "US VLESS-33 | free-nodes"
+    type: vless
+    server: "164.5.225.119"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "16b245t.us15.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc"
+      short-id: "3cf39a81d92c6ad4"
+  - name: "未知 VLESS-34 | free-nodes"
+    type: vless
+    server: "fin1.nfnpx.online"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fin1.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
+      short-id: "c47eebaddf019503"
+  - name: "RU VLESS-35 | free-nodes"
+    type: vless
+    server: "176.108.249.56"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "user-ru24.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
+  - name: "US VLESS-36 | free-nodes"
+    type: vless
+    server: "g.ferdolans.loc.cc"
+    port: 80
+    uuid: "0d61c3c3-580b-4c3d-9a87-e8ba1f463b90"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ferdolans7"
+      headers:
+        Host: "ferdolans7.gcorecdn.com"
+  - name: "未知 VLESS-41 | free-nodes"
+    type: vless
+    server: "nl2.nfnpx.online"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "nl2.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I"
+      short-id: "76fcb5564b425e62"
+  - name: "未知 VLESS-44 | free-nodes"
+    type: vless
+    server: "media-pl2.starmy.store"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "pl2.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
+      short-id: "c47eebaddf019503"
+  - name: "RU VLESS-45 | free-nodes"
+    type: vless
+    server: "5k7bjl.edge-assets.ru"
+    port: 443
+    uuid: "9f0831c9-913f-42b4-aa6b-fe0cd728a152"
+    udp: true
+    tls: true
+    servername: "5k7bjl.edge-assets.ru"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+  - name: "未知 VLESS-46 | free-nodes"
+    type: vless
+    server: "188.190.23.120"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    servername: "6484e3g.ch3.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI"
+      short-id: "f385d1e19e771e35"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "fbc9077ac9ef"
+  - name: "DE SS-48 | free-nodes"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "DE SS-51 | free-nodes"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "DE SS-53 | free-nodes"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "DE SS-54 | free-nodes"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "US VLESS-57 | free-nodes"
+    type: vless
+    server: "104.160.44.254"
+    port: 443
+    uuid: "0a3432cd-74b8-413a-896d-f51492b030bc"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "portal.citygrainla.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE"
+      short-id: "051f20c2344a2dfd"
+  - name: "US VLESS-58 | free-nodes"
+    type: vless
+    server: "107.172.214.195"
+    port: 443
+    uuid: "2af77824-f83d-4f50-9dd0-560bb6e7cd45"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "academy.nvidia.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo"
+      short-id: ""
+  - name: "HK VLESS-59 | free-nodes"
+    type: vless
+    server: "152.175.6.229"
+    port: 31884
+    uuid: "e9a8144e-5237-488a-afb1-9ca3d8d54c80"
+    udp: true
+    tls: true
+    servername: "hk010.zestapp778.com"
+    client-fingerprint: "chrome"
+  - name: "US VLESS-60 | free-nodes"
+    type: vless
+    server: "swedenafteraventura.space"
+    port: 443
+    uuid: "50a87e21-f0e2-4b53-a787-91adfe748f63"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "swedenafteraventura.space"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY"
+      short-id: ""
+  - name: "SG VLESS-61 | free-nodes"
+    type: vless
+    server: "43.163.112.174"
+    port: 443
+    uuid: "0dedd47d-47b9-4ed1-9c9f-cbeecad57a68"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg"
+      short-id: "0123456789abcdef"
+  - name: "BV_31"
+    type: vless
+    server: "ee1.relayhub.icu"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    servername: "ee1.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+  - name: "🇦🇱 AL_30"
+    type: vless
+    server: "151.123.187.190"
+    port: 443
+    uuid: "507138da-7e9c-45e5-b72c-2afacab290a5"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "al02.importmsk.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ"
+      short-id: ""
+  - name: "🇨🇦 加拿大 | CAN"
+    type: vless
+    server: "178.93.212.214"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇩🇪 德国 | DEU #6"
+    type: vmess
+    server: "82.153.62.180"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇩🇪 德国 | DEU #7"
+    type: ss
+    server: "54.195.146.215"
+    port: 443
+    password: "zaxlN1r9M2C7orMlk2IMYXBsDmhA7wD5z3SGSTMvO70="
+    cipher: "2022-blake3-chacha20-poly1305"
+    udp: true
+  - name: "🇩🇪 德国 | DEU #8"
+    type: vmess
+    server: "57.131.151.126"
+    port: 4443
+    uuid: "34542a7b-a4a1-424b-a201-f1a442ebb903"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇩🇪 德国 | DEU #9"
+    type: ss
+    server: "82.153.62.99"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪 德国 | DEU #10"
+    type: vless
+    server: "fi2.relayhub.icu"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    servername: "fi2.relayhub.icu"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+  - name: "🇩🇪 德国 | DEU #11"
+    type: vless
+    server: "45.89.107.189"
+    port: 8444
+    uuid: "559d806f-8143-441f-b785-ae61898ce88b"
+    udp: true
+    tls: true
+    servername: "fi-233-d49w.tunel-to-russia.site"
+    client-fingerprint: "firefox"
+    alpn: ["h2", "http/1.1"]
+  - name: "🇩🇪 德国 | DEU #12"
+    type: ss
+    server: "108.129.85.38"
+    port: 443
+    password: "Ox0HdAq19TfZ/1hQnclFSTgdhtx96ymweZRlx08PvVE="
+    cipher: "2022-blake3-chacha20-poly1305"
+    udp: true
+  - name: "🇩🇪 德国 | DEU #13"
+    type: vless
+    server: "fi1.relaysurf.icu"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    servername: "fi1.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+  - name: "🇩🇪 德国 | DEU #14"
+    type: ss
+    server: "5.222.151.52"
+    port: 2066
+    password: "ZqhAFsYph4sdeGg-HlbVrA"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇩🇪 德国 | DEU #15"
+    type: vless
+    server: "31.58.191.140"
+    port: 8443
+    uuid: "ddba5bcc-f901-4188-bdb1-a1e725463763"
+    udp: true
+    tls: true
+    servername: "aws.amazon.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc"
+      short-id: "75add29ad308a69f"
+  - name: "🇫🇷 法国 | FRA"
+    type: vless
+    server: "vpnosiris-id-2.avngshop.ir"
+    port: 443
+    uuid: "9008de31-e247-6e77-b540-0adbcffcc3a4"
+    udp: true
+    tls: true
+    servername: "office.net"
+    client-fingerprint: "chrome"
+    alpn: ["h2"]
+  - name: "🇬🇧 英国 | GBR"
+    type: vless
+    server: "ipviip.kingmna.com"
+    port: 443
+    uuid: "802a12fe-44f6-450e-91db-c1c796d6550e"
+    udp: true
+    tls: true
+    servername: "englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir"
+    client-fingerprint: "chrome"
+  - name: "🇭🇰 香港 | HKG"
+    type: ss
+    server: "hiking.vaelor.world"
+    port: 35556
+    password: "d14d034b-7f14-4050-84a5-6781e0852f50"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA"
+    type: vless
+    server: "202.50.253.70"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇹 意大利 | ITA #2"
+    type: vmess
+    server: "202.50.253.96"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇮🇹 意大利 | ITA #3"
+    type: vmess
+    server: "202.50.253.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇯🇵 日本 | JPN"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    udp: true
+    tls: true
+    servername: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "🇰🇷 韩国 | KOR"
+    type: ss
+    server: "52.79.221.119"
+    port: 8443
+    password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD"
+    type: vmess
+    server: "217.217.212.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇳🇱 荷兰 | NLD #2"
+    type: vless
+    server: "b668cag.nl26.kettlemoor.icu"
+    port: 443
+    uuid: "db454a20-48b6-4003-8d7a-9990507a23ec"
+    udp: true
+    tls: true
+    servername: "b668cag.nl26.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "8H28co0SYxzVaS-mCGXF0MsNUWktak0b3LV5E9XsmD8"
+      short-id: "171b9d812e93e16a"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇵🇹 葡萄牙 | PRT"
+    type: vless
+    server: "5.42.96.196"
+    port: 18443
+    uuid: "129a2b07-4539-03ec-82f9-458aed4969a3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "ru1.rupanel.top"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "rIdNHXmSPNmJTmtQnY5TwaQL2IcJgqD5z-VSWTDFBHo"
+      short-id: "ba72496a1e23e1bc"
+  - name: "🇷🇺 俄罗斯 | RUS"
+    type: vless
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "🇷🇺 俄罗斯 | RUS #2"
+    type: vless
+    server: "37.252.21.44"
+    port: 2090
+    uuid: "a69b4ea1-0f62-432d-865f-71c39784a122"
+    udp: true
+    tls: true
+    servername: "ads.x5.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "XspCqymBrN7edgPhJFKivW-bnPFmlbCO5CXCP4leKGo"
+      short-id: "927507c052769eee"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇸🇪 瑞典 | SWE"
+    type: vless
+    server: "vpnosiris-id-3.avngshop.ir"
+    port: 443
+    uuid: "9008de31-e247-6e77-b540-0adbcffcc3a4"
+    udp: true
+    tls: true
+    servername: "office.net"
+    client-fingerprint: "chrome"
+    alpn: ["h2"]
+  - name: "🇸🇪 瑞典 | SWE #2"
+    type: vless
+    server: "153.56.231.178"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "🇸🇬 新加坡 | SGP"
+    type: ss
+    server: "13.228.168.206"
+    port: 8443
+    password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇺🇸 美国 | USA #6"
+    type: vless
+    server: "8e279fd9ff57fa42.kumolink.cc"
+    port: 42898
+    uuid: "efd7c602-fe51-4737-b4e9-add56b46fe1b"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.openssl.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7agu74QHAinAtBqMsiG9wQcOQc28sbUv6dzH-YIBZWM"
+      short-id: "c196d567d720d4de"
+  - name: "🇺🇸 美国 | USA #7"
+    type: vmess
+    server: "172.111.38.232"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸 美国 | USA #8"
+    type: vless
+    server: "188.114.99.137"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "edge"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+  - name: "🇺🇸 美国 | USA #9"
+    type: vless
+    server: "us1.relaysurf.icu"
+    port: 8443
+    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
+    udp: true
+    tls: true
+    servername: "us1.relaysurf.icu"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+  - name: "🇺🇸 美国 | USA #10"
+    type: vless
+    server: "cbf655af55ce6dbd.kumolink.cc"
+    port: 42898
+    uuid: "efd7c602-fe51-4737-b4e9-add56b46fe1b"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.openssl.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7agu74QHAinAtBqMsiG9wQcOQc28sbUv6dzH-YIBZWM"
+      short-id: "c196d567d720d4de"
+  - name: "🇺🇸 美国 | USA #11"
+    type: vless
+    server: "eu02.123450908.xyz"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "🇺🇸 美国 | USA #12"
+    type: vless
+    server: "4857657b4f571fc9.kumolink.cc"
+    port: 23885
+    uuid: "efd7c602-fe51-4737-b4e9-add56b46fe1b"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cpp.edu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "-1xaIKt-Hnu3nMqfaXbAljO0gKgt9SzZkQ73wNQh2wA"
+      short-id: "60575f9fa7df7237"
+  - name: "🇺🇸[openproxylist.com] ss-US #2"
+    type: ss
+    server: "176.116.32.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇽[openproxylist.com] ss-MX"
+    type: ss
+    server: "178.93.231.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] vmess-DE"
+    type: vmess
+    server: "64.204.147.71"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] ss-US #3"
+    type: ss
+    server: "216.122.186.45"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #4"
+    type: ss
+    server: "67.220.74.31"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #5"
+    type: ss
+    server: "38.99.82.25"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇽[openproxylist.com] ss-MX #2"
+    type: ss
+    server: "151.242.20.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇪[openproxylist.com] ss-SE #3"
+    type: ss
+    server: "151.247.88.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪[openproxylist.com] ss-DE #2"
+    type: ss
+    server: "64.204.147.135"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #3"
+    type: ss
+    server: "64.204.147.180"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇽[openproxylist.com] vmess-MX"
+    type: vmess
+    server: "151.242.20.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇩🇪[openproxylist.com] ss-DE #3"
+    type: ss
+    server: "64.204.147.81"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇪🇸[openproxylist.com] ss-ES"
+    type: ss
+    server: "93.177.115.72"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #2"
+    type: ss
+    server: "82.153.233.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇪🇸[openproxylist.com] ss-ES #2"
+    type: ss
+    server: "93.177.115.99"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #3"
+    type: ss
+    server: "82.153.233.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #4"
+    type: ss
+    server: "93.177.115.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #4"
+    type: ss
+    server: "186.190.215.25"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #2"
+    type: ss
+    server: "178.93.212.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #5"
+    type: ss
+    server: "151.241.36.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #5"
+    type: ss
+    server: "178.94.213.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #6"
+    type: ss
+    server: "82.153.233.81"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇳🇱[openproxylist.com] ss-NL"
+    type: ss
+    server: "217.217.212.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #6"
+    type: ss
+    server: "158.173.134.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #2"
+    type: ss
+    server: "167.17.64.87"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #7"
+    type: ss
+    server: "186.190.215.171"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇩[openproxylist.com] ss-MD"
+    type: ss
+    server: "158.173.196.82"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #3"
+    type: ss
+    server: "178.92.58.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇬[openproxylist.com] ss-SG"
+    type: ss
+    server: "158.173.142.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #3"
+    type: ss
+    server: "178.93.212.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB"
+    type: ss
+    server: "172.99.190.13"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #2"
+    type: ss
+    server: "149.7.16.30"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #7"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇪🇸[openproxylist.com] ss-ES #3"
+    type: ss
+    server: "93.177.115.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #3"
+    type: ss
+    server: "172.99.190.149"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #8"
+    type: ss
+    server: "38.109.228.162"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇮🇸[openproxylist.com] ss-IS"
+    type: ss
+    server: "158.173.199.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #4"
+    type: ss
+    server: "149.7.16.66"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #4"
+    type: ss
+    server: "38.109.228.144"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #5"
+    type: ss
+    server: "38.109.228.210"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #4"
+    type: ss
+    server: "178.93.212.198"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #8"
+    type: ss
+    server: "186.190.215.60"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #9"
+    type: ss
+    server: "186.190.215.177"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇮🇹[openproxylist.com] ss-IT"
+    type: ss
+    server: "202.50.253.101"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #5"
+    type: ss
+    server: "178.93.212.117"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇮🇹[openproxylist.com] ss-IT #2"
+    type: ss
+    server: "202.50.253.119"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #6"
+    type: ss
+    server: "178.93.212.153"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇦[openproxylist.com] ss-CA #7"
+    type: ss
+    server: "178.93.212.72"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #9"
+    type: ss
+    server: "185.231.233.146"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇳🇱[openproxylist.com] ss-NL #2"
+    type: ss
+    server: "89.222.112.197"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇪🇸[openproxylist.com] ss-ES #4"
+    type: ss
+    server: "93.177.115.81"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇧🇪[openproxylist.com] ss-BE"
+    type: ss
+    server: "188.191.111.29"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #2"
+    type: vmess
+    server: "38.64.138.84"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🏳[openproxylist.com] ss #10"
+    type: ss
+    server: "172.99.190.64"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] vmess #2"
+    type: vmess
+    server: "38.91.101.201"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🏳[openproxylist.com] vmess #3"
+    type: vmess
+    server: "173.208.207.210"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #3"
+    type: vmess
+    server: "172.252.128.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #4"
+    type: vmess
+    server: "38.22.17.16"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #5"
+    type: vmess
+    server: "38.91.107.11"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #6"
+    type: vmess
+    server: "162.251.60.11"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🏳[openproxylist.com] vmess #4"
+    type: vmess
+    server: "216.152.155.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #7"
+    type: vmess
+    server: "172.111.36.149"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🏳[openproxylist.com] vmess #5"
+    type: vmess
+    server: "66.163.114.233"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] vmess-US #8"
+    type: vmess
+    server: "38.86.135.159"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇳🇱[openproxylist.com] vmess-NL"
+    type: vmess
+    server: "89.222.112.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇬🇧[openproxylist.com] vmess-GB"
+    type: vmess
+    server: "38.114.120.212"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #5"
+    type: ss
+    server: "38.114.120.191"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] vmess-FR #2"
+    type: vmess
+    server: "91.134.35.106"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🏳[openproxylist.com] vmess #6"
+    type: vmess
+    server: "91.134.54.237"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇪🇸[openproxylist.com] ss-ES #5"
+    type: ss
+    server: "93.177.115.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #10"
+    type: ss
+    server: "23.166.88.65"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #11"
+    type: ss
+    server: "23.166.88.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #11"
+    type: ss
+    server: "23.166.88.147"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #12"
+    type: ss
+    server: "186.190.215.207"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇹🇭[openproxylist.com] vless-TH"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "32fd1872-8ab2-44b8-ea16-183924347c12"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/hag"
+      headers:
+        Host: "dqui7e5fwurxg.cloudfront.net"
+  - name: "🇺🇸[openproxylist.com] ss-US #6"
+    type: ss
+    server: "23.154.136.130"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #7"
+    type: ss
+    server: "23.108.41.71"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #12"
+    type: ss
+    server: "45.133.192.254"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇮🇱[openproxylist.com] ss-IL #2"
+    type: ss
+    server: "79.176.255.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #8"
+    type: ss
+    server: "185.116.172.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #9"
+    type: ss
+    server: "67.220.74.86"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #10"
+    type: ss
+    server: "176.116.32.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇾[openproxylist.com] ss-MY"
+    type: ss
+    server: "152.233.3.33"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #13"
+    type: ss
+    server: "176.116.34.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #14"
+    type: ss
+    server: "152.233.16.130"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇵🇱[openproxylist.com] ss-PL"
+    type: ss
+    server: "178.95.224.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇭🇰[openproxylist.com] ss-HK"
+    type: ss
+    server: "151.247.44.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇻🇳[openproxylist.com] ss-VN"
+    type: ss
+    server: "123.31.38.177"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #15"
+    type: ss
+    server: "109.104.152.88"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #11"
+    type: ss
+    server: "67.220.70.102"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #12"
+    type: ss
+    server: "142.214.215.218"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇪[openproxylist.com] ss-SE #4"
+    type: ss
+    server: "45.159.13.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #16"
+    type: ss
+    server: "158.173.196.73"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇦🇺[openproxylist.com] ss-AU #2"
+    type: ss
+    server: "158.173.18.209"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇨🇭[openproxylist.com] ss-CH #13"
+    type: ss
+    server: "79.127.184.75"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #6"
+    type: ss
+    server: "66.163.117.245"
+    port: 443
+    password: "n87cM0Lv7Y3T"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇭🇰[openproxylist.com] ss-HK #2"
+    type: ss
+    server: "38.207.142.92"
+    port: 3443
+    password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #3"
+    type: ss
+    server: "8.209.245.25"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #17"
+    type: ss
+    server: "8.216.9.151"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #18"
+    type: ss
+    server: "8.216.18.167"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #4"
+    type: ss
+    server: "8.216.14.14"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #5"
+    type: ss
+    server: "8.216.17.52"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #6"
+    type: ss
+    server: "8.216.9.154"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #7"
+    type: ss
+    server: "8.216.18.189"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #8"
+    type: ss
+    server: "8.216.9.42"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #9"
+    type: ss
+    server: "8.216.15.30"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #19"
+    type: ss
+    server: "8.216.6.19"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #10"
+    type: ss
+    server: "8.211.130.59"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #11"
+    type: ss
+    server: "8.216.6.223"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #12"
+    type: ss
+    server: "47.74.17.125"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #13"
+    type: ss
+    server: "8.216.14.94"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #14"
+    type: ss
+    server: "8.216.7.10"
+    port: 6666
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #15"
+    type: ss
+    server: "47.74.18.249"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #16"
+    type: ss
+    server: "8.209.249.190"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+proxy-groups:
+  - name: "TG灵风-免费节点"
+    type: select
+    proxies:
+      - "自动测速"
+      - "芬兰+V2CROSS.COM"
+      - "未知 VLESS-19 | free-nodes"
+      - "未知 VLESS-37 | free-nodes"
+      - "DE SS-52 | free-nodes"
+      - "🇩🇪 德国 | DEU"
+      - "🇩🇪 德国 | DEU #2"
+      - "🇩🇪 德国 | DEU #3"
+      - "🇩🇪 德国 | DEU #4"
+      - "🇩🇪 德国 | DEU #5"
+      - "🇺🇸 美国 | USA"
+      - "🇺🇸 美国 | USA #2"
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🇩🇪[openproxylist.com] ss-DE"
+      - "🇸🇪[openproxylist.com] ss-SE"
+      - "🇸🇪[openproxylist.com] ss-SE #2"
+      - "🇮🇱[openproxylist.com] ss-IL"
+      - "🏳[openproxylist.com] vmess"
+      - "🇮🇪[openproxylist.com] vmess-IE"
+      - "🇫🇷[openproxylist.com] vmess-FR"
+      - "🇯🇵[openproxylist.com] ss-JP"
+      - "🇯🇵[openproxylist.com] ss-JP #2"
+      - "🏳[openproxylist.com] ss"
+      - "@Alirewa-S1-33"
+      - "@Alirewa-S1-36"
+      - "@Alirewa-S1-37"
+      - "@Alirewa-S1-39"
+      - "@Alirewa-S1-40"
+      - "@Alirewa-S1-41"
+      - "@Alirewa-S1-42"
+      - "@Alirewa-S1-60"
+      - "@Alirewa-S1-69"
+      - "@Alirewa-S1-71"
+      - "@Alirewa-S1-81"
+      - "🔒 VL-WS-NONE 🏴‍☠️ NA-172.67.217.107:8880"
+      - "🏳[www.v2nodes.com] vless- #6"
+      - "伊朗 V2CROSS.COM"
+      - "🇵🇱 波兰 | POL"
+      - "🇵🇱 波兰 | POL #2"
+      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇨🇦[openproxylist.com] ss-CA"
+      - "🇨🇭[openproxylist.com] ss-CH"
+      - "🇫🇷[openproxylist.com] ss-FR"
+      - "@Alirewa-S1-6"
+      - "@Alirewa-S1-7"
+      - "@Alirewa-S1-8"
+      - "@Alirewa-S1-12"
+      - "@Alirewa-S1-34"
+      - "@Alirewa-S1-35"
+      - "@Alirewa-S1-55"
+      - "@Alirewa-S1-65"
+      - "@Alirewa-S1-70"
+      - "@Alirewa-S1-85"
+      - "@Alirewa-S1-96"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #3"
+      - "🇸🇦[www.v2nodes.com] vless-SA-1..."
+      - "🏳[openproxylist.com] ss #2"
+      - "@Alirewa-S1-59"
+      - "@Alirewa-S1-62"
+      - "@Alirewa-S1-67"
+      - "@Alirewa-S1-80"
+      - "@Alirewa-S1-84"
+      - "🇱🇹[www.v2nodes.com] vless-LT-1..."
+      - "德国+V2CROSS.COM"
+      - "FR VLESS-12 | free-nodes"
+      - "DE VLESS-14 | free-nodes"
+      - "🇵🇱 波兰 | POL #3"
+      - "🇺🇸[openproxylist.com] ss-US"
+      - "@Alirewa-S1-58"
+      - "@Alirewa-S1-90"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
+      - "🇱🇰[openproxylist.com] ss-LK"
+      - "🇸🇬[www.v2nodes.com] vless-SG #1"
+      - "🇪🇪[www.v2nodes.com] vless-EE-1..."
+      - "🇫🇷[www.v2nodes.com] vless-FR-1..."
+      - "@Alirewa-S1-44"
+      - "@Alirewa-S1-9"
+      - "@Alirewa-S1-10"
+      - "@Alirewa-S1-88"
+      - "🇪🇪[openproxylist.com] ss-EE"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
+      - "@Alirewa-S1-92"
+      - "🇩🇪DE_9|1.9MB/s"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.255:443"
+      - "@Alirewa-S1-100"
+      - "@Alirewa-S1-87"
+      - "@Alirewa-S1-91"
+      - "🇫🇷 法国 01"
+      - "🇦🇹 奥地利 02"
+      - "@Alirewa-S1-86"
+      - "@Alirewa-S1-98"
+      - "@Alirewa-S1-99"
+      - "🇲🇽 墨西哥 | MEX 3"
+      - "@Alirewa-S1-75"
+      - "@Alirewa-S1-97"
+      - "@Alirewa-S1-93"
+      - "@Alirewa-S1-95"
+      - "@Alirewa-S1-94"
+      - "@Alirewa-S1-83"
+      - "@Alirewa-S1-89"
+      - "@Alirewa-S1-82"
+      - "新西兰+V2CROSS.COM"
+      - "伊朗+V2CROSS.COM"
+      - "爱沙尼亚+V2CROSS.COM"
+      - "美国"
+      - "美国+V2CROSS.COM"
+      - "美国+V2CROSS.COM #2"
+      - "未知 SS-01 | free-nodes"
+      - "FR VLESS-03 | free-nodes"
+      - "未知 SS-04 | free-nodes"
+      - "未知 SS-05 | free-nodes"
+      - "未知 SS-06 | free-nodes"
+      - "未知 SS-07 | free-nodes"
+      - "GB TROJAN-08 | free-nodes"
+      - "DE VLESS-09 | free-nodes"
+      - "未知 VLESS-10 | free-nodes"
+      - "未知 VLESS-11 | free-nodes"
+      - "未知 VLESS-13 | free-nodes"
+      - "FR VLESS-15 | free-nodes"
+      - "未知 VLESS-18 | free-nodes"
+      - "未知 VLESS-20 | free-nodes"
+      - "未知 VLESS-21 | free-nodes"
+      - "未知 VLESS-22 | free-nodes"
+      - "DE VLESS-23 | free-nodes"
+      - "FR TROJAN-24 | free-nodes"
+      - "RU VLESS-26 | free-nodes"
+      - "JP VLESS-27 | free-nodes"
+      - "TW TROJAN-29 | free-nodes"
+      - "US VLESS-31 | free-nodes"
+      - "未知 VLESS-32 | free-nodes"
+      - "US VLESS-33 | free-nodes"
+      - "未知 VLESS-34 | free-nodes"
+      - "RU VLESS-35 | free-nodes"
+      - "US VLESS-36 | free-nodes"
+      - "未知 VLESS-41 | free-nodes"
+      - "未知 VLESS-44 | free-nodes"
+      - "RU VLESS-45 | free-nodes"
+      - "未知 VLESS-46 | free-nodes"
+      - "DE SS-48 | free-nodes"
+      - "DE SS-51 | free-nodes"
+      - "DE SS-53 | free-nodes"
+      - "DE SS-54 | free-nodes"
+      - "US VLESS-57 | free-nodes"
+      - "US VLESS-58 | free-nodes"
+      - "HK VLESS-59 | free-nodes"
+      - "US VLESS-60 | free-nodes"
+      - "SG VLESS-61 | free-nodes"
+      - "BV_31"
+      - "🇦🇱 AL_30"
+      - "🇨🇦 加拿大 | CAN"
+      - "🇩🇪 德国 | DEU #6"
+      - "🇩🇪 德国 | DEU #7"
+      - "🇩🇪 德国 | DEU #8"
+      - "🇩🇪 德国 | DEU #9"
+      - "🇩🇪 德国 | DEU #10"
+      - "🇩🇪 德国 | DEU #11"
+      - "🇩🇪 德国 | DEU #12"
+      - "🇩🇪 德国 | DEU #13"
+      - "🇩🇪 德国 | DEU #14"
+      - "🇩🇪 德国 | DEU #15"
+      - "🇫🇷 法国 | FRA"
+      - "🇬🇧 英国 | GBR"
+      - "🇭🇰 香港 | HKG"
+      - "🇮🇹 意大利 | ITA"
+      - "🇮🇹 意大利 | ITA #2"
+      - "🇮🇹 意大利 | ITA #3"
+      - "🇯🇵 日本 | JPN"
+      - "🇰🇷 韩国 | KOR"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱 荷兰 | NLD #2"
+      - "🇵🇹 葡萄牙 | PRT"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇷🇺 俄罗斯 | RUS #2"
+      - "🇸🇪 瑞典 | SWE"
+      - "🇸🇪 瑞典 | SWE #2"
+      - "🇸🇬 新加坡 | SGP"
+      - "🇺🇸 美国 | USA #6"
+      - "🇺🇸 美国 | USA #7"
+      - "🇺🇸 美国 | USA #8"
+      - "🇺🇸 美国 | USA #9"
+      - "🇺🇸 美国 | USA #10"
+      - "🇺🇸 美国 | USA #11"
+      - "🇺🇸 美国 | USA #12"
+      - "🇺🇸[openproxylist.com] ss-US #2"
+      - "🇲🇽[openproxylist.com] ss-MX"
+      - "🇩🇪[openproxylist.com] vmess-DE"
+      - "🇺🇸[openproxylist.com] ss-US #3"
+      - "🇺🇸[openproxylist.com] ss-US #4"
+      - "🇺🇸[openproxylist.com] ss-US #5"
+      - "🇲🇽[openproxylist.com] ss-MX #2"
+      - "🇸🇪[openproxylist.com] ss-SE #3"
+      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🏳[openproxylist.com] ss #3"
+      - "🇲🇽[openproxylist.com] vmess-MX"
+      - "🇩🇪[openproxylist.com] ss-DE #3"
+      - "🇪🇸[openproxylist.com] ss-ES"
+      - "🇨🇭[openproxylist.com] ss-CH #2"
+      - "🇪🇸[openproxylist.com] ss-ES #2"
+      - "🇨🇭[openproxylist.com] ss-CH #3"
+      - "🏳[openproxylist.com] ss #4"
+      - "🇨🇭[openproxylist.com] ss-CH #4"
+      - "🇨🇦[openproxylist.com] ss-CA #2"
+      - "🏳[openproxylist.com] ss #5"
+      - "🇨🇭[openproxylist.com] ss-CH #5"
+      - "🇨🇭[openproxylist.com] ss-CH #6"
+      - "🇳🇱[openproxylist.com] ss-NL"
+      - "🏳[openproxylist.com] ss #6"
+      - "🇫🇷[openproxylist.com] ss-FR #2"
+      - "🇨🇭[openproxylist.com] ss-CH #7"
+      - "🇲🇩[openproxylist.com] ss-MD"
+      - "🇫🇷[openproxylist.com] ss-FR #3"
+      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🇨🇦[openproxylist.com] ss-CA #3"
+      - "🇬🇧[openproxylist.com] ss-GB"
+      - "🇬🇧[openproxylist.com] ss-GB #2"
+      - "🏳[openproxylist.com] ss #7"
+      - "🇪🇸[openproxylist.com] ss-ES #3"
+      - "🇬🇧[openproxylist.com] ss-GB #3"
+      - "🏳[openproxylist.com] ss #8"
+      - "🇮🇸[openproxylist.com] ss-IS"
+      - "🇬🇧[openproxylist.com] ss-GB #4"
+      - "🇫🇷[openproxylist.com] ss-FR #4"
+      - "🇫🇷[openproxylist.com] ss-FR #5"
+      - "🇨🇦[openproxylist.com] ss-CA #4"
+      - "🇨🇭[openproxylist.com] ss-CH #8"
+      - "🇨🇭[openproxylist.com] ss-CH #9"
+      - "🇮🇹[openproxylist.com] ss-IT"
+      - "🇨🇦[openproxylist.com] ss-CA #5"
+      - "🇮🇹[openproxylist.com] ss-IT #2"
+      - "🇨🇦[openproxylist.com] ss-CA #6"
+      - "🇨🇦[openproxylist.com] ss-CA #7"
+      - "🏳[openproxylist.com] ss #9"
+      - "🇳🇱[openproxylist.com] ss-NL #2"
+      - "🇪🇸[openproxylist.com] ss-ES #4"
+      - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇺🇸[openproxylist.com] vmess-US #2"
+      - "🏳[openproxylist.com] ss #10"
+      - "🏳[openproxylist.com] vmess #2"
+      - "🏳[openproxylist.com] vmess #3"
+      - "🇺🇸[openproxylist.com] vmess-US #3"
+      - "🇺🇸[openproxylist.com] vmess-US #4"
+      - "🇺🇸[openproxylist.com] vmess-US #5"
+      - "🇺🇸[openproxylist.com] vmess-US #6"
+      - "🏳[openproxylist.com] vmess #4"
+      - "🇺🇸[openproxylist.com] vmess-US #7"
+      - "🏳[openproxylist.com] vmess #5"
+      - "🇺🇸[openproxylist.com] vmess-US #8"
+      - "🇳🇱[openproxylist.com] vmess-NL"
+      - "🇬🇧[openproxylist.com] vmess-GB"
+      - "🇬🇧[openproxylist.com] ss-GB #5"
+      - "🇫🇷[openproxylist.com] vmess-FR #2"
+      - "🏳[openproxylist.com] vmess #6"
+      - "🇪🇸[openproxylist.com] ss-ES #5"
+      - "🇨🇭[openproxylist.com] ss-CH #10"
+      - "🏳[openproxylist.com] ss #11"
+      - "🇨🇭[openproxylist.com] ss-CH #11"
+      - "🇨🇭[openproxylist.com] ss-CH #12"
+      - "🇹🇭[openproxylist.com] vless-TH"
+      - "🇺🇸[openproxylist.com] ss-US #6"
+      - "🇺🇸[openproxylist.com] ss-US #7"
+      - "🏳[openproxylist.com] ss #12"
+      - "🇮🇱[openproxylist.com] ss-IL #2"
+      - "🇺🇸[openproxylist.com] ss-US #8"
+      - "🇺🇸[openproxylist.com] ss-US #9"
+      - "🇺🇸[openproxylist.com] ss-US #10"
+      - "🇲🇾[openproxylist.com] ss-MY"
+      - "🏳[openproxylist.com] ss #13"
+      - "🏳[openproxylist.com] ss #14"
+      - "🇵🇱[openproxylist.com] ss-PL"
+      - "🇭🇰[openproxylist.com] ss-HK"
+      - "🇻🇳[openproxylist.com] ss-VN"
+      - "🏳[openproxylist.com] ss #15"
+      - "🇺🇸[openproxylist.com] ss-US #11"
+      - "🇺🇸[openproxylist.com] ss-US #12"
+      - "🇸🇪[openproxylist.com] ss-SE #4"
+      - "🏳[openproxylist.com] ss #16"
+      - "🇦🇺[openproxylist.com] ss-AU #2"
+      - "🇨🇭[openproxylist.com] ss-CH #13"
+      - "🇬🇧[openproxylist.com] ss-GB #6"
+      - "🇭🇰[openproxylist.com] ss-HK #2"
+      - "🇯🇵[openproxylist.com] ss-JP #3"
+      - "🏳[openproxylist.com] ss #17"
+      - "🏳[openproxylist.com] ss #18"
+      - "🇯🇵[openproxylist.com] ss-JP #4"
+      - "🇯🇵[openproxylist.com] ss-JP #5"
+      - "🇯🇵[openproxylist.com] ss-JP #6"
+      - "🇯🇵[openproxylist.com] ss-JP #7"
+      - "🇯🇵[openproxylist.com] ss-JP #8"
+      - "🇯🇵[openproxylist.com] ss-JP #9"
+      - "🏳[openproxylist.com] ss #19"
+      - "🇯🇵[openproxylist.com] ss-JP #10"
+      - "🇯🇵[openproxylist.com] ss-JP #11"
+      - "🇯🇵[openproxylist.com] ss-JP #12"
+      - "🇯🇵[openproxylist.com] ss-JP #13"
+      - "🇯🇵[openproxylist.com] ss-JP #14"
+      - "🇯🇵[openproxylist.com] ss-JP #15"
+      - "🇯🇵[openproxylist.com] ss-JP #16"
+  - name: "自动测速"
+    type: url-test
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "芬兰+V2CROSS.COM"
+      - "未知 VLESS-19 | free-nodes"
+      - "未知 VLESS-37 | free-nodes"
+      - "DE SS-52 | free-nodes"
+      - "🇩🇪 德国 | DEU"
+      - "🇩🇪 德国 | DEU #2"
+      - "🇩🇪 德国 | DEU #3"
+      - "🇩🇪 德国 | DEU #4"
+      - "🇩🇪 德国 | DEU #5"
+      - "🇺🇸 美国 | USA"
+      - "🇺🇸 美国 | USA #2"
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇦🇺[openproxylist.com] ss-AU"
+      - "🇩🇪[openproxylist.com] ss-DE"
+      - "🇸🇪[openproxylist.com] ss-SE"
+      - "🇸🇪[openproxylist.com] ss-SE #2"
+      - "🇮🇱[openproxylist.com] ss-IL"
+      - "🏳[openproxylist.com] vmess"
+      - "🇮🇪[openproxylist.com] vmess-IE"
+      - "🇫🇷[openproxylist.com] vmess-FR"
+      - "🇯🇵[openproxylist.com] ss-JP"
+      - "🇯🇵[openproxylist.com] ss-JP #2"
+      - "🏳[openproxylist.com] ss"
+      - "@Alirewa-S1-33"
+      - "@Alirewa-S1-36"
+      - "@Alirewa-S1-37"
+      - "@Alirewa-S1-39"
+      - "@Alirewa-S1-40"
+      - "@Alirewa-S1-41"
+      - "@Alirewa-S1-42"
+      - "@Alirewa-S1-60"
+      - "@Alirewa-S1-69"
+      - "@Alirewa-S1-71"
+      - "@Alirewa-S1-81"
+      - "🔒 VL-WS-NONE 🏴‍☠️ NA-172.67.217.107:8880"
+      - "🏳[www.v2nodes.com] vless- #6"
+      - "伊朗 V2CROSS.COM"
+      - "🇵🇱 波兰 | POL"
+      - "🇵🇱 波兰 | POL #2"
+      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇨🇦[openproxylist.com] ss-CA"
+      - "🇨🇭[openproxylist.com] ss-CH"
+      - "🇫🇷[openproxylist.com] ss-FR"
+      - "@Alirewa-S1-6"
+      - "@Alirewa-S1-7"
+      - "@Alirewa-S1-8"
+      - "@Alirewa-S1-12"
+      - "@Alirewa-S1-34"
+      - "@Alirewa-S1-35"
+      - "@Alirewa-S1-55"
+      - "@Alirewa-S1-65"
+      - "@Alirewa-S1-70"
+      - "@Alirewa-S1-85"
+      - "@Alirewa-S1-96"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #3"
+      - "🇸🇦[www.v2nodes.com] vless-SA-1..."
+      - "🏳[openproxylist.com] ss #2"
+      - "@Alirewa-S1-59"
+      - "@Alirewa-S1-62"
+      - "@Alirewa-S1-67"
+      - "@Alirewa-S1-80"
+      - "@Alirewa-S1-84"
+      - "🇱🇹[www.v2nodes.com] vless-LT-1..."
+      - "德国+V2CROSS.COM"
+      - "FR VLESS-12 | free-nodes"
+      - "DE VLESS-14 | free-nodes"
+      - "🇵🇱 波兰 | POL #3"
+      - "🇺🇸[openproxylist.com] ss-US"
+      - "@Alirewa-S1-58"
+      - "@Alirewa-S1-90"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
+      - "🇱🇰[openproxylist.com] ss-LK"
+      - "🇸🇬[www.v2nodes.com] vless-SG #1"
+      - "🇪🇪[www.v2nodes.com] vless-EE-1..."
+      - "🇫🇷[www.v2nodes.com] vless-FR-1..."
+      - "@Alirewa-S1-44"
+      - "@Alirewa-S1-9"
+      - "@Alirewa-S1-10"
+      - "@Alirewa-S1-88"
+      - "🇪🇪[openproxylist.com] ss-EE"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
+      - "@Alirewa-S1-92"
+      - "🇩🇪DE_9|1.9MB/s"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.255:443"
+      - "@Alirewa-S1-100"
+      - "@Alirewa-S1-87"
+      - "@Alirewa-S1-91"
+      - "🇫🇷 法国 01"
+      - "🇦🇹 奥地利 02"
+      - "@Alirewa-S1-86"
+      - "@Alirewa-S1-98"
+      - "@Alirewa-S1-99"
+      - "🇲🇽 墨西哥 | MEX 3"
+      - "@Alirewa-S1-75"
+      - "@Alirewa-S1-97"
+      - "@Alirewa-S1-93"
+      - "@Alirewa-S1-95"
+      - "@Alirewa-S1-94"
+      - "@Alirewa-S1-83"
+      - "@Alirewa-S1-89"
+      - "@Alirewa-S1-82"
+      - "新西兰+V2CROSS.COM"
+      - "伊朗+V2CROSS.COM"
+      - "爱沙尼亚+V2CROSS.COM"
+      - "美国"
+      - "美国+V2CROSS.COM"
+      - "美国+V2CROSS.COM #2"
+      - "未知 SS-01 | free-nodes"
+      - "FR VLESS-03 | free-nodes"
+      - "未知 SS-04 | free-nodes"
+      - "未知 SS-05 | free-nodes"
+      - "未知 SS-06 | free-nodes"
+      - "未知 SS-07 | free-nodes"
+      - "GB TROJAN-08 | free-nodes"
+      - "DE VLESS-09 | free-nodes"
+      - "未知 VLESS-10 | free-nodes"
+      - "未知 VLESS-11 | free-nodes"
+      - "未知 VLESS-13 | free-nodes"
+      - "FR VLESS-15 | free-nodes"
+      - "未知 VLESS-18 | free-nodes"
+      - "未知 VLESS-20 | free-nodes"
+      - "未知 VLESS-21 | free-nodes"
+      - "未知 VLESS-22 | free-nodes"
+      - "DE VLESS-23 | free-nodes"
+      - "FR TROJAN-24 | free-nodes"
+      - "RU VLESS-26 | free-nodes"
+      - "JP VLESS-27 | free-nodes"
+      - "TW TROJAN-29 | free-nodes"
+      - "US VLESS-31 | free-nodes"
+      - "未知 VLESS-32 | free-nodes"
+      - "US VLESS-33 | free-nodes"
+      - "未知 VLESS-34 | free-nodes"
+      - "RU VLESS-35 | free-nodes"
+      - "US VLESS-36 | free-nodes"
+      - "未知 VLESS-41 | free-nodes"
+      - "未知 VLESS-44 | free-nodes"
+      - "RU VLESS-45 | free-nodes"
+      - "未知 VLESS-46 | free-nodes"
+      - "DE SS-48 | free-nodes"
+      - "DE SS-51 | free-nodes"
+      - "DE SS-53 | free-nodes"
+      - "DE SS-54 | free-nodes"
+      - "US VLESS-57 | free-nodes"
+      - "US VLESS-58 | free-nodes"
+      - "HK VLESS-59 | free-nodes"
+      - "US VLESS-60 | free-nodes"
+      - "SG VLESS-61 | free-nodes"
+      - "BV_31"
+      - "🇦🇱 AL_30"
+      - "🇨🇦 加拿大 | CAN"
+      - "🇩🇪 德国 | DEU #6"
+      - "🇩🇪 德国 | DEU #7"
+      - "🇩🇪 德国 | DEU #8"
+      - "🇩🇪 德国 | DEU #9"
+      - "🇩🇪 德国 | DEU #10"
+      - "🇩🇪 德国 | DEU #11"
+      - "🇩🇪 德国 | DEU #12"
+      - "🇩🇪 德国 | DEU #13"
+      - "🇩🇪 德国 | DEU #14"
+      - "🇩🇪 德国 | DEU #15"
+      - "🇫🇷 法国 | FRA"
+      - "🇬🇧 英国 | GBR"
+      - "🇭🇰 香港 | HKG"
+      - "🇮🇹 意大利 | ITA"
+      - "🇮🇹 意大利 | ITA #2"
+      - "🇮🇹 意大利 | ITA #3"
+      - "🇯🇵 日本 | JPN"
+      - "🇰🇷 韩国 | KOR"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱 荷兰 | NLD #2"
+      - "🇵🇹 葡萄牙 | PRT"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇷🇺 俄罗斯 | RUS #2"
+      - "🇸🇪 瑞典 | SWE"
+      - "🇸🇪 瑞典 | SWE #2"
+      - "🇸🇬 新加坡 | SGP"
+      - "🇺🇸 美国 | USA #6"
+      - "🇺🇸 美国 | USA #7"
+      - "🇺🇸 美国 | USA #8"
+      - "🇺🇸 美国 | USA #9"
+      - "🇺🇸 美国 | USA #10"
+      - "🇺🇸 美国 | USA #11"
+      - "🇺🇸 美国 | USA #12"
+      - "🇺🇸[openproxylist.com] ss-US #2"
+      - "🇲🇽[openproxylist.com] ss-MX"
+      - "🇩🇪[openproxylist.com] vmess-DE"
+      - "🇺🇸[openproxylist.com] ss-US #3"
+      - "🇺🇸[openproxylist.com] ss-US #4"
+      - "🇺🇸[openproxylist.com] ss-US #5"
+      - "🇲🇽[openproxylist.com] ss-MX #2"
+      - "🇸🇪[openproxylist.com] ss-SE #3"
+      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🏳[openproxylist.com] ss #3"
+      - "🇲🇽[openproxylist.com] vmess-MX"
+      - "🇩🇪[openproxylist.com] ss-DE #3"
+      - "🇪🇸[openproxylist.com] ss-ES"
+      - "🇨🇭[openproxylist.com] ss-CH #2"
+      - "🇪🇸[openproxylist.com] ss-ES #2"
+      - "🇨🇭[openproxylist.com] ss-CH #3"
+      - "🏳[openproxylist.com] ss #4"
+      - "🇨🇭[openproxylist.com] ss-CH #4"
+      - "🇨🇦[openproxylist.com] ss-CA #2"
+      - "🏳[openproxylist.com] ss #5"
+      - "🇨🇭[openproxylist.com] ss-CH #5"
+      - "🇨🇭[openproxylist.com] ss-CH #6"
+      - "🇳🇱[openproxylist.com] ss-NL"
+      - "🏳[openproxylist.com] ss #6"
+      - "🇫🇷[openproxylist.com] ss-FR #2"
+      - "🇨🇭[openproxylist.com] ss-CH #7"
+      - "🇲🇩[openproxylist.com] ss-MD"
+      - "🇫🇷[openproxylist.com] ss-FR #3"
+      - "🇸🇬[openproxylist.com] ss-SG"
+      - "🇨🇦[openproxylist.com] ss-CA #3"
+      - "🇬🇧[openproxylist.com] ss-GB"
+      - "🇬🇧[openproxylist.com] ss-GB #2"
+      - "🏳[openproxylist.com] ss #7"
+      - "🇪🇸[openproxylist.com] ss-ES #3"
+      - "🇬🇧[openproxylist.com] ss-GB #3"
+      - "🏳[openproxylist.com] ss #8"
+      - "🇮🇸[openproxylist.com] ss-IS"
+      - "🇬🇧[openproxylist.com] ss-GB #4"
+      - "🇫🇷[openproxylist.com] ss-FR #4"
+      - "🇫🇷[openproxylist.com] ss-FR #5"
+      - "🇨🇦[openproxylist.com] ss-CA #4"
+      - "🇨🇭[openproxylist.com] ss-CH #8"
+      - "🇨🇭[openproxylist.com] ss-CH #9"
+      - "🇮🇹[openproxylist.com] ss-IT"
+      - "🇨🇦[openproxylist.com] ss-CA #5"
+      - "🇮🇹[openproxylist.com] ss-IT #2"
+      - "🇨🇦[openproxylist.com] ss-CA #6"
+      - "🇨🇦[openproxylist.com] ss-CA #7"
+      - "🏳[openproxylist.com] ss #9"
+      - "🇳🇱[openproxylist.com] ss-NL #2"
+      - "🇪🇸[openproxylist.com] ss-ES #4"
+      - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇺🇸[openproxylist.com] vmess-US #2"
+      - "🏳[openproxylist.com] ss #10"
+      - "🏳[openproxylist.com] vmess #2"
+      - "🏳[openproxylist.com] vmess #3"
+      - "🇺🇸[openproxylist.com] vmess-US #3"
+      - "🇺🇸[openproxylist.com] vmess-US #4"
+      - "🇺🇸[openproxylist.com] vmess-US #5"
+      - "🇺🇸[openproxylist.com] vmess-US #6"
+      - "🏳[openproxylist.com] vmess #4"
+      - "🇺🇸[openproxylist.com] vmess-US #7"
+      - "🏳[openproxylist.com] vmess #5"
+      - "🇺🇸[openproxylist.com] vmess-US #8"
+      - "🇳🇱[openproxylist.com] vmess-NL"
+      - "🇬🇧[openproxylist.com] vmess-GB"
+      - "🇬🇧[openproxylist.com] ss-GB #5"
+      - "🇫🇷[openproxylist.com] vmess-FR #2"
+      - "🏳[openproxylist.com] vmess #6"
+      - "🇪🇸[openproxylist.com] ss-ES #5"
+      - "🇨🇭[openproxylist.com] ss-CH #10"
+      - "🏳[openproxylist.com] ss #11"
+      - "🇨🇭[openproxylist.com] ss-CH #11"
+      - "🇨🇭[openproxylist.com] ss-CH #12"
+      - "🇹🇭[openproxylist.com] vless-TH"
+      - "🇺🇸[openproxylist.com] ss-US #6"
+      - "🇺🇸[openproxylist.com] ss-US #7"
+      - "🏳[openproxylist.com] ss #12"
+      - "🇮🇱[openproxylist.com] ss-IL #2"
+      - "🇺🇸[openproxylist.com] ss-US #8"
+      - "🇺🇸[openproxylist.com] ss-US #9"
+      - "🇺🇸[openproxylist.com] ss-US #10"
+      - "🇲🇾[openproxylist.com] ss-MY"
+      - "🏳[openproxylist.com] ss #13"
+      - "🏳[openproxylist.com] ss #14"
+      - "🇵🇱[openproxylist.com] ss-PL"
+      - "🇭🇰[openproxylist.com] ss-HK"
+      - "🇻🇳[openproxylist.com] ss-VN"
+      - "🏳[openproxylist.com] ss #15"
+      - "🇺🇸[openproxylist.com] ss-US #11"
+      - "🇺🇸[openproxylist.com] ss-US #12"
+      - "🇸🇪[openproxylist.com] ss-SE #4"
+      - "🏳[openproxylist.com] ss #16"
+      - "🇦🇺[openproxylist.com] ss-AU #2"
+      - "🇨🇭[openproxylist.com] ss-CH #13"
+      - "🇬🇧[openproxylist.com] ss-GB #6"
+      - "🇭🇰[openproxylist.com] ss-HK #2"
+      - "🇯🇵[openproxylist.com] ss-JP #3"
+      - "🏳[openproxylist.com] ss #17"
+      - "🏳[openproxylist.com] ss #18"
+      - "🇯🇵[openproxylist.com] ss-JP #4"
+      - "🇯🇵[openproxylist.com] ss-JP #5"
+      - "🇯🇵[openproxylist.com] ss-JP #6"
+      - "🇯🇵[openproxylist.com] ss-JP #7"
+      - "🇯🇵[openproxylist.com] ss-JP #8"
+      - "🇯🇵[openproxylist.com] ss-JP #9"
+      - "🏳[openproxylist.com] ss #19"
+      - "🇯🇵[openproxylist.com] ss-JP #10"
+      - "🇯🇵[openproxylist.com] ss-JP #11"
+      - "🇯🇵[openproxylist.com] ss-JP #12"
+      - "🇯🇵[openproxylist.com] ss-JP #13"
+      - "🇯🇵[openproxylist.com] ss-JP #14"
+      - "🇯🇵[openproxylist.com] ss-JP #15"
+      - "🇯🇵[openproxylist.com] ss-JP #16"
+rules:
+  - MATCH,TG灵风-免费节点
