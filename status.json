@@ -2,16 +2,16 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 111,
-    "trojan": 19,
-    "vless": 142,
-    "vmess": 28
+    "ss": 75,
+    "trojan": 15,
+    "vless": 177,
+    "vmess": 33
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
-      "fetched": 9,
-      "kept": 9
+      "fetched": 10,
+      "kept": 10
     },
     {
       "source": "free-nodes/v2rayfree",
@@ -21,12 +21,12 @@
     {
       "source": "snakem982/proxypool",
       "fetched": 58,
-      "kept": 56
+      "kept": 55
     },
     {
       "source": "roosterkid/openproxylist",
       "fetched": 150,
-      "kept": 141
+      "kept": 145
     },
     {
       "source": "Alirewa/V2ray-Configs",
@@ -36,7 +36,7 @@
     {
       "source": "haiwanai/free-nodes",
       "fetched": 150,
-      "kept": 38
+      "kept": 56
     },
     {
       "source": "freenodess/freenodess",
@@ -46,7 +46,7 @@
     {
       "source": "chengaopan/AutoMergePublicNodes",
       "fetched": 150,
-      "kept": 66
+      "kept": 70
     },
     {
       "source": "free18/v2ray",
@@ -57,7 +57,12 @@
       "source": "ches2010/free-sub",
       "fetched": 150,
       "kept": 0
+    },
+    {
+      "source": "igareck/vpn-configs-for-russia",
+      "fetched": 123,
+      "kept": 60
     }
   ],
-  "updated_at": "2026-12-25T06:29:27Z"
+  "updated_at": "2026-12-25T07:21:11Z"
 }
