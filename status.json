@@ -2,10 +2,10 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 75,
-    "trojan": 15,
-    "vless": 177,
-    "vmess": 33
+    "ss": 76,
+    "trojan": 17,
+    "vless": 175,
+    "vmess": 32
   },
   "sources": [
     {
@@ -64,5 +64,5 @@
       "kept": 60
     }
   ],
-  "updated_at": "2026-12-25T07:21:11Z"
+  "updated_at": "2026-12-25T07:47:12Z"
 }
