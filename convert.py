@@ -37,8 +37,14 @@ SOURCES = [
     ("chengaopan/AutoMergePublicNodes", "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt"),
     ("free18/v2ray", "https://raw.githubusercontent.com/free18/v2ray/main/v.txt"),
     ("ches2010/free-sub", "https://raw.githubusercontent.com/ches2010/free-sub/main/sub.txt"),
+    # 黑名单全量, 只保留亚洲节点 (见 ASIA_ONLY_SOURCES)
+    ("igareck/vpn-configs-for-russia", "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt"),
 ]
 PER_SOURCE_CAP = 150
+# 这些源抓全量后只保留名称带亚洲旗帜的节点, 再截断到 PER_SOURCE_CAP
+ASIA_ONLY_SOURCES = {"igareck/vpn-configs-for-russia"}
+ASIA_CODES = {"JP", "SG", "HK", "TW", "KR", "MO", "ID", "TH", "VN", "MY",
+              "PH", "BN", "KH", "LA", "MM", "IN", "MN"}
 PROTOCOLS = ("vless", "vmess", "trojan", "ss", "hysteria2", "hy2", "tuic")
 
 
@@ -48,7 +54,22 @@ def b64decode_text(s):
     return base64.urlsafe_b64decode(s).decode("utf-8", "replace")
 
 
-def fetch_links(url):
+def link_country(link):
+    """从节点名里的旗帜 emoji 解出国家代码, 没有返回空串。"""
+    name = urllib.parse.unquote(link.split("#", 1)[1]) if "#" in link else ""
+    if link.lower().startswith("vmess://"):
+        try:
+            name = str(json.loads(b64decode_text(
+                link[len("vmess://"):].split("#")[0])).get("ps") or name)
+        except Exception:
+            pass
+    ris = [c for c in name if "\U0001F1E6" <= c <= "\U0001F1FF"]
+    if len(ris) >= 2:
+        return "".join(chr(ord(c) - 0x1F1E6 + 65) for c in ris[:2])
+    return ""
+
+
+def fetch_links(url, asia_only=False):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 LFBIBI-DL"})
     text = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
     if "://" not in text:
@@ -61,6 +82,8 @@ def fetch_links(url):
         line = line.strip()
         if "://" in line and line.split("://", 1)[0].lower() in PROTOCOLS:
             links.append(line)
+    if asia_only:
+        links = [l for l in links if link_country(l) in ASIA_CODES]
     return links[:PER_SOURCE_CAP]
 
 
@@ -330,7 +353,7 @@ def main():
     all_nodes, seen, stats = [], set(), []
     for source, url in SOURCES:
         try:
-            links = fetch_links(url)
+            links = fetch_links(url, asia_only=source in ASIA_ONLY_SOURCES)
         except Exception as e:
             stats.append({"source": source, "fetched": 0, "error": str(e)[:80]})
             print(f"{source}: fetch failed {e}")

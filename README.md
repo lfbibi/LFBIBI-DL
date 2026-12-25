@@ -36,6 +36,7 @@ Clash 与 sing-box 配置里带「自动测速」组，会自动选延迟最低�
 - chengaopan/AutoMergePublicNodes
 - free18/v2ray
 - ches2010/free-sub
+- igareck/vpn-configs-for-russia（黑名单全量，仅保留亚洲节点）
 
 每轮统计见 `status.json`。
 
