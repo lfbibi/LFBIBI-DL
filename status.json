@@ -2,26 +2,26 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 91,
-    "trojan": 15,
-    "vless": 177,
-    "vmess": 17
+    "ss": 81,
+    "trojan": 19,
+    "vless": 184,
+    "vmess": 16
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
       "fetched": 20,
-      "kept": 19
+      "kept": 18
     },
     {
       "source": "free-nodes/v2rayfree",
       "fetched": 61,
-      "kept": 55
+      "kept": 54
     },
     {
       "source": "snakem982/proxypool",
       "fetched": 61,
-      "kept": 50
+      "kept": 54
     },
     {
       "source": "roosterkid/openproxylist",
@@ -60,9 +60,9 @@
     },
     {
       "source": "igareck/vpn-configs-for-russia",
-      "fetched": 98,
-      "kept": 58
+      "fetched": 133,
+      "kept": 61
     }
   ],
-  "updated_at": "2026-12-26T06:14:52Z"
+  "updated_at": "2026-12-26T07:36:59Z"
 }
