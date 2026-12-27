@@ -2,36 +2,36 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 63,
-    "trojan": 12,
-    "vless": 207,
-    "vmess": 18
+    "ss": 74,
+    "trojan": 14,
+    "vless": 201,
+    "vmess": 11
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
       "fetched": 20,
-      "kept": 20
+      "kept": 17
     },
     {
       "source": "free-nodes/v2rayfree",
       "fetched": 61,
-      "kept": 55
+      "kept": 54
     },
     {
       "source": "snakem982/proxypool",
       "fetched": 63,
-      "kept": 60
+      "kept": 59
     },
     {
       "source": "roosterkid/openproxylist",
       "fetched": 150,
-      "kept": 136
+      "kept": 138
     },
     {
       "source": "Alirewa/V2ray-Configs",
       "fetched": 100,
-      "kept": 99
+      "kept": 98
     },
     {
       "source": "haiwanai/free-nodes",
@@ -46,7 +46,7 @@
     {
       "source": "chengaopan/AutoMergePublicNodes",
       "fetched": 150,
-      "kept": 70
+      "kept": 71
     },
     {
       "source": "free18/v2ray",
@@ -64,5 +64,5 @@
       "kept": 65
     }
   ],
-  "updated_at": "2026-12-27T07:36:12Z"
+  "updated_at": "2026-12-27T08:24:32Z"
 }
