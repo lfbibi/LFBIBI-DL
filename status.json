@@ -2,41 +2,41 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 96,
-    "trojan": 13,
-    "vless": 174,
-    "vmess": 17
+    "ss": 94,
+    "trojan": 16,
+    "vless": 176,
+    "vmess": 14
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
-      "fetched": 11,
-      "kept": 10
+      "fetched": 13,
+      "kept": 11
     },
     {
       "source": "free-nodes/v2rayfree",
-      "fetched": 61,
-      "kept": 55
+      "fetched": 0,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "source": "snakem982/proxypool",
       "fetched": 54,
-      "kept": 51
+      "kept": 53
     },
     {
       "source": "roosterkid/openproxylist",
       "fetched": 150,
-      "kept": 143
+      "kept": 141
     },
     {
       "source": "Alirewa/V2ray-Configs",
       "fetched": 100,
-      "kept": 99
+      "kept": 98
     },
     {
       "source": "haiwanai/free-nodes",
       "fetched": 150,
-      "kept": 45
+      "kept": 52
     },
     {
       "source": "freenodess/freenodess",
@@ -46,7 +46,7 @@
     {
       "source": "chengaopan/AutoMergePublicNodes",
       "fetched": 150,
-      "kept": 78
+      "kept": 77
     },
     {
       "source": "free18/v2ray",
@@ -56,13 +56,13 @@
     {
       "source": "ches2010/free-sub",
       "fetched": 150,
-      "kept": 19
+      "kept": 21
     },
     {
       "source": "igareck/vpn-configs-for-russia",
-      "fetched": 117,
-      "kept": 26
+      "fetched": 91,
+      "kept": 27
     }
   ],
-  "updated_at": "2026-12-29T00:24:32Z"
+  "updated_at": "2026-12-29T02:54:24Z"
 }

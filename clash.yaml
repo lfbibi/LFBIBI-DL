@@ -7,270 +7,98 @@ ipv6: false
 proxies:
   - name: "🇺🇸 美国 | USA"
     type: vless
-    server: "188.114.97.6"
-    port: 2083
-    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    server: "199.232.153.242"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     udp: true
     tls: true
-    servername: "site.check-looks.space"
+    servername: "anecdotal-part.video-streams.org"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/"
+      path: "/ws"
       headers:
-        Host: "site.check-looks.space"
-  - name: "@Alirewa-S1-36"
+        Host: "anecdotal-part.video-streams.org"
+  - name: "@Alirewa-S1-17"
     type: trojan
-    server: "188.114.96.1"
-    port: 2083
-    password: "nzrc4ma4087c1ukr"
-    udp: true
-    tls: true
-    servername: "dl2.rahetejarat.com"
-    client-fingerprint: "chrome"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
-    type: vless
-    server: "104.19.178.127"
+    server: "146.75.59.186"
     port: 443
-    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+    password: "lDU6Jpl4nSXA-x4sWmb1LQ"
     udp: true
     tls: true
-    servername: "mmdv2.pages.dev"
-    client-fingerprint: "randomized"
+    servername: "cdn.akamai.steamstatic.com"
     network: ws
     ws-opts:
-      path: "/?ed=2048"
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
-        Host: "mmdv2.pages.dev"
-  - name: "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
+        Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
+  - name: "@v2naptv+🇳🇴"
     type: vless
-    server: "161.145.150.11"
-    port: 443
-    uuid: "d78497b1-5298-4337-852f-fe38ac6a9222"
-    udp: true
-    tls: true
-    servername: "cdn.hinata.ir"
-    client-fingerprint: "chrome"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "cdn.hinata.ir"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
-    type: vless
-    server: "104.17.227.60"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
-    udp: true
-    tls: true
-    servername: "936a99B4.Vde5-MlX81LANeo.pAgES.dEv"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/KkhHL0gsSoZ7M6id/ZGU1Lm1lcmxpbm56Lmxpbms=?ed=2560"
-      headers:
-        Host: "936a99B4.vDE5-MLx81LANeO.pAgeS.DEV"
-  - name: "@Hope_Net-join-us-on-Telegram"
-    type: vless
-    server: "104.18.203.232"
-    port: 443
-    uuid: "9351f1e5-97cb-4a80-9050-63bc72ba5c1f"
-    udp: true
-    tls: true
-    servername: "bpb-worker-panel-2u1.pages.dev"
-    client-fingerprint: "firefox"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "bpb-worker-panel-2u1.pages.dev"
-  - name: "@V2ray_Alpha-54"
-    type: vless
-    server: "188.114.96.3"
-    port: 8443
-    uuid: "88d05a33-ff36-415d-9d2c-7e1e8468e7e8"
-    udp: true
-  - name: "@v2rayland02🌐"
-    type: vless
-    server: "45.130.125.160"
-    port: 443
-    uuid: "ea33fc71-2ce3-48e1-93fb-e36142c1e1ee"
-    udp: true
-  - name: "[🛜]"
-    type: vless
-    server: "104.16.63.239"
+    server: "151.101.131.1"
     port: 80
-    uuid: "04969b01-ac6a-4056-b5cd-852ccf45f100"
+    uuid: "cefffd1d-cc58-4560-b4d1-44f1af528f30"
     udp: true
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "netherlands.vipserver14.workers.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
-    type: vless
-    server: "172.67.204.183"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
-    udp: true
-    tls: true
-    servername: "936a99B4.Vde5-MlX81LANeo.pAgES.dEv"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/KkhHL0gsSoZ7M6id/ZGU1Lm1lcmxpbm56Lmxpbms=?ed=2560"
-      headers:
-        Host: "936a99B4.vDE5-MLx81LANeO.pAgeS.DEV"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
-    type: vless
-    server: "104.19.88.15"
-    port: 443
-    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
-    udp: true
-    tls: true
-    servername: "mmdv2.pages.dev"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "mmdv2.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
-    type: vless
-    server: "104.19.81.120"
-    port: 443
-    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
-    udp: true
-    tls: true
-    servername: "mmdv2.pages.dev"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "mmdv2.pages.dev"
-  - name: "TelegramID(@Outline_Vpn)+261"
-    type: vless
-    server: "104.16.54.14"
-    port: 443
-    uuid: "3cdbc462-6272-4c2a-9a2d-1525a81c7dfa"
-    udp: true
-    tls: true
-    servername: "xeeqi.kevani8800.workers.dev"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/?ed"
-      headers:
-        Host: "xeeqi.kevani8800.workers.dev"
-  - name: "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
-    type: vless
-    server: "104.17.22.84"
-    port: 80
-    uuid: "435bda4c-fe5e-42c9-a3ad-15334943b38a"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "us1.rtacg.com"
-  - name: "@Hope_Net-join-us-on-Telegram #2"
-    type: vless
-    server: "188.114.96.3"
-    port: 2082
-    uuid: "b0138d55-a493-4dc3-9932-c6f0391707c1"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "malaysiadj.card-937.workers.dev"
-  - name: "@vless_vmess"
-    type: vless
-    server: "188.114.96.2"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
-    udp: true
-    tls: true
-    servername: "miumiUMadReKoSE.pAgES.dEv"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "MIumIumADrEkOsE.pAGeS.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
-    type: vless
-    server: "172.66.47.90"
-    port: 8443
-    uuid: "a2b4d9d3-3773-4c39-9669-6e24bfc3b33b"
-    udp: true
-    tls: true
-    servername: "pardazeshvpn-tg66.pages.dev"
-    client-fingerprint: "random"
-    network: ws
-    ws-opts:
-      path: "/Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN?ed=2048"
-      headers:
-        Host: "pardazeshvpn-tg66.pages.dev"
-  - name: "JP VLESS-27 | free-nodes"
-    type: vless
-    server: "104.18.32.1"
-    port: 443
-    uuid: "80594c83-d684-48e5-a5fc-ee08fcba622c"
-    udp: true
-    tls: true
-    servername: "vless.kingdudu.top"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/vless-cf-ws"
-      headers:
-        Host: "vless.kingdudu.top"
-  - name: "🇩🇪 德国 | DEU"
-    type: vless
-    server: "208.103.161.98"
-    port: 443
-    uuid: "4abc0bd1-3eac-4715-b248-c77418a0c8a1"
-    udp: true
-    tls: true
-    servername: "static.zeduium.com"
-    client-fingerprint: "firefox"
-    alpn: ["h3", "h2", "http/1.1"]
   - name: "🇺🇸 美国 | USA #2"
     type: vless
-    server: "151.101.21.242"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    server: "129.146.20.52"
+    port: 52709
+    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
     udp: true
-    tls: true
-    servername: "imaginary-warren.video-streams.org"
-    client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/ws"
+      path: "/"
       headers:
-        Host: "imaginary-warren.video-streams.org"
-  - name: "🇺🇸 美国 | USA #3"
+        Host: "129.146.20.52"
+  - name: "美国+CloudFlare节点"
     type: vless
-    server: "151.101.65.242"
+    server: "172.67.75.172"
     port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    uuid: "386d67dc-bf88-49fd-a570-301cbb013a33"
     udp: true
     tls: true
-    servername: "barbered-mattocks.video-streams.org"
+    servername: "9t94rOaC1ew8n93SdrQ.pAgeS.DEV"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560"
+      headers:
+        Host: "9t94roac1ew8n93sdrq.pages.dev"
+  - name: "美国+CloudFlare节点 #2"
+    type: vless
+    server: "172.67.67.89"
+    port: 2096
+    uuid: "87f11bac-7d5a-408b-877b-5436bf9a1485"
+    udp: true
+    tls: true
+    servername: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
-      path: "/ws"
+      path: "/novels/torrent/teacher/pasargadco"
       headers:
-        Host: "barbered-mattocks.video-streams.org"
-  - name: "@Alirewa-S1-12"
+        Host: "sayna-marazazian-try3324xyzcvbsfdg.pages.dev"
+  - name: "🇺🇸[openproxylist.com] ss-US"
+    type: ss
+    server: "158.173.4.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] vless-US"
+    type: vless
+    server: "148.135.86.162"
+    port: 10000
+    uuid: "327b1113-049e-4256-8d72-8815643dbb65"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "addons.mozilla.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU"
+      short-id: "a1b2c3d4"
+  - name: "@Alirewa-S1-11"
     type: trojan
     server: "45.128.76.242"
     port: 443
@@ -284,20 +112,7 @@ proxies:
       path: "/assignment"
       headers:
         Host: "www.trusteeforward.com"
-  - name: "@Alirewa-S1-14"
-    type: trojan
-    server: "109.234.211.66"
-    port: 8443
-    password: "trojan"
-    udp: true
-    tls: true
-    servername: "store.timimi.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "store.timimi.dpdns.org"
-  - name: "@Alirewa-S1-17"
+  - name: "@Alirewa-S1-15"
     type: trojan
     server: "188.114.97.6"
     port: 443
@@ -312,20 +127,7 @@ proxies:
       path: "/ed=mitivpn"
       headers:
         Host: "wwww.95r.ir"
-  - name: "@Alirewa-S1-19"
-    type: trojan
-    server: "146.75.59.186"
-    port: 443
-    password: "lDU6Jpl4nSXA-x4sWmb1LQ"
-    udp: true
-    tls: true
-    servername: "cdn.akamai.steamstatic.com"
-    network: ws
-    ws-opts:
-      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
-      headers:
-        Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
-  - name: "@Alirewa-S1-33"
+  - name: "@Alirewa-S1-31"
     type: trojan
     server: "104.16.183.101"
     port: 443
@@ -338,7 +140,7 @@ proxies:
       path: "/update"
       headers:
         Host: "tws23.kallepache.store"
-  - name: "@Hope_Net-join-us-on-Telegram #3"
+  - name: "@Hope_Net-join-us-on-Telegram"
     type: vless
     server: "188.42.145.159"
     port: 443
@@ -367,20 +169,6 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: "mmdv2.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
-    type: vless
-    server: "104.26.7.5"
-    port: 443
-    uuid: "66af69cb-128f-4dd7-9db1-40ec31d2b9b9"
-    udp: true
-    tls: true
-    servername: "cddtw.sdb5j.workers.dev"
-    client-fingerprint: "randomized"
-    network: ws
-    ws-opts:
-      path: "/Tel-@warphiddify?ed=2048"
-      headers:
-        Host: "cddtw.sdb5j.workers.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.24.196.20:443"
     type: vless
     server: "104.24.196.20"
@@ -485,21 +273,6 @@ proxies:
       path: "/"
       headers:
         Host: "us1.rtacg.com"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
-    type: vless
-    server: "172.66.213.5"
-    port: 2053
-    uuid: "4dff7215-1e48-4b7b-8a2f-8fe0be2ac6a8"
-    udp: true
-    tls: true
-    servername: "jetfreewarp.pages.dev"
-    client-fingerprint: "chrome"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/?ed=2560"
-      headers:
-        Host: "jetfreewarp.pages.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.66.93:443"
     type: vless
     server: "104.21.66.93"
@@ -527,21 +300,20 @@ proxies:
       path: "/Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN?ed=2048"
       headers:
         Host: "pardazeshvpn-tg48.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
     type: vless
-    server: "172.67.223.232"
+    server: "104.19.178.127"
     port: 443
-    uuid: "3575bdad-99d2-4742-a3ed-c7fc7bdaa60d"
+    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
     udp: true
     tls: true
-    servername: "maRgBarSEFASEd-molA-cHApI-moJaHED.PaGeS.Dev"
-    client-fingerprint: "chrome"
-    alpn: ["h2", "http/1.1"]
+    servername: "mmdv2.pages.dev"
+    client-fingerprint: "randomized"
     network: ws
     ws-opts:
-      path: "/"
+      path: "/?ed=2048"
       headers:
-        Host: "MARgBarsefASEd-MOlA-CHapI-MOJaheD.PAGes.deV"
+        Host: "mmdv2.pages.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.179.196:443"
     type: vless
     server: "104.19.179.196"
@@ -556,46 +328,51 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: "mmdv2.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
     type: vless
-    server: "104.17.75.210"
+    server: "188.114.99.119"
     port: 443
-    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
     udp: true
     tls: true
-    servername: "mmdv2.pages.dev"
+    servername: "73FF2b24.BpB-panEl-B1q.PAgeS.dEV"
     client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "/?ed=2048"
+      path: "/M7OU55KeTRvP46UJ?ed=2560"
       headers:
-        Host: "mmdv2.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
+        Host: "73fF2B24.BPb-paneL-b1Q.PagEs.DEV"
+  - name: "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
     type: vless
-    server: "172.66.192.70"
+    server: "161.145.150.11"
     port: 443
-    uuid: "ada35bae-0fde-41a1-b302-f5d97aadf648"
+    uuid: "d78497b1-5298-4337-852f-fe38ac6a9222"
     udp: true
     tls: true
-    servername: "mindroom-5cz.pages.dev"
+    servername: "cdn.hinata.ir"
     client-fingerprint: "chrome"
     alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "@MIND_ROOM2/?ed=2560"
+      path: "/"
       headers:
-        Host: "mindroom-5cz.pages.dev"
-  - name: "TelegramID(@Outline_Vpn)+265"
+        Host: "cdn.hinata.ir"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
     type: vless
-    server: "104.26.6.95"
-    port: 80
-    uuid: "1f98b5cc-140f-46b4-987f-6936da9f2238"
+    server: "104.17.227.60"
+    port: 443
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
     udp: true
+    tls: true
+    servername: "936a99B4.Vde5-MlX81LANeo.pAgES.dEv"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "/?ed"
+      path: "/KkhHL0gsSoZ7M6id/ZGU1Lm1lcmxpbm56Lmxpbms=?ed=2560"
       headers:
-        Host: "crxre.ribiwa9933.workers.dev"
+        Host: "936a99B4.vDE5-MLx81LANeO.pAgeS.DEV"
   - name: "⚜️24@oneclickvpnkeys"
     type: vless
     server: "172.66.47.2"
@@ -625,20 +402,21 @@ proxies:
       path: "/"
       headers:
         Host: "mamAnE-FILTERchI.PageS.dEv"
-  - name: "@Hope_Net-join-us-on-Telegram #4"
+  - name: "@Hope_Net-join-us-on-Telegram #2"
     type: vless
-    server: "172.67.177.157"
+    server: "104.18.203.232"
     port: 443
-    uuid: "d74c90f6-fa52-47ea-82c5-b2763f2f2aac"
+    uuid: "9351f1e5-97cb-4a80-9050-63bc72ba5c1f"
     udp: true
     tls: true
-    servername: "worker-nameless-darkness-4e37.mamadworld7.workers.dev"
-    client-fingerprint: "randomized"
+    servername: "bpb-worker-panel-2u1.pages.dev"
+    client-fingerprint: "firefox"
+    alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "/?ed=2048"
+      path: "/?ed=2560"
       headers:
-        Host: "worker-nameless-darkness-4e37.mamadworld7.workers.dev"
+        Host: "bpb-worker-panel-2u1.pages.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.231:8443"
     type: vless
     server: "172.66.44.231"
@@ -667,7 +445,7 @@ proxies:
       path: "TELEGRAM-MARAMBASHI/?ed=2048"
       headers:
         Host: "mmdv2.pages.dev"
-  - name: "@Hope_Net-join-us-on-Telegram #5"
+  - name: "@Hope_Net-join-us-on-Telegram #3"
     type: vless
     server: "172.66.46.251"
     port: 443
@@ -682,21 +460,6 @@ proxies:
       path: "/"
       headers:
         Host: "BbF9c21a.TecHNETbpB.paGEs.dEv"
-  - name: "@Hope_Net-join-us-on-Telegram #6"
-    type: vless
-    server: "188.114.96.3"
-    port: 443
-    uuid: "a2f001eb-632b-4e05-b962-580b050ea46c"
-    udp: true
-    tls: true
-    servername: "ariAmEhr-447.PaGes.dEV"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/telegram-proxy_mtm-telegram-proxy_mtm-telegram-proxy_mtm?ed=2560"
-      headers:
-        Host: "ArIAmehR-447.PAgES.Dev"
   - name: "TelegramID(@Outline_Vpn)+260"
     type: vless
     server: "104.26.7.95"
@@ -708,7 +471,7 @@ proxies:
       path: "/?ed"
       headers:
         Host: "crxre.ribiwa9933.workers.dev"
-  - name: "TelegramID(@Outline_Vpn)+265 #2"
+  - name: "TelegramID(@Outline_Vpn)+265"
     type: vless
     server: "172.67.217.107"
     port: 80
@@ -732,21 +495,21 @@ proxies:
       path: "join.----------------Telegram-EiiiM----------------Telegram-EiiiM---------------.Telegram-EiiiM."
       headers:
         Host: "eiiim.danesh-bonyan.Store"
-  - name: "@Hope_Net-join-us-on-Telegram #7"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
     type: vless
-    server: "172.66.208.0"
+    server: "104.20.61.88"
     port: 443
-    uuid: "a5542579-59e9-4bd3-8d93-eb609f83e19b"
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
     udp: true
     tls: true
-    servername: "ARiAMeHr-eYQ.PAGeS.deV"
+    servername: "698Aa4AA.Swz-UUz-316.PageS.Dev"
     client-fingerprint: "randomized"
     alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "/?ed=2560"
+      path: "/Free_V2rng=?ed=2560"
       headers:
-        Host: "ArIamEHr-EYq.paGES.Dev"
+        Host: "698aa4aA.SwZ-uuz-316.pagEs.deV"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.146.118:8443"
     type: vless
     server: "172.64.146.118"
@@ -789,11 +552,35 @@ proxies:
     port: 443
     uuid: "4fb62e3f-7e6b-4caf-8c63-d4ea7c5d9795"
     udp: true
+  - name: "@V_2rayngVpn"
+    type: vless
+    server: "162.159.152.4"
+    port: 443
+    uuid: "e258977b-e413-4718-a3af-02d75492c349"
+    udp: true
+  - name: "@VPNSSHOCEAN"
+    type: vless
+    server: "172.64.158.2"
+    port: 2096
+    uuid: "3f0f36f5-f091-45c5-88c9-4bcc545b922c"
+    udp: true
+  - name: "ConfigV2RayNG"
+    type: vless
+    server: "104.21.40.34"
+    port: 443
+    uuid: "fef4a93d-eb4f-4657-b56b-32a0dc060045"
+    udp: true
   - name: "@ConfigV2RayNG👈🏻👈🏻سرورجدید"
     type: vless
     server: "172.64.152.23"
     port: 2052
     uuid: "2271c50f-ac7a-4d7f-8b04-64085b0daa56"
+    udp: true
+  - name: "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
+    type: vless
+    server: "104.18.203.232"
+    port: 2095
+    uuid: "b4d2cb44-6eaf-48e7-adcb-5a7c49bddd8d"
     udp: true
   - name: "@icv2ray"
     type: vless
@@ -819,6 +606,12 @@ proxies:
     port: 2082
     uuid: "b120f372-72a9-4f83-ac24-31af46946849"
     udp: true
+  - name: "@V2ray_Alpha-54"
+    type: vless
+    server: "188.114.96.3"
+    port: 8443
+    uuid: "88d05a33-ff36-415d-9d2c-7e1e8468e7e8"
+    udp: true
   - name: "vless #2"
     type: vless
     server: "104.17.234.114"
@@ -831,11 +624,11 @@ proxies:
     port: 443
     uuid: "65c1cef9-cfa8-460a-b583-9d2d7ff91a21"
     udp: true
-  - name: "🇺🇸@v2rayngvpn_1"
+  - name: "@v2rayland02🌐"
     type: vless
-    server: "172.66.156.81"
-    port: 80
-    uuid: "2c201338-436f-437b-b983-1f9d72405ff8"
+    server: "45.130.125.160"
+    port: 443
+    uuid: "ea33fc71-2ce3-48e1-93fb-e36142c1e1ee"
     udp: true
   - name: "@vpnbaz"
     type: trojan
@@ -884,19 +677,32 @@ proxies:
     port: 443
     uuid: "fef4a93d-eb4f-4657-b56b-32a0dc060045"
     udp: true
-  - name: "[🛜] #2"
+  - name: "[🛜]"
     type: vless
-    server: "15.204.97.219"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    server: "104.16.63.239"
+    port: 80
+    uuid: "04969b01-ac6a-4056-b5cd-852ccf45f100"
     udp: true
-    flow: "xtls-rprx-vision"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "netherlands.vipserver14.workers.dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
+    type: vless
+    server: "172.67.204.183"
+    port: 443
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    udp: true
     tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
+    servername: "936a99B4.Vde5-MlX81LANeo.pAgES.dEv"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/KkhHL0gsSoZ7M6id/ZGU1Lm1lcmxpbm56Lmxpbms=?ed=2560"
+      headers:
+        Host: "936a99B4.vDE5-MLx81LANeO.pAgeS.DEV"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
     type: vless
     server: "188.114.98.18"
@@ -938,6 +744,20 @@ proxies:
       path: "/?ed=2048"
       headers:
         Host: "xeeqi.kevani8800.workers.dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
+    type: vless
+    server: "104.19.88.15"
+    port: 443
+    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+    udp: true
+    tls: true
+    servername: "mmdv2.pages.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "mmdv2.pages.dev"
   - name: "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.58:443"
     type: vless
     server: "185.146.173.58"
@@ -967,21 +787,17 @@ proxies:
       path: "/"
       headers:
         Host: "KIng-KING-kING-kING.pages.deV"
-  - name: "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+  - name: "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
     type: vless
-    server: "185.146.173.59"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    server: "151.101.2.168"
+    port: 80
+    uuid: "1b8a2b1e-14b0-4373-d45f-f46d33c7bfca"
     udp: true
-    tls: true
-    servername: "E5BE193D.Mr-ArsHA-Devil.pAges.dEv"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
     network: ws
     ws-opts:
-      path: "/wKgZBlyJBp7MtUsH?ed=2560"
+      path: "/@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-"
       headers:
-        Host: "E5bE193d.Mr-Arsha-devIL.PAgEs.Dev"
+        Host: "aklisvpn.com"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.166:8443"
     type: vless
     server: "172.66.44.166"
@@ -1011,6 +827,19 @@ proxies:
       path: "/vless"
       headers:
         Host: "fR1-vlESs.SSHmax.XYz"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
+    type: vless
+    server: "104.21.235.164"
+    port: 443
+    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+    udp: true
+    tls: true
+    servername: "mmdv2.pages.dev"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "mmdv2.pages.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.111.59:443"
     type: vless
     server: "172.67.111.59"
@@ -1051,20 +880,20 @@ proxies:
       path: "/Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN?ed=2048"
       headers:
         Host: "pardazeshvpn-tg56.pages.dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
     type: vless
-    server: "172.67.73.163"
+    server: "104.19.81.120"
     port: 443
-    uuid: "a8a09765-7681-47ba-9ea0-e0ae79d51088"
+    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
     udp: true
     tls: true
-    servername: "t-netplus-4vx.pages.dev"
+    servername: "mmdv2.pages.dev"
     client-fingerprint: "randomized"
     network: ws
     ws-opts:
       path: "/?ed=2048"
       headers:
-        Host: "t-netplus-4vx.pages.dev"
+        Host: "mmdv2.pages.dev"
   - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.111.38:443"
     type: vless
     server: "104.17.111.38"
@@ -1080,18 +909,31 @@ proxies:
       path: "/"
       headers:
         Host: "MaMANE-FilTErChi.paGes.dEV"
-  - name: "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+  - name: "TelegramID(@Outline_Vpn)+261"
     type: vless
-    server: "104.17.21.178"
-    port: 2096
-    uuid: "7767dcb7-8f55-4fb0-8d65-aeb021d5f730"
+    server: "104.16.54.14"
+    port: 443
+    uuid: "3cdbc462-6272-4c2a-9a2d-1525a81c7dfa"
     udp: true
     tls: true
-    servername: "kanal.metesla.site"
+    servername: "xeeqi.kevani8800.workers.dev"
     client-fingerprint: "chrome"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "@global_net_vpn"
+    network: ws
+    ws-opts:
+      path: "/?ed"
+      headers:
+        Host: "xeeqi.kevani8800.workers.dev"
+  - name: "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
+    type: vless
+    server: "104.17.22.84"
+    port: 80
+    uuid: "435bda4c-fe5e-42c9-a3ad-15334943b38a"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "us1.rtacg.com"
   - name: "🔰49@oneclickvpnkeys"
     type: vless
     server: "172.67.163.103"
@@ -1164,7 +1006,32 @@ proxies:
       path: "TELEGRAM-MARAMBASHI/?ed=2048"
       headers:
         Host: "mmdv2.pages.dev"
-  - name: "@Hope_Net-join-us-on-Telegram #8"
+  - name: "@Hope_Net-join-us-on-Telegram #4"
+    type: vless
+    server: "188.114.96.3"
+    port: 2082
+    uuid: "b0138d55-a493-4dc3-9932-c6f0391707c1"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "malaysiadj.card-937.workers.dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
+    type: vless
+    server: "172.66.47.90"
+    port: 8443
+    uuid: "a2b4d9d3-3773-4c39-9669-6e24bfc3b33b"
+    udp: true
+    tls: true
+    servername: "pardazeshvpn-tg66.pages.dev"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN-Telegram:@PARDAZESHVPN?ed=2048"
+      headers:
+        Host: "pardazeshvpn-tg66.pages.dev"
+  - name: "@Hope_Net-join-us-on-Telegram #5"
     type: vless
     server: "172.67.204.84"
     port: 8443
@@ -1207,17 +1074,6 @@ proxies:
       path: "/"
       headers:
         Host: "telegram-falcunargo-eston.falcunar.asso.eu.org"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2..."
-    type: vless
-    server: "104.18.109.147"
-    port: 2052
-    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Telegram-XV2ry2?ed=2048"
-      headers:
-        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
     type: vless
     server: "104.26.13.31"
@@ -1229,20 +1085,6 @@ proxies:
       path: "/"
       headers:
         Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
-    type: vless
-    server: "172.66.214.132"
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    udp: true
-    tls: true
-    servername: "xx.jimobenpao.com"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/fp=chrome"
-      headers:
-        Host: "xx.jimobenpao.com"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
     type: vless
     server: "104.17.139.125"
@@ -1285,48 +1127,6 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "xx.jimobenpao.com"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | [BL]"
-    type: vless
-    server: "104.21.33.59"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    udp: true
-    tls: true
-    servername: "jp3.yohototo.top"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | [BL] #2"
-    type: vless
-    server: "104.21.70.21"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    udp: true
-    tls: true
-    servername: "jp3.yohototo.top"
-    client-fingerprint: "firefox"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | [BL] #3"
-    type: vless
-    server: "188.114.99.137"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    udp: true
-    tls: true
-    servername: "jp3.yohototo.top"
-    client-fingerprint: "firefox"
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
   - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]"
     type: vless
     server: "104.21.0.1"
@@ -1350,7 +1150,7 @@ proxies:
     udp: true
     tls: true
     servername: "jp3.yohototo.top"
-    client-fingerprint: "qq"
+    client-fingerprint: "edge"
     network: ws
     ws-opts:
       path: "/tyxyws"
@@ -1400,6 +1200,20 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #6"
     type: vless
+    server: "104.21.70.21"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "edge"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #7"
+    type: vless
     server: "104.21.70.228"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
@@ -1412,7 +1226,7 @@ proxies:
       path: "tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #7"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #8"
     type: vless
     server: "172.67.156.147"
     port: 443
@@ -1426,7 +1240,7 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #8"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #9"
     type: vless
     server: "172.67.217.240"
     port: 443
@@ -1434,13 +1248,13 @@ proxies:
     udp: true
     tls: true
     servername: "jp3.yohototo.top"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     network: ws
     ws-opts:
       path: "tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #9"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #10"
     type: vless
     server: "188.114.96.3"
     port: 443
@@ -1454,7 +1268,7 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #10"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #11"
     type: vless
     server: "188.114.97.3"
     port: 443
@@ -1462,22 +1276,7 @@ proxies:
     udp: true
     tls: true
     servername: "jp3.yohototo.top"
-    client-fingerprint: "firefox"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/tyxyws"
-      headers:
-        Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #11"
-    type: vless
-    server: "188.114.97.6"
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    udp: true
-    tls: true
-    servername: "jp3.yohototo.top"
-    client-fingerprint: "android"
+    client-fingerprint: "chrome"
     alpn: ["http/1.1"]
     network: ws
     ws-opts:
@@ -1485,6 +1284,21 @@ proxies:
       headers:
         Host: "jp3.yohototo.top"
   - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #12"
+    type: vless
+    server: "188.114.97.6"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "edge"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #13"
     type: vless
     server: "188.114.98.0"
     port: 443
@@ -1499,7 +1313,7 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #13"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #14"
     type: vless
     server: "188.114.99.0"
     port: 443
@@ -1509,6 +1323,20 @@ proxies:
     servername: "jp3.yohototo.top"
     client-fingerprint: "chrome"
     alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #15"
+    type: vless
+    server: "188.114.99.137"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "firefox"
     network: ws
     ws-opts:
       path: "/tyxyws"
@@ -1535,128 +1363,13 @@ proxies:
     udp: true
     tls: true
     servername: "orc.a56.me"
+    client-fingerprint: "safari"
+    alpn: ["http/1.1"]
     network: ws
     ws-opts:
       path: "/cdnws"
       headers:
         Host: "orc.a56.me"
-  - name: "@Alirewa-S1-13"
-    type: trojan
-    server: "208.103.161.248"
-    port: 443
-    password: "mitivpn"
-    udp: true
-    tls: true
-    servername: "shah.miti.lifeStyle"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/mitivpn?"
-      headers:
-        Host: "shah.miti.lifeStyle."
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
-    type: vless
-    server: "104.19.189.243"
-    port: 443
-    uuid: "f06ac303-e626-451d-bcfc-ee825ee69398"
-    udp: true
-    tls: true
-    servername: "aZadNEt-sEmEj.paGES.dEv"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "TELEGRAM-MARAMBASHI/?ed=2048"
-      headers:
-        Host: "AzAdnET-semEj.PaGes.Dev"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
-    type: vless
-    server: "188.114.99.119"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
-    udp: true
-    tls: true
-    servername: "73FF2b24.BpB-panEl-B1q.PAgeS.dEV"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/M7OU55KeTRvP46UJ?ed=2560"
-      headers:
-        Host: "73fF2B24.BPb-paneL-b1Q.PagEs.DEV"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
-    type: vless
-    server: "162.159.152.2"
-    port: 2053
-    uuid: "0527cbb1-de3c-4692-94c5-d5e51d46e3b5"
-    udp: true
-    tls: true
-    servername: "telegram-falcunargo-turky.falcunar.asso.eu.org"
-    client-fingerprint: "random"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "telegram-falcunargo-turky.falcunar.asso.eu.org"
-  - name: "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
-    type: vless
-    server: "141.193.213.20"
-    port: 2096
-    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
-    udp: true
-    tls: true
-    servername: "specialforces.asia"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "specialforces.asia"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
-    type: vless
-    server: "104.20.61.88"
-    port: 443
-    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
-    udp: true
-    tls: true
-    servername: "698Aa4AA.Swz-UUz-316.PageS.Dev"
-    client-fingerprint: "randomized"
-    alpn: ["h2", "http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/Free_V2rng=?ed=2560"
-      headers:
-        Host: "698aa4aA.SwZ-uuz-316.pagEs.deV"
-  - name: "ConfigV2RayNG"
-    type: vless
-    server: "104.21.40.34"
-    port: 443
-    uuid: "fef4a93d-eb4f-4657-b56b-32a0dc060045"
-    udp: true
-  - name: "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
-    type: vless
-    server: "104.18.203.232"
-    port: 2095
-    uuid: "b4d2cb44-6eaf-48e7-adcb-5a7c49bddd8d"
-    udp: true
-  - name: "@v2naptv+🇳🇴"
-    type: vless
-    server: "151.101.131.1"
-    port: 80
-    uuid: "cefffd1d-cc58-4560-b4d1-44f1af528f30"
-    udp: true
-  - name: "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
-    type: vless
-    server: "151.101.2.168"
-    port: 80
-    uuid: "1b8a2b1e-14b0-4373-d45f-f46d33c7bfca"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-@aklisvpn@aklisvpn-"
-      headers:
-        Host: "aklisvpn.com"
   - name: "🇸🇬 Singapore, Singapore (Jurong East) | #3"
     type: vless
     server: "188.114.99.0"
@@ -1672,13 +1385,313 @@ proxies:
       path: "/cdnws"
       headers:
         Host: "orc.a56.me"
-  - name: "@V_2rayngVpn"
+  - name: "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
     type: vless
-    server: "162.159.152.4"
-    port: 443
-    uuid: "e258977b-e413-4718-a3af-02d75492c349"
+    server: "141.193.213.20"
+    port: 2096
+    uuid: "76fbf097-5e11-4d39-9cb5-838960308c98"
     udp: true
-  - name: "@Alirewa-S1-70"
+    tls: true
+    servername: "specialforces.asia"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "specialforces.asia"
+  - name: "🇩🇪 德国 | DEU"
+    type: vless
+    server: "208.103.161.98"
+    port: 443
+    uuid: "4abc0bd1-3eac-4715-b248-c77418a0c8a1"
+    udp: true
+    tls: true
+    servername: "static.zeduium.com"
+    client-fingerprint: "firefox"
+    alpn: ["h3", "h2", "http/1.1"]
+  - name: "🇸🇬[openproxylist.com] vless-SG"
+    type: vless
+    server: "104.18.109.147"
+    port: 2052
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=2048"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+  - name: "@Alirewa-S1-12"
+    type: trojan
+    server: "109.234.211.66"
+    port: 8443
+    password: "trojan"
+    udp: true
+    tls: true
+    servername: "store.timimi.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "store.timimi.dpdns.org"
+  - name: "@Alirewa-S1-34"
+    type: trojan
+    server: "188.114.96.1"
+    port: 2083
+    password: "nzrc4ma4087c1ukr"
+    udp: true
+    tls: true
+    servername: "dl2.rahetejarat.com"
+    client-fingerprint: "chrome"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
+    type: vless
+    server: "104.26.7.5"
+    port: 443
+    uuid: "66af69cb-128f-4dd7-9db1-40ec31d2b9b9"
+    udp: true
+    tls: true
+    servername: "cddtw.sdb5j.workers.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/Tel-@warphiddify?ed=2048"
+      headers:
+        Host: "cddtw.sdb5j.workers.dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
+    type: vless
+    server: "104.19.189.243"
+    port: 443
+    uuid: "f06ac303-e626-451d-bcfc-ee825ee69398"
+    udp: true
+    tls: true
+    servername: "aZadNEt-sEmEj.paGES.dEv"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "TELEGRAM-MARAMBASHI/?ed=2048"
+      headers:
+        Host: "AzAdnET-semEj.PaGes.Dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+    type: vless
+    server: "172.67.223.232"
+    port: 443
+    uuid: "3575bdad-99d2-4742-a3ed-c7fc7bdaa60d"
+    udp: true
+    tls: true
+    servername: "maRgBarSEFASEd-molA-cHApI-moJaHED.PaGeS.Dev"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "MARgBarsefASEd-MOlA-CHapI-MOJaheD.PAGes.deV"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
+    type: vless
+    server: "104.17.75.210"
+    port: 443
+    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+    udp: true
+    tls: true
+    servername: "mmdv2.pages.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "mmdv2.pages.dev"
+  - name: "@Hope_Net-join-us-on-Telegram #6"
+    type: vless
+    server: "172.67.177.157"
+    port: 443
+    uuid: "d74c90f6-fa52-47ea-82c5-b2763f2f2aac"
+    udp: true
+    tls: true
+    servername: "worker-nameless-darkness-4e37.mamadworld7.workers.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "worker-nameless-darkness-4e37.mamadworld7.workers.dev"
+  - name: "@Hope_Net-join-us-on-Telegram #7"
+    type: vless
+    server: "188.114.96.3"
+    port: 443
+    uuid: "a2f001eb-632b-4e05-b962-580b050ea46c"
+    udp: true
+    tls: true
+    servername: "ariAmEhr-447.PaGes.dEV"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/telegram-proxy_mtm-telegram-proxy_mtm-telegram-proxy_mtm?ed=2560"
+      headers:
+        Host: "ArIAmehR-447.PAgES.Dev"
+  - name: "🇺🇸@v2rayngvpn_1"
+    type: vless
+    server: "172.66.156.81"
+    port: 80
+    uuid: "2c201338-436f-437b-b983-1f9d72405ff8"
+    udp: true
+  - name: "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+    type: vless
+    server: "185.146.173.59"
+    port: 443
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    udp: true
+    tls: true
+    servername: "E5BE193D.Mr-ArsHA-Devil.pAges.dEv"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/wKgZBlyJBp7MtUsH?ed=2560"
+      headers:
+        Host: "E5bE193d.Mr-Arsha-devIL.PAgEs.Dev"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
+    type: vless
+    server: "162.159.152.2"
+    port: 2053
+    uuid: "0527cbb1-de3c-4692-94c5-d5e51d46e3b5"
+    udp: true
+    tls: true
+    servername: "telegram-falcunargo-turky.falcunar.asso.eu.org"
+    client-fingerprint: "random"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "telegram-falcunargo-turky.falcunar.asso.eu.org"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+    type: vless
+    server: "172.67.73.163"
+    port: 443
+    uuid: "a8a09765-7681-47ba-9ea0-e0ae79d51088"
+    udp: true
+    tls: true
+    servername: "t-netplus-4vx.pages.dev"
+    client-fingerprint: "randomized"
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: "t-netplus-4vx.pages.dev"
+  - name: "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+    type: vless
+    server: "104.17.21.178"
+    port: 2096
+    uuid: "7767dcb7-8f55-4fb0-8d65-aeb021d5f730"
+    udp: true
+    tls: true
+    servername: "kanal.metesla.site"
+    client-fingerprint: "chrome"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "@global_net_vpn"
+  - name: "@vless_vmess"
+    type: vless
+    server: "188.114.96.2"
+    port: 443
+    uuid: "89b3cbba-e6ac-485a-9481-976a0415eab9"
+    udp: true
+    tls: true
+    servername: "miumiUMadReKoSE.pAgES.dEv"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "MIumIumADrEkOsE.pAGeS.dev"
+  - name: "🇺🇸 美国 | USA #3"
+    type: vless
+    server: "188.114.97.6"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+  - name: "TelegramID(@Outline_Vpn)+265 #2"
+    type: vless
+    server: "104.26.6.95"
+    port: 80
+    uuid: "1f98b5cc-140f-46b4-987f-6936da9f2238"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/?ed"
+      headers:
+        Host: "crxre.ribiwa9933.workers.dev"
+  - name: "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #16"
+    type: vless
+    server: "104.21.33.59"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "ios"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "🇺🇸 美国 | USA #4"
+    type: vless
+    server: "45.43.206.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇸 美国 | USA #5"
+    type: vless
+    server: "151.101.65.242"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    udp: true
+    tls: true
+    servername: "barbered-mattocks.video-streams.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "barbered-mattocks.video-streams.org"
+  - name: "🇺🇸US_2|1.7MB/s"
+    type: vmess
+    server: "163.192.11.87"
+    port: 2086
+    uuid: "d42471c0-1e0a-49f2-888c-3629869e4d78"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/d42471c0-1e0a-49f2-888c-3629869e4d78-vm"
+      headers:
+        Host: "www.bing.com"
+  - name: "🇺🇸[openproxylist.com] ss-US #2"
+    type: ss
+    server: "185.116.173.9"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-67"
     type: vless
     server: "render.com"
     port: 443
@@ -1687,47 +1700,14 @@ proxies:
     tls: true
     servername: "us-cdn.nexavps.com.tr"
     client-fingerprint: "chrome"
-  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
-    type: vless
-    server: "104.21.235.164"
-    port: 443
-    uuid: "d9eb0df3-3190-4447-86b6-656fe5ff1119"
+  - name: "🇺🇸[openproxylist.com] ss-US #3"
+    type: ss
+    server: "185.116.173.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
     udp: true
-    tls: true
-    servername: "mmdv2.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "mmdv2.pages.dev"
-  - name: "@Alirewa-S1-4"
-    type: trojan
-    server: "www.wto.org"
-    port: 8443
-    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
-    udp: true
-    tls: true
-    servername: "jiangjc.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "jiangjc.pages.dev"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
-    type: vless
-    server: "www.hltv.org"
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    udp: true
-    tls: true
-    servername: "xx.jimobenpao.com"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/fp=chrome"
-      headers:
-        Host: "xx.jimobenpao.com"
-  - name: "@Alirewa-S1-55"
+  - name: "@Alirewa-S1-52"
     type: vless
     server: "love.ns.cloudflare.com"
     port: 443
@@ -1743,51 +1723,6 @@ proxies:
         Host: "deicl.redstone-vex.sbs"
   - name: "@Alirewa-S1-62"
     type: vless
-    server: "perplexity.ai"
-    port: 443
-    uuid: "a524f83d-803d-410d-adbe-298c01b13675"
-    udp: true
-    tls: true
-    servername: "moon.subgift24.bond"
-    client-fingerprint: "unsafe"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/t.me-SubGift"
-      headers:
-        Host: "moon.subgift24.bond"
-  - name: "@VPNSSHOCEAN"
-    type: vless
-    server: "172.64.158.2"
-    port: 2096
-    uuid: "3f0f36f5-f091-45c5-88c9-4bcc545b922c"
-    udp: true
-  - name: "🇺🇸 美国 03"
-    type: vless
-    server: "152.67.255.223"
-    port: 443
-    uuid: "21c3e20d-f0e2-4d6c-b489-bc8801686fed"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "152.67.255.223"
-  - name: "🇺🇸US_2|1.7MB/s"
-    type: vmess
-    server: "163.192.11.87"
-    port: 2086
-    uuid: "d42471c0-1e0a-49f2-888c-3629869e4d78"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/d42471c0-1e0a-49f2-888c-3629869e4d78-vm"
-      headers:
-        Host: "www.bing.com"
-  - name: "@Alirewa-S1-65"
-    type: vless
     server: "www.speedtest.net"
     port: 8443
     uuid: "dd3b59f1-1fa8-44f2-b188-45d8929a08ae"
@@ -1800,54 +1735,124 @@ proxies:
       path: "/sg-melbi"
       headers:
         Host: "ch2.talanetwork.eu.org"
-  - name: "US VLESS-58 | free-nodes"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2"
     type: vless
-    server: "107.172.214.195"
-    port: 443
-    uuid: "2af77824-f83d-4f50-9dd0-560bb6e7cd45"
+    server: "173.232.182.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "academy.nvidia.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo"
-      short-id: ""
-  - name: "🇺🇸[openproxylist.com] ss-US"
-    type: ss
-    server: "185.116.173.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #2"
-    type: ss
-    server: "185.116.173.18"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #3"
-    type: ss
-    server: "66.163.114.246"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
   - name: "瑞典+V2CROSS.COM"
     type: vless
-    server: "guessable-turnpikes.cdn-content.com"
+    server: "piracy-android.video-streams.org"
     port: 443
     uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     udp: true
     tls: true
-    servername: "guessable-turnpikes.cdn-content.com"
+    servername: "piracy-android.video-streams.org"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "piracy-android.video-streams.org"
+  - name: "[🛜] #2"
+    type: vless
+    server: "15.204.97.219"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "@Alirewa-S1-44"
+    type: vless
+    server: "www.speedtest.net"
+    port: 443
+    uuid: "5879d109-8c92-448a-801b-3f3989019934"
+    udp: true
+    tls: true
+    servername: "pages.dev"
+    network: ws
+    ws-opts:
+      path: "/@InjastVpn?ed=2048"
+      headers:
+        Host: "free-palestine.pages.dev"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1..."
+    type: vless
+    server: "2.27.197.1"
+    port: 443
+    uuid: "3835ddf1-0858-47f9-9bf4-38e6b9db5aa2"
+    udp: true
+    tls: true
+    servername: "1.1.1.1"
+    client-fingerprint: "firefox"
+  - name: "🇺🇸 美国 | USA #6"
+    type: vless
+    server: "151.101.21.242"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    udp: true
+    tls: true
+    servername: "imaginary-warren.video-streams.org"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
       path: "/ws"
       headers:
-        Host: "guessable-turnpikes.cdn-content.com"
+        Host: "imaginary-warren.video-streams.org"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
+    type: vless
+    server: "172.66.213.5"
+    port: 2053
+    uuid: "4dff7215-1e48-4b7b-8a2f-8fe0be2ac6a8"
+    udp: true
+    tls: true
+    servername: "jetfreewarp.pages.dev"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "jetfreewarp.pages.dev"
+  - name: "@Hope_Net-join-us-on-Telegram #8"
+    type: vless
+    server: "172.66.208.0"
+    port: 443
+    uuid: "a5542579-59e9-4bd3-8d93-eb609f83e19b"
+    udp: true
+    tls: true
+    servername: "ARiAMeHr-eYQ.PAGeS.deV"
+    client-fingerprint: "randomized"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "ArIamEHr-EYq.paGES.Dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    type: vless
+    server: "172.66.214.132"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    udp: true
+    tls: true
+    servername: "xx.jimobenpao.com"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "xx.jimobenpao.com"
   - name: "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [ #2"
     type: vless
     server: "news.zoom.us"
@@ -1862,20 +1867,243 @@ proxies:
       path: "/"
       headers:
         Host: "specialforces.asia"
-  - name: "🇺🇸 美国 | USA #4"
+  - name: "瑞典+V2CROSS.COM #2"
     type: vless
-    server: "45.43.206.43"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "imaginary-warren.video-streams.org"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     udp: true
-    flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
+    servername: "imaginary-warren.video-streams.org"
     client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "@Alirewa-S1-40"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "imaginary-warren.video-streams.org"
+  - name: "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
+    type: vless
+    server: "172.66.192.70"
+    port: 443
+    uuid: "ada35bae-0fde-41a1-b302-f5d97aadf648"
+    udp: true
+    tls: true
+    servername: "mindroom-5cz.pages.dev"
+    client-fingerprint: "chrome"
+    alpn: ["h2", "http/1.1"]
+    network: ws
+    ws-opts:
+      path: "@MIND_ROOM2/?ed=2560"
+      headers:
+        Host: "mindroom-5cz.pages.dev"
+  - name: "@Alirewa-S1-59"
+    type: vless
+    server: "perplexity.ai"
+    port: 443
+    uuid: "a524f83d-803d-410d-adbe-298c01b13675"
+    udp: true
+    tls: true
+    servername: "moon.subgift24.bond"
+    client-fingerprint: "unsafe"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "moon.subgift24.bond"
+  - name: "🇺🇸[openproxylist.com] ss-US #4"
+    type: ss
+    server: "66.163.114.246"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-5"
+    type: trojan
+    server: "cnamemc1.cdncisco4.co"
+    port: 443
+    password: "63779501-4c22-4a03-83d3-9f611b227e7b"
+    udp: true
+    tls: true
+    servername: "c1mc.cdncisco4.co"
+    network: ws
+    ws-opts:
+      path: "/422Kdfwzf49IxeZJa"
+      headers:
+        Host: "c1mc.cdncisco4.co"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+    type: vless
+    server: "www.hltv.org"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    udp: true
+    tls: true
+    servername: "xx.jimobenpao.com"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "xx.jimobenpao.com"
+  - name: "瑞典+V2CROSS.COM #3"
+    type: vless
+    server: "anecdotal-part.video-streams.org"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    udp: true
+    tls: true
+    servername: "anecdotal-part.video-streams.org"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "anecdotal-part.video-streams.org"
+  - name: "🇺🇸[openproxylist.com] ss-US #5"
+    type: ss
+    server: "167.88.63.29"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-4"
+    type: trojan
+    server: "cnamemt.ciscocdn1.live"
+    port: 443
+    password: "4d706727-996f-4427-930d-60f3bd414cf9"
+    udp: true
+    tls: true
+    servername: "c2mt.ciscocdn1.live"
+    network: ws
+    ws-opts:
+      path: "/rDCYQta83d0oPABKBhcIX"
+      headers:
+        Host: "c2mt.ciscocdn1.live"
+  - name: "@Alirewa-S1-6"
+    type: trojan
+    server: "cnamemc.ciscocdn1.live"
+    port: 443
+    password: "5de2dfab-28e4-4773-b0d3-8d43da0d9ac3"
+    udp: true
+    tls: true
+    servername: "c3mc.ciscocdn1.live"
+    network: ws
+    ws-opts:
+      path: "/ywQ9KSLI4ZBm9wOAXUaN"
+      headers:
+        Host: "c3mc.ciscocdn1.live"
+  - name: "@Alirewa-S1-96"
+    type: trojan
+    server: "uk1.trojanvh.xyz"
+    port: 80
+    password: "b640d791-ff83-4300-b509-c2a02f97f167"
+    udp: true
+    tls: true
+  - name: "🇺🇸[openproxylist.com] ss-US #6"
+    type: ss
+    server: "216.122.186.45"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "瑞典+V2CROSS.COM #4"
+    type: vless
+    server: "guessable-turnpikes.cdn-content.com"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    udp: true
+    tls: true
+    servername: "guessable-turnpikes.cdn-content.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "guessable-turnpikes.cdn-content.com"
+  - name: "🇭🇰 香港 | HKG"
+    type: vless
+    server: "tool.toolfable.com"
+    port: 443
+    uuid: "9015df98-bede-40a9-a3ea-bd7b9973b48d"
+    udp: true
+    tls: true
+    servername: "tool.toolfable.com"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/70079ed6b1a3"
+      headers:
+        Host: "tool.toolfable.com"
+  - name: "🇺🇸[openproxylist.com] ss-US #7"
+    type: ss
+    server: "23.108.41.72"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-3..."
+    type: vless
+    server: "www.getlucky.com"
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/Telegram🇨🇳 @WangCai2fp=chromesecurity=tls"
+      headers:
+        Host: "vp60.cc.cd"
+  - name: "美国+加利福尼亚州洛杉矶QuadraNet数据中心"
+    type: vless
+    server: "66.154.108.187"
+    port: 443
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    udp: true
+    tls: true
+    servername: "v5-4b5.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "v5-4b5.pages.dev"
+  - name: "🇺🇸[openproxylist.com] ss-US #8"
+    type: ss
+    server: "216.106.176.112"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #9"
+    type: ss
+    server: "67.220.74.31"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸 美国 | USA #7"
+    type: vless
+    server: "140.248.145.242"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    udp: true
+    tls: true
+    servername: "piracy-android.video-streams.org"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "piracy-android.video-streams.org"
+  - name: "🇺🇸[openproxylist.com] ss-US #10"
+    type: ss
+    server: "38.99.82.25"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-36"
     type: vless
     server: "adheres-scruple.quick-cdn.net"
     port: 443
@@ -1890,158 +2118,7 @@ proxies:
       path: "/ws"
       headers:
         Host: "adheres-scruple.quick-cdn.net"
-  - name: "🇺🇸 美国 12"
-    type: trojan
-    server: "38.106.19.247"
-    port: 22301
-    password: "fa44af33-4a12-4967-838a-23cbf2c1b21f"
-    udp: true
-    tls: true
-    servername: "qwec35.sadmartini.com"
-    skip-cert-verify: true
-  - name: "🇺🇸 美国 | USA #5"
-    type: vless
-    server: "joyfuller-altruists.quick-cdn.net"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    servername: "joyfuller-altruists.quick-cdn.net"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "joyfuller-altruists.quick-cdn.net"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
-    type: vless
-    server: "www.garmin.com"
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    udp: true
-    tls: true
-    servername: "xx.jimobenpao.com"
-    network: ws
-    ws-opts:
-      path: "/fp=chrome"
-      headers:
-        Host: "xx.jimobenpao.com"
-  - name: "🇺🇸[openproxylist.com] ss-US #4"
-    type: ss
-    server: "158.173.4.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸 美国 | USA #6"
-    type: vless
-    server: "199.232.153.242"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    servername: "anecdotal-part.video-streams.org"
-    client-fingerprint: "chrome"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "anecdotal-part.video-streams.org"
-  - name: "@Alirewa-S1-10"
-    type: trojan
-    server: "hk1.sanfen001.pics"
-    port: 443
-    password: "8800c518-e68a-4441-a45c-cd67855784c8"
-    udp: true
-    tls: true
-    servername: "hk1.sanfen001.pics"
-  - name: "🇺🇸 美国 | USA #7"
-    type: vless
-    server: "129.146.20.52"
-    port: 52709
-    uuid: "53f28446-c866-4e3a-ba8e-be9e888d90a8"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "129.146.20.52"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-3..."
-    type: vless
-    server: "www.getlucky.com"
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Telegram🇨🇳 @WangCai2fp=chromesecurity=tls"
-      headers:
-        Host: "vp60.cc.cd"
-  - name: "🇺🇸[openproxylist.com] ss-US #5"
-    type: ss
-    server: "188.208.49.18"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #6"
-    type: ss
-    server: "176.116.32.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "@Alirewa-S1-47"
-    type: vless
-    server: "www.speedtest.net"
-    port: 443
-    uuid: "5879d109-8c92-448a-801b-3f3989019934"
-    udp: true
-    tls: true
-    servername: "pages.dev"
-    network: ws
-    ws-opts:
-      path: "/@InjastVpn?ed=2048"
-      headers:
-        Host: "free-palestine.pages.dev"
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2"
-    type: vless
-    server: "173.232.182.25"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-  - name: "美国+CloudFlare节点"
-    type: vless
-    server: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
-    port: 443
-    uuid: "640943ce-18c9-4136-bc26-edd525292e1a"
-    udp: true
-    tls: true
-    servername: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
-    network: ws
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "relieved-alexia-voice-google-7eb68f94.koyeb.app"
   - name: "🇨🇦[openproxylist.com] ss-CA"
-    type: ss
-    server: "178.93.212.36"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA #2"
-    type: ss
-    server: "178.93.212.27"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA #3"
     type: ss
     server: "178.93.212.153"
     port: 19999
@@ -2061,73 +2138,49 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇦[openproxylist.com] ss-CA #4"
-    type: ss
-    server: "178.93.212.72"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1..."
-    type: vless
-    server: "2.27.197.1"
-    port: 443
-    uuid: "3835ddf1-0858-47f9-9bf4-38e6b9db5aa2"
-    udp: true
-    tls: true
-    servername: "1.1.1.1"
-    client-fingerprint: "firefox"
-  - name: "🇨🇦[openproxylist.com] ss-CA #5"
+  - name: "🇨🇦[openproxylist.com] ss-CA #2"
     type: ss
     server: "178.93.212.18"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA #6"
+  - name: "🇨🇦[openproxylist.com] ss-CA #3"
     type: ss
-    server: "178.93.212.63"
+    server: "178.93.212.36"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇨🇦[openproxylist.com] ss-CA #7"
+  - name: "🇨🇦[openproxylist.com] ss-CA #4"
     type: ss
-    server: "178.93.212.117"
+    server: "178.93.212.27"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇺🇸 美国 | USA #8"
-    type: vless
-    server: "140.248.145.242"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    servername: "piracy-android.video-streams.org"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "piracy-android.video-streams.org"
-  - name: "🇨🇦[openproxylist.com] ss-CA #8"
+  - name: "🇨🇦[openproxylist.com] ss-CA #5"
     type: ss
     server: "178.93.212.198"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #7"
+  - name: "🇨🇦[openproxylist.com] ss-CA #6"
     type: ss
-    server: "38.99.82.25"
+    server: "178.93.212.117"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇺🇸[openproxylist.com] vmess-US"
+  - name: "🇨🇦[openproxylist.com] ss-CA #7"
+    type: ss
+    server: "178.93.212.72"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸 美国 | USA 9"
     type: vmess
     server: "38.91.100.216"
     port: 1270
@@ -2136,94 +2189,69 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-  - name: "瑞典+V2CROSS.COM #2"
+    servername: "xmfhlpy.com"
+  - name: "🇨🇦[openproxylist.com] ss-CA #8"
+    type: ss
+    server: "178.93.212.63"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸 美国 12"
+    type: trojan
+    server: "38.106.19.247"
+    port: 22301
+    password: "fa44af33-4a12-4967-838a-23cbf2c1b21f"
+    udp: true
+    tls: true
+    servername: "qwec35.sadmartini.com"
+    skip-cert-verify: true
+  - name: "🇺🇸[openproxylist.com] ss-US #11"
+    type: ss
+    server: "188.208.49.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸 美国 | USA #8"
     type: vless
-    server: "imaginary-warren.video-streams.org"
+    server: "joyfuller-altruists.quick-cdn.net"
     port: 443
     uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
     udp: true
     tls: true
-    servername: "imaginary-warren.video-streams.org"
+    servername: "joyfuller-altruists.quick-cdn.net"
     client-fingerprint: "chrome"
     network: ws
     ws-opts:
       path: "/ws"
       headers:
-        Host: "imaginary-warren.video-streams.org"
-  - name: "RU VLESS-45 | free-nodes"
-    type: vless
-    server: "5k7bjl.edge-assets.ru"
-    port: 443
-    uuid: "9f0831c9-913f-42b4-aa6b-fe0cd728a152"
-    udp: true
-    tls: true
-    servername: "5k7bjl.edge-assets.ru"
-    client-fingerprint: "chrome"
-    alpn: ["h2", "http/1.1"]
-  - name: "🇺🇸[openproxylist.com] ss-US #8"
+        Host: "joyfuller-altruists.quick-cdn.net"
+  - name: "🇨🇦[www.v2nodes.com] ss-CA-1538..."
     type: ss
-    server: "216.106.176.112"
+    server: "51.222.12.127"
+    port: 445
+    password: "zDNVedRFPQexG9v"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇺🇸[openproxylist.com] ss-US #12"
+    type: ss
+    server: "176.116.32.9"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #9"
-    type: ss
-    server: "167.88.63.29"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #10"
-    type: ss
-    server: "216.122.186.45"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇭🇰 香港 | HKG"
-    type: vless
-    server: "tool.toolfable.com"
-    port: 443
-    uuid: "9015df98-bede-40a9-a3ea-bd7b9973b48d"
+  - name: "🇭🇰 香港 | HKG 2"
+    type: vmess
+    server: "157.254.25.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "tool.toolfable.com"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/70079ed6b1a3"
-      headers:
-        Host: "tool.toolfable.com"
-  - name: "🇩🇪 德国 | DEU #2"
-    type: vless
-    server: "zhenti.zalize.com"
-    port: 443
-    uuid: "97ff65fa-ce80-42ed-b546-1514829c4ce1"
-    udp: true
-    tls: true
-    servername: "ded1.ircdn.lat"
-    client-fingerprint: "firefox"
-    network: ws
-    ws-opts:
-      path: "/30262/api"
-      headers:
-        Host: "ded1.ircdn.lat"
-  - name: "@Alirewa-S1-93"
-    type: vless
-    server: "hostelers-vocatives.freevideochats.org"
-    port: 443
-    uuid: "e848971a-69ee-488a-9a73-689859d9a72c"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "promo.worldoftanks.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
-      short-id: ""
-  - name: "🇭🇰[openproxylist.com] vmess-HK"
+    servername: "xmfhlpy.com"
+  - name: "🇭🇰 香港 | HKG 4"
     type: vmess
     server: "157.254.25.17"
     port: 1270
@@ -2232,10 +2260,21 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-  - name: "🇭🇰 香港 | HKG 2"
+    servername: "xmfhlpy.com"
+  - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
+    type: vless
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+  - name: "🇺🇸[openproxylist.com] vmess-US"
     type: vmess
-    server: "157.254.25.15"
-    port: 11371
+    server: "173.232.186.35"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -2249,172 +2288,59 @@ proxies:
     password: "cdBIDV42DCwnfIN"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
-    type: vless
-    server: "209.200.246.148"
+  - name: "@Alirewa-S1-1"
+    type: trojan
+    server: "ipfast.kingmna.com"
     port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-  - name: "🇺🇸[openproxylist.com] vmess-US #2"
-    type: vmess
-    server: "173.232.186.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    password: "Z-jckziI1rW4yrUMorrv0Q"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "@Alirewa-S1-45"
-    type: vless
-    server: "xray2-direct-mci1-fs-ce.freesocks.work"
-    port: 443
-    uuid: "338764e6-0e53-4d51-8057-80ce8d49a963"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "dl.google.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-      short-id: ""
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1538..."
-    type: ss
-    server: "51.222.12.127"
-    port: 445
-    password: "zDNVedRFPQexG9v"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #11"
-    type: ss
-    server: "67.220.74.31"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇺🇸[openproxylist.com] ss-US #12"
-    type: ss
-    server: "23.108.41.72"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "瑞典+V2CROSS.COM #3"
-    type: vless
-    server: "anecdotal-part.video-streams.org"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    servername: "anecdotal-part.video-streams.org"
-    client-fingerprint: "chrome"
+    servername: "cdn.akamai.steamstatic.com"
     network: ws
     ws-opts:
-      path: "/ws"
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
-        Host: "anecdotal-part.video-streams.org"
-  - name: "🇯🇵[openproxylist.com] ss-JP"
-    type: ss
-    server: "8.216.18.170"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
+        Host: "loosnsj5aboijji.global.ssl.fastly.net"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+    type: vless
+    server: "icook.hk"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #2"
-    type: ss
-    server: "8.216.7.10"
-    port: 6666
-    password: "123456"
-    cipher: "aes-256-gcm"
+    tls: true
+    servername: "xx.jimobenpao.com"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "xx.jimobenpao.com"
+  - name: "@Alirewa-S1-90"
+    type: vless
+    server: "hostelers-vocatives.freevideochats.org"
+    port: 443
+    uuid: "e848971a-69ee-488a-9a73-689859d9a72c"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #3"
-    type: ss
-    server: "47.74.17.125"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "promo.worldoftanks.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
+      short-id: ""
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+    type: vless
+    server: "www.garmin.com"
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #4"
-    type: ss
-    server: "8.211.174.60"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #5"
-    type: ss
-    server: "8.216.16.102"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #6"
-    type: ss
-    server: "8.216.14.14"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #7"
-    type: ss
-    server: "8.216.9.154"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #8"
-    type: ss
-    server: "8.216.18.189"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #9"
-    type: ss
-    server: "47.74.18.249"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #10"
-    type: ss
-    server: "8.209.249.190"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #11"
-    type: ss
-    server: "8.209.221.90"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #12"
-    type: ss
-    server: "8.216.17.189"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #13"
-    type: ss
-    server: "8.216.9.151"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #14"
-    type: ss
-    server: "8.209.236.2"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
+    tls: true
+    servername: "xx.jimobenpao.com"
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "xx.jimobenpao.com"
   - name: "请加电报群防止失联"
     type: vless
     server: "43.170.8.95"
@@ -2429,123 +2355,223 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "@Alirewa-S1-92"
-    type: trojan
-    server: "43.200.1.210"
-    port: 443
-    password: "31591f6d-a620-4d78-80c1-a2c1625f8192"
-    udp: true
-    tls: true
-    servername: "43.200.1.210"
-  - name: "🇯🇵[openproxylist.com] ss-JP #15"
+  - name: "🇯🇵[openproxylist.com] ss-JP"
     type: ss
-    server: "8.216.18.167"
+    server: "8.216.9.151"
     port: 5555
     password: "123456"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #16"
-    type: ss
-    server: "8.216.17.52"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #17"
-    type: ss
-    server: "8.209.245.25"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #18"
-    type: ss
-    server: "8.216.9.42"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #19"
-    type: ss
-    server: "8.216.15.30"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #20"
-    type: ss
-    server: "8.209.253.213"
-    port: 5555
-    password: "123456"
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #21"
+  - name: "🏳[openproxylist.com] ss"
     type: ss
     server: "8.216.6.19"
     port: 5555
     password: "123456"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #22"
+  - name: "🇯🇵[openproxylist.com] ss-JP #2"
     type: ss
-    server: "8.216.6.223"
+    server: "8.209.221.90"
     port: 5555
     password: "123456"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #23"
+  - name: "🇯🇵 日本 11"
     type: ss
-    server: "8.216.9.217"
+    server: "8.209.236.2"
     port: 5555
     password: "123456"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇯🇵[openproxylist.com] ss-JP #24"
+  - name: "🇯🇵[openproxylist.com] ss-JP #3"
+    type: ss
+    server: "8.211.174.60"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #4"
+    type: ss
+    server: "8.216.18.167"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #5"
+    type: ss
+    server: "8.216.14.14"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #6"
+    type: ss
+    server: "8.216.17.52"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #7"
+    type: ss
+    server: "8.216.18.189"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #8"
+    type: ss
+    server: "8.216.18.170"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #9"
     type: ss
     server: "8.211.130.59"
     port: 5555
     password: "123456"
     cipher: "aes-256-gcm"
     udp: true
-  - name: "@Alirewa-S1-78"
+  - name: "🇯🇵[openproxylist.com] ss-JP #10"
+    type: ss
+    server: "47.74.17.125"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #11"
+    type: ss
+    server: "8.216.9.217"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #12"
+    type: ss
+    server: "8.216.14.94"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #13"
+    type: ss
+    server: "47.74.18.249"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #14"
+    type: ss
+    server: "8.209.249.190"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #15"
+    type: ss
+    server: "8.216.17.189"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #16"
+    type: ss
+    server: "8.209.253.213"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #17"
+    type: ss
+    server: "8.216.3.160"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵 日本 12"
+    type: ss
+    server: "8.216.9.154"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵 日本 16"
+    type: ss
+    server: "8.209.245.25"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🏳[openproxylist.com] ss #2"
+    type: ss
+    server: "8.216.16.102"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #18"
+    type: ss
+    server: "8.216.15.30"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #19"
+    type: ss
+    server: "8.216.6.223"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵[openproxylist.com] ss-JP #20"
+    type: ss
+    server: "8.216.7.10"
+    port: 6666
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵 日本 05"
+    type: ss
+    server: "8.216.9.42"
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇯🇵 Japan, Minoh (Saitoaokita) | 🌐 | [BL]"
     type: vless
-    server: "aws23-5f99.ir-learn.com"
-    port: 443
-    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    server: "129.225.187.42"
+    port: 20000
+    uuid: "094fc5a0-dfbd-4327-917e-3d0b50efb662"
     udp: true
     tls: true
-    servername: "aws23-5f99.ir-learn.com"
-    client-fingerprint: "chrome"
-    alpn: ["http/1.1"]
-    network: ws
-    ws-opts:
-      path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
-      headers:
-        Host: "aws23-5f99.ir-learn.com"
-  - name: "🇩🇪 德国 12"
-    type: ss
-    server: "108.130.116.227"
-    port: 443
-    password: "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw="
-    cipher: "2022-blake3-chacha20-poly1305"
+    servername: "www.intel.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8"
+      short-id: "37a9409c"
+  - name: "🇬🇧 英国 | GBR"
+    type: vless
+    server: "149.7.16.241"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇬🇧[openproxylist.com] ss-GB"
     type: ss
-    server: "172.99.190.149"
+    server: "158.173.134.9"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
   - name: "🇬🇧[openproxylist.com] ss-GB #2"
     type: ss
-    server: "149.7.16.66"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #3"
-    type: ss
-    server: "38.114.120.191"
+    server: "149.7.16.30"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
@@ -2557,21 +2583,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇬🇧 英国 08"
-    type: ss
-    server: "38.114.120.221"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇩🇪 德国 09"
-    type: ss
-    server: "34.241.106.94"
-    port: 443
-    password: "X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58="
-    cipher: "2022-blake3-chacha20-poly1305"
-    udp: true
-  - name: "🇬🇧 英国 | GBR"
+  - name: "🇬🇧 英国 | GBR #2"
     type: vmess
     server: "149.7.16.241"
     port: 1270
@@ -2580,30 +2592,23 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #3"
+    type: ss
+    server: "172.99.190.149"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
   - name: "🇬🇧[openproxylist.com] ss-GB #4"
-    type: ss
-    server: "172.99.190.13"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #5"
-    type: ss
-    server: "149.7.16.30"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #6"
     type: ss
     server: "66.163.117.245"
     port: 443
     password: "n87cM0Lv7Y3T"
     cipher: "chacha20-ietf-poly1305"
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #7"
+  - name: "🇬🇧 英国 08"
     type: ss
-    server: "142.202.51.22"
+    server: "38.114.120.221"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
@@ -2618,303 +2623,43 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     client-fingerprint: "random"
-  - name: "🇬🇧 英国 | GBR #2"
-    type: vless
-    server: "149.7.16.241"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇩🇪 德国 | DEU #3"
-    type: ss
-    server: "35.180.134.33"
-    port: 443
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    cipher: "2022-blake3-chacha20-poly1305"
-    udp: true
-  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
-    type: vless
-    server: "2.59.183.167"
-    port: 443
-    uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f"
-    udp: true
-    tls: true
-    servername: "www.samsung.com"
-    client-fingerprint: "chrome"
-  - name: "🇳🇿[openproxylist.com] ss-NZ"
-    type: ss
-    server: "151.241.36.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇩🇪 德国 | DEU #4"
-    type: ss
-    server: "43.114.187.182"
-    port: 443
-    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
-    cipher: "2022-blake3-chacha20-poly1305"
-    udp: true
-  - name: "🇳🇱[www.v2nodes.com] vless-NL-1..."
-    type: vless
-    server: "195.123.217.226"
-    port: 443
-    uuid: "6688df19-344d-43a4-a88e-74818287e3d2"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-  - name: "🇩🇪 德国 | DEU #5"
-    type: vless
-    server: "196.240.6.128"
-    port: 443
-    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
-    udp: true
-    tls: true
-    servername: "bc28780a.ferrin.uk"
-    client-fingerprint: "firefox"
-    alpn: ["h2"]
-  - name: "🇩🇪 德国 | DEU #6"
-    type: vless
-    server: "196.240.5.36"
-    port: 443
-    uuid: "3617be38-4e8f-4f46-bbc1-4e262c562653"
-    udp: true
-    tls: true
-    servername: "3617be38.ferrin.uk"
-    client-fingerprint: "firefox"
-    alpn: ["h2"]
-  - name: "🇪🇸[openproxylist.com] ss-ES"
-    type: ss
-    server: "93.177.115.72"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES #2"
-    type: ss
-    server: "93.177.115.99"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES #3"
-    type: ss
-    server: "93.177.115.63"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES #4"
-    type: ss
-    server: "93.177.115.45"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES #5"
-    type: ss
-    server: "93.177.115.81"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸[openproxylist.com] ss-ES #6"
-    type: ss
-    server: "93.177.115.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇭🇰[openproxylist.com] ss-HK"
-    type: ss
-    server: "151.247.44.9"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇪🇸 西班牙 03"
-    type: ss
-    server: "93.177.115.18"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
   - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #3"
     type: vless
     server: "62.210.91.2"
     port: 23576
     uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
     udp: true
-  - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
-    type: vless
-    server: "62.210.91.10"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
-    type: vless
-    server: "66.248.205.34"
-    port: 443
-    uuid: "97e864de-1ea1-4b12-8196-f9c98c56d2b2"
-    udp: true
-  - name: "美国 加州"
-    type: vmess
-    server: "64.204.147.134"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇩🇪 德国 | DEU #7"
-    type: vmess
-    server: "64.204.147.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-  - name: "🇷🇺[openproxylist.com] vmess-RU"
-    type: vmess
-    server: "136.176.124.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-  - name: "🇩🇪[openproxylist.com] ss-DE"
+  - name: "🇬🇧[openproxylist.com] ss-GB #5"
     type: ss
-    server: "64.204.147.180"
+    server: "172.99.190.13"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE #2"
+  - name: "🇬🇧[openproxylist.com] ss-GB #6"
     type: ss
-    server: "64.204.147.216"
+    server: "149.7.16.66"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇳🇱[openproxylist.com] ss-NL"
+  - name: "🇬🇧[openproxylist.com] ss-GB #7"
     type: ss
-    server: "217.217.212.36"
+    server: "172.99.190.64"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR"
+  - name: "🇬🇧[openproxylist.com] ss-GB #8"
     type: ss
-    server: "38.109.228.110"
+    server: "38.114.120.191"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇩🇪 德国 05"
+  - name: "🇬🇧[openproxylist.com] ss-GB #9"
     type: ss
-    server: "64.204.147.81"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
-    type: ss
-    server: "64.204.147.135"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
-    type: ss
-    server: "64.204.147.234"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "美国 加州 #2"
-    type: vmess
-    server: "64.204.147.98"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "伊朗 V2CROSS.COM"
-    type: vmess
-    server: "151.242.31.177"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇩🇪 德国 | DEU #8"
-    type: vmess
-    server: "151.242.31.125"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-  - name: "🇩🇪 德国 | DEU #9"
-    type: vmess
-    server: "64.204.147.233"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-  - name: "🇳🇱[openproxylist.com] ss-NL #2"
-    type: ss
-    server: "217.217.212.54"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇩🇪[openproxylist.com] ss-DE #3"
-    type: ss
-    server: "151.242.31.117"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #2"
-    type: ss
-    server: "38.109.228.144"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #3"
-    type: ss
-    server: "38.109.228.210"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #4"
-    type: ss
-    server: "172.99.189.142"
+    server: "142.202.51.22"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
@@ -2926,16 +2671,42 @@ proxies:
     password: "shadowsocks"
     cipher: "aes-128-gcm"
     udp: true
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
-    type: vless
-    server: "64.204.147.25"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  - name: "🇳🇱[openproxylist.com] ss-NL"
+    type: ss
+    server: "217.217.212.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
     udp: true
-    flow: "xtls-rprx-vision"
+  - name: "🇫🇷[openproxylist.com] ss-FR"
+    type: ss
+    server: "178.92.58.36"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "停止更新，进群重新获取订阅"
+    type: vless
+    server: "130.17.13.115"
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    udp: true
     tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
+    alpn: ["http/1.1"]
+    network: ws
+    ws-opts:
+      path: "/ws?ip=130.17.13.115:443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇳🇱[openproxylist.com] ss-NL #2"
+    type: ss
+    server: "217.217.212.54"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
   - name: "🇳🇱[openproxylist.com] ss-NL #3"
     type: ss
     server: "89.222.112.197"
@@ -2943,25 +2714,178 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇬🇧[openproxylist.com] vless-GB"
-    type: vless
-    server: "57.129.131.200"
-    port: 4443
-    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+  - name: "🇧🇪[openproxylist.com] ss-BE"
+    type: ss
+    server: "188.191.111.29"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
     udp: true
-  - name: "免费VPN：tt.vg/FJOE2Mm"
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
     type: vless
-    server: "31.76.127.59"
+    server: "62.210.91.10"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+  - name: "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
+    type: vless
+    server: "130.12.242.106"
     port: 443
-    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    uuid: "bc058e69-0444-4c7b-98da-bd67f0b143da"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "deepl.com"
+    client-fingerprint: "chrome"
+  - name: "🏳[www.v2nodes.com] vless"
+    type: vless
+    server: "47.80.19.173"
+    port: 2053
+    uuid: "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "gateway.icloud.com"
+    client-fingerprint: "chrome"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
+    type: vless
+    server: "66.248.205.34"
+    port: 443
+    uuid: "97e864de-1ea1-4b12-8196-f9c98c56d2b2"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #2"
+    type: ss
+    server: "38.109.228.162"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇲🇩[openproxylist.com] ss-MD"
+    type: ss
+    server: "158.173.196.73"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #10"
+    type: ss
+    server: "198.244.201.129"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇬🇧[openproxylist.com] ss-GB #11"
+    type: ss
+    server: "198.244.202.215"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪 德国 09"
+    type: ss
+    server: "34.241.106.94"
+    port: 443
+    password: "X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58="
+    cipher: "2022-blake3-chacha20-poly1305"
+    udp: true
+  - name: "伊朗 V2CROSS.COM"
+    type: vmess
+    server: "151.242.31.125"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
-    servername: "v9-eim.pages.dev"
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "v9-eim.pages.dev"
+    servername: "xmfhlpy.com"
+  - name: "🇩🇪 德国 | DEU #2"
+    type: vmess
+    server: "64.204.147.233"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇩🇪 德国 | DEU #3"
+    type: vmess
+    server: "64.204.147.98"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇩🇪 德国 | DEU #4"
+    type: vmess
+    server: "64.204.147.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇫🇷 法国 | FRA"
+    type: ss
+    server: "38.109.228.149"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD"
+    type: vless
+    server: "79.182.39.16"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "e60833x.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q"
+      short-id: "2d2598d60447a967"
+  - name: "🇳🇱[openproxylist.com] ss-NL #4"
+    type: ss
+    server: "156.67.120.205"
+    port: 51628
+    password: "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+    cipher: "chacha20-ietf-poly1305"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #3"
+    type: ss
+    server: "167.17.64.175"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇩🇪 德国 03"
+    type: ss
+    server: "64.204.147.216"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇷🇺 俄罗斯 | RUS"
+    type: vmess
+    server: "136.176.124.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇩🇪 德国 05"
+    type: ss
+    server: "64.204.147.81"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
     type: vless
     server: "151.242.31.151"
@@ -2972,61 +2896,172 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     client-fingerprint: "random"
-  - name: "🇮🇸[openproxylist.com] ss-IS"
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
     type: ss
-    server: "158.173.199.9"
+    server: "64.204.147.135"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇳🇱 荷兰 09"
-    type: ss
-    server: "193.29.139.198"
-    port: 8080
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    cipher: "chacha20-ietf-poly1305"
-    udp: true
-  - name: "🇫🇷 法国 09"
-    type: ss
-    server: "54.36.209.221"
-    port: 22
-    password: "rvwD6ST56X0IqCVxinkkz7"
-    cipher: "chacha20-ietf-poly1305"
-    udp: true
-  - name: "美国+华盛顿Cogent通信公司"
-    type: ss
-    server: "38.109.228.149"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇭🇰 香港 | HKG #2"
+  - name: "伊朗 V2CROSS.COM #2"
     type: vmess
-    server: "47.86.198.75"
-    port: 80
-    uuid: "f0d3987f-84f5-417d-95ad-2a2f3df2a00c"
+    server: "151.242.31.177"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇩🇪 德国 | DEU #5"
+    type: vmess
+    server: "64.204.147.134"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+  - name: "🇩🇪 德国 | DEU #6"
+    type: ss
+    server: "43.114.187.182"
+    port: 443
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+    cipher: "2022-blake3-chacha20-poly1305"
+    udp: true
+  - name: "🇫🇷 法国 | FRA #2"
+    type: vless
+    server: "38.109.228.149"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇳🇱 荷兰 | NLD #2"
+    type: vless
+    server: "164.37.224.249"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "80cb66x.nl13.h1clayd.click"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0"
+      short-id: "f72d4a2c7cbbacb1"
+  - name: "🇩🇪[openproxylist.com] ss-DE"
+    type: ss
+    server: "64.204.147.180"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #4"
+    type: ss
+    server: "167.17.64.87"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #5"
+    type: ss
+    server: "38.109.228.144"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #6"
+    type: ss
+    server: "38.109.228.210"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #7"
+    type: ss
+    server: "23.162.152.22"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #8"
+    type: ss
+    server: "38.109.228.110"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #9"
+    type: ss
+    server: "167.17.64.27"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[openproxylist.com] ss-FR #10"
+    type: ss
+    server: "172.99.189.142"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "@Alirewa-S1-24"
+    type: trojan
+    server: "trus.moonfree.top"
+    port: 443
+    password: "4863e1b2-ec2f-4c71-b862-ce533028e57e"
+    udp: true
+    tls: true
+  - name: "@Alirewa-S1-93"
+    type: trojan
+    server: "159.69.25.32"
+    port: 2053
+    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
+    udp: true
+    tls: true
+    servername: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
     network: ws
     ws-opts:
-      path: "/spn.html"
+      path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
       headers:
-        Host: "realname.chinatelecomhk.com"
-  - name: "🇱🇰[openproxylist.com] ss-LK"
+        Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+  - name: "🇩🇪 德国 12"
     type: ss
-    server: "95.134.118.18"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+    server: "108.130.116.227"
+    port: 443
+    password: "JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw="
+    cipher: "2022-blake3-chacha20-poly1305"
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #8"
-    type: ss
-    server: "198.244.201.129"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1..."
+    type: vless
+    server: "91.98.98.152"
+    port: 443
+    uuid: "e3861ee2-1512-496c-bd5f-c49ca2608776"
     udp: true
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+    type: vless
+    server: "64.204.147.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
+    type: vless
+    server: "2.59.183.167"
+    port: 443
+    uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f"
+    udp: true
+    tls: true
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
   - name: "电报群：t.me/vvkj11"
     type: vless
     server: "147.90.14.132"
@@ -3042,61 +3077,44 @@ proxies:
       path: "/ws?ip=147.90.14.132:443"
       headers:
         Host: "app-base-njw3ky.pages.dev"
-  - name: "🇪🇪[openproxylist.com] ss-EE"
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #9"
     type: ss
-    server: "158.173.197.18"
+    server: "151.242.31.117"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇬🇧[openproxylist.com] ss-GB #9"
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
     type: ss
-    server: "198.244.202.215"
+    server: "64.204.147.234"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #5"
+  - name: "🇩🇪[openproxylist.com] ss-DE #2"
     type: ss
-    server: "167.17.64.87"
+    server: "82.153.62.54"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #6"
+  - name: "🇬🇧 英国 06"
     type: ss
-    server: "23.162.152.22"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
+    server: "141.98.101.178"
+    port: 443
+    password: "shadowsocks"
+    cipher: "aes-128-gcm"
     udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #7"
-    type: ss
-    server: "167.17.64.27"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇫🇷 法国 04"
-    type: ss
-    server: "167.17.64.175"
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-    udp: true
-  - name: "🇫🇷 法国 | FRA"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1..."
     type: vless
-    server: "38.109.228.149"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "195.123.217.226"
+    port: 443
+    uuid: "6688df19-344d-43a4-a88e-74818287e3d2"
     udp: true
     flow: "xtls-rprx-vision"
     tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
   - name: "🇩🇪[openproxylist.com] vmess-DE"
     type: vmess
     server: "82.153.62.171"
@@ -3106,73 +3124,62 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇪🇬[openproxylist.com] vmess-EG"
-    type: vmess
-    server: "87.83.235.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #8"
+  - name: "🇩🇪[openproxylist.com] ss-DE #3"
     type: ss
-    server: "178.92.58.36"
+    server: "95.177.109.35"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇫🇷[openproxylist.com] ss-FR #9"
+  - name: "🇩🇪[openproxylist.com] ss-DE #4"
     type: ss
-    server: "38.109.228.162"
+    server: "82.153.62.99"
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
     udp: true
-  - name: "🇪🇸 西班牙 | ESP"
-    type: vmess
-    server: "151.247.78.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇩🇪[openproxylist.com] ss-DE #5"
+    type: ss
+    server: "82.153.62.18"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
     udp: true
+  - name: "🇩🇪[openproxylist.com] ss-DE #6"
+    type: ss
+    server: "82.153.62.145"
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    udp: true
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
+    type: vless
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    udp: true
+    flow: "xtls-rprx-vision-udp443-udp443"
     tls: true
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
 proxy-groups:
   - name: "TG灵风-免费节点"
     type: select
     proxies:
       - "自动测速"
       - "🇺🇸 美国 | USA"
-      - "@Alirewa-S1-36"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
-      - "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
-      - "@Hope_Net-join-us-on-Telegram"
-      - "@V2ray_Alpha-54"
-      - "@v2rayland02🌐"
-      - "[🛜]"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
-      - "TelegramID(@Outline_Vpn)+261"
-      - "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
-      - "@Hope_Net-join-us-on-Telegram #2"
-      - "@vless_vmess"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
-      - "JP VLESS-27 | free-nodes"
-      - "🇩🇪 德国 | DEU"
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "@Alirewa-S1-12"
-      - "@Alirewa-S1-14"
       - "@Alirewa-S1-17"
-      - "@Alirewa-S1-19"
-      - "@Alirewa-S1-33"
-      - "@Hope_Net-join-us-on-Telegram #3"
+      - "@v2naptv+🇳🇴"
+      - "🇺🇸 美国 | USA #2"
+      - "美国+CloudFlare节点"
+      - "美国+CloudFlare节点 #2"
+      - "🇺🇸[openproxylist.com] ss-US"
+      - "🇺🇸[openproxylist.com] vless-US"
+      - "@Alirewa-S1-11"
+      - "@Alirewa-S1-15"
+      - "@Alirewa-S1-31"
+      - "@Hope_Net-join-us-on-Telegram"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.242.236:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.24.196.20:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.95:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.71:443"
@@ -3181,37 +3188,40 @@ proxy-groups:
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.243:8443"
       - "🔒 VL-WS-NONE 🏴‍☠️ NA-172.67.217.107:8880"
       - "🔒 VL-WS-NA 🏴‍☠️ NA-104.17.27.22:80"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.66.93:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.190.131:8443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.179.196:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
-      - "TelegramID(@Outline_Vpn)+265"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
+      - "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
       - "⚜️24@oneclickvpnkeys"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.149.244:443"
-      - "@Hope_Net-join-us-on-Telegram #4"
+      - "@Hope_Net-join-us-on-Telegram #2"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.231:8443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.143.18:443"
-      - "@Hope_Net-join-us-on-Telegram #5"
-      - "@Hope_Net-join-us-on-Telegram #6"
+      - "@Hope_Net-join-us-on-Telegram #3"
       - "TelegramID(@Outline_Vpn)+260"
-      - "TelegramID(@Outline_Vpn)+265 #2"
+      - "TelegramID(@Outline_Vpn)+265"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.96.6:2096"
-      - "@Hope_Net-join-us-on-Telegram #7"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.146.118:8443"
       - "⚕️23@oneclickvpnkeys"
       - "@Capital_NET"
       - "TELEGRAM-anotherme_night---#TELEGRAM-ano"
+      - "@V_2rayngVpn"
+      - "@VPNSSHOCEAN"
+      - "ConfigV2RayNG"
       - "@ConfigV2RayNG👈🏻👈🏻سرورجدید"
+      - "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
       - "@icv2ray"
       - "@IRAN_V2RAY1"
       - "vless"
       - "🇳🇱+Nederland+|+@v2naptv"
+      - "@V2ray_Alpha-54"
       - "vless #2"
       - "vless #3"
-      - "🇺🇸@v2rayngvpn_1"
+      - "@v2rayland02🌐"
       - "@vpnbaz"
       - "🇺🇸�%…"
       - "8"
@@ -3219,38 +3229,39 @@ proxy-groups:
       - "TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASH"
       - "UNITED+STATES+AMERICA"
       - "عضو"
-      - "[🛜] #2"
+      - "[🛜]"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.255:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.54.2:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
       - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.58:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.129:443"
-      - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+      - "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.166:8443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.191.234:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.111.59:443"
       - "🔒 VL-WS-NA 🏴‍☠️ NA-104.18.7.183:80"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.45.31:8443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.111.38:443"
-      - "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+      - "TelegramID(@Outline_Vpn)+261"
+      - "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
       - "🔰49@oneclickvpnkeys"
       - "✅سرورهایبیشتردرکانال:prrofile_purple@✅"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.18.124.80:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.18.21.239:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.135.172:443"
-      - "@Hope_Net-join-us-on-Telegram #8"
+      - "@Hope_Net-join-us-on-Telegram #4"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
+      - "@Hope_Net-join-us-on-Telegram #5"
       - "🔒 VL-WS-TLS 🇨🇦 CA-23.227.39.227:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2096"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2..."
       - "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #3 #2"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #4"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL]"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL] #2"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL] #3"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #2"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #3"
@@ -3264,84 +3275,100 @@ proxy-groups:
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #11"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #12"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #13"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #14"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #15"
       - "🇸🇬 Singapore, Singapore (Jurong East) |"
       - "🇸🇬 Singapore, Singapore (Jurong East) | #2"
-      - "@Alirewa-S1-13"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
-      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
-      - "ConfigV2RayNG"
-      - "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
-      - "@v2naptv+🇳🇴"
-      - "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
       - "🇸🇬 Singapore, Singapore (Jurong East) | #3"
-      - "@V_2rayngVpn"
-      - "@Alirewa-S1-70"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
-      - "@Alirewa-S1-4"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
-      - "@Alirewa-S1-55"
-      - "@Alirewa-S1-62"
-      - "@VPNSSHOCEAN"
-      - "🇺🇸 美国 03"
-      - "🇺🇸US_2|1.7MB/s"
-      - "@Alirewa-S1-65"
-      - "US VLESS-58 | free-nodes"
-      - "🇺🇸[openproxylist.com] ss-US"
-      - "🇺🇸[openproxylist.com] ss-US #2"
-      - "🇺🇸[openproxylist.com] ss-US #3"
-      - "瑞典+V2CROSS.COM"
-      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [ #2"
+      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
+      - "🇩🇪 德国 | DEU"
+      - "🇸🇬[openproxylist.com] vless-SG"
+      - "@Alirewa-S1-12"
+      - "@Alirewa-S1-34"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
+      - "@Hope_Net-join-us-on-Telegram #6"
+      - "@Hope_Net-join-us-on-Telegram #7"
+      - "🇺🇸@v2rayngvpn_1"
+      - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+      - "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+      - "@vless_vmess"
+      - "🇺🇸 美国 | USA #3"
+      - "TelegramID(@Outline_Vpn)+265 #2"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #16"
       - "🇺🇸 美国 | USA #4"
-      - "@Alirewa-S1-40"
-      - "🇺🇸 美国 12"
       - "🇺🇸 美国 | USA #5"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
-      - "🇺🇸[openproxylist.com] ss-US #4"
-      - "🇺🇸 美国 | USA #6"
-      - "@Alirewa-S1-10"
-      - "🇺🇸 美国 | USA #7"
-      - "🇸🇬[www.v2nodes.com] vless-SG-3..."
-      - "🇺🇸[openproxylist.com] ss-US #5"
-      - "🇺🇸[openproxylist.com] ss-US #6"
-      - "@Alirewa-S1-47"
+      - "🇺🇸US_2|1.7MB/s"
+      - "🇺🇸[openproxylist.com] ss-US #2"
+      - "@Alirewa-S1-67"
+      - "🇺🇸[openproxylist.com] ss-US #3"
+      - "@Alirewa-S1-52"
+      - "@Alirewa-S1-62"
       - "🇺🇸[www.v2nodes.com] vless-US-1... #2"
-      - "美国+CloudFlare节点"
+      - "瑞典+V2CROSS.COM"
+      - "[🛜] #2"
+      - "@Alirewa-S1-44"
+      - "🇺🇸[www.v2nodes.com] vless-US-1..."
+      - "🇺🇸 美国 | USA #6"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
+      - "@Hope_Net-join-us-on-Telegram #8"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [ #2"
+      - "瑞典+V2CROSS.COM #2"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
+      - "@Alirewa-S1-59"
+      - "🇺🇸[openproxylist.com] ss-US #4"
+      - "@Alirewa-S1-5"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+      - "瑞典+V2CROSS.COM #3"
+      - "🇺🇸[openproxylist.com] ss-US #5"
+      - "@Alirewa-S1-4"
+      - "@Alirewa-S1-6"
+      - "@Alirewa-S1-96"
+      - "🇺🇸[openproxylist.com] ss-US #6"
+      - "瑞典+V2CROSS.COM #4"
+      - "🇭🇰 香港 | HKG"
+      - "🇺🇸[openproxylist.com] ss-US #7"
+      - "🇸🇬[www.v2nodes.com] vless-SG-3..."
+      - "美国+加利福尼亚州洛杉矶QuadraNet数据中心"
+      - "🇺🇸[openproxylist.com] ss-US #8"
+      - "🇺🇸[openproxylist.com] ss-US #9"
+      - "🇺🇸 美国 | USA #7"
+      - "🇺🇸[openproxylist.com] ss-US #10"
+      - "@Alirewa-S1-36"
       - "🇨🇦[openproxylist.com] ss-CA"
+      - "🇨🇦[openproxylist.com] vless-CA"
       - "🇨🇦[openproxylist.com] ss-CA #2"
       - "🇨🇦[openproxylist.com] ss-CA #3"
-      - "🇨🇦[openproxylist.com] vless-CA"
       - "🇨🇦[openproxylist.com] ss-CA #4"
-      - "🇺🇸[www.v2nodes.com] vless-US-1..."
       - "🇨🇦[openproxylist.com] ss-CA #5"
       - "🇨🇦[openproxylist.com] ss-CA #6"
       - "🇨🇦[openproxylist.com] ss-CA #7"
-      - "🇺🇸 美国 | USA #8"
+      - "🇺🇸 美国 | USA 9"
       - "🇨🇦[openproxylist.com] ss-CA #8"
-      - "🇺🇸[openproxylist.com] ss-US #7"
-      - "🇺🇸[openproxylist.com] vmess-US"
-      - "瑞典+V2CROSS.COM #2"
-      - "RU VLESS-45 | free-nodes"
-      - "🇺🇸[openproxylist.com] ss-US #8"
-      - "🇺🇸[openproxylist.com] ss-US #9"
-      - "🇺🇸[openproxylist.com] ss-US #10"
-      - "🇭🇰 香港 | HKG"
-      - "🇩🇪 德国 | DEU #2"
-      - "@Alirewa-S1-93"
-      - "🇭🇰[openproxylist.com] vmess-HK"
-      - "🇭🇰 香港 | HKG 2"
-      - "🇨🇦 加拿大 09"
-      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
-      - "🇺🇸[openproxylist.com] vmess-US #2"
-      - "@Alirewa-S1-45"
-      - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
+      - "🇺🇸 美国 12"
       - "🇺🇸[openproxylist.com] ss-US #11"
+      - "🇺🇸 美国 | USA #8"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
       - "🇺🇸[openproxylist.com] ss-US #12"
-      - "瑞典+V2CROSS.COM #3"
+      - "🇭🇰 香港 | HKG 2"
+      - "🇭🇰 香港 | HKG 4"
+      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
+      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇨🇦 加拿大 09"
+      - "@Alirewa-S1-1"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+      - "@Alirewa-S1-90"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+      - "请加电报群防止失联"
       - "🇯🇵[openproxylist.com] ss-JP"
+      - "🏳[openproxylist.com] ss"
       - "🇯🇵[openproxylist.com] ss-JP #2"
+      - "🇯🇵 日本 11"
       - "🇯🇵[openproxylist.com] ss-JP #3"
       - "🇯🇵[openproxylist.com] ss-JP #4"
       - "🇯🇵[openproxylist.com] ss-JP #5"
@@ -3354,96 +3381,92 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP #12"
       - "🇯🇵[openproxylist.com] ss-JP #13"
       - "🇯🇵[openproxylist.com] ss-JP #14"
-      - "请加电报群防止失联"
-      - "@Alirewa-S1-92"
       - "🇯🇵[openproxylist.com] ss-JP #15"
       - "🇯🇵[openproxylist.com] ss-JP #16"
       - "🇯🇵[openproxylist.com] ss-JP #17"
+      - "🇯🇵 日本 12"
+      - "🇯🇵 日本 16"
+      - "🏳[openproxylist.com] ss #2"
       - "🇯🇵[openproxylist.com] ss-JP #18"
       - "🇯🇵[openproxylist.com] ss-JP #19"
       - "🇯🇵[openproxylist.com] ss-JP #20"
-      - "🇯🇵[openproxylist.com] ss-JP #21"
-      - "🇯🇵[openproxylist.com] ss-JP #22"
-      - "🇯🇵[openproxylist.com] ss-JP #23"
-      - "🇯🇵[openproxylist.com] ss-JP #24"
-      - "@Alirewa-S1-78"
-      - "🇩🇪 德国 12"
+      - "🇯🇵 日本 05"
+      - "🇯🇵 Japan, Minoh (Saitoaokita) | 🌐 | [BL]"
+      - "🇬🇧 英国 | GBR"
       - "🇬🇧[openproxylist.com] ss-GB"
       - "🇬🇧[openproxylist.com] ss-GB #2"
-      - "🇬🇧[openproxylist.com] ss-GB #3"
       - "🇬🇧 英国 02"
-      - "🇬🇧 英国 08"
-      - "🇩🇪 德国 09"
-      - "🇬🇧 英国 | GBR"
+      - "🇬🇧 英国 | GBR #2"
+      - "🇬🇧[openproxylist.com] ss-GB #3"
       - "🇬🇧[openproxylist.com] ss-GB #4"
+      - "🇬🇧 英国 08"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1..."
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #3"
       - "🇬🇧[openproxylist.com] ss-GB #5"
       - "🇬🇧[openproxylist.com] ss-GB #6"
       - "🇬🇧[openproxylist.com] ss-GB #7"
-      - "🇬🇧[www.v2nodes.com] vless-GB-1..."
-      - "🇬🇧 英国 | GBR #2"
-      - "🇩🇪 德国 | DEU #3"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
-      - "🇳🇿[openproxylist.com] ss-NZ"
-      - "🇩🇪 德国 | DEU #4"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1..."
-      - "🇩🇪 德国 | DEU #5"
-      - "🇩🇪 德国 | DEU #6"
-      - "🇪🇸[openproxylist.com] ss-ES"
-      - "🇪🇸[openproxylist.com] ss-ES #2"
-      - "🇪🇸[openproxylist.com] ss-ES #3"
-      - "🇪🇸[openproxylist.com] ss-ES #4"
-      - "🇪🇸[openproxylist.com] ss-ES #5"
-      - "🇪🇸[openproxylist.com] ss-ES #6"
-      - "🇭🇰[openproxylist.com] ss-HK"
-      - "🇪🇸 西班牙 03"
-      - "🇫🇷[www.v2nodes.com] vless-FR-1... #3"
-      - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
-      - "美国 加州"
-      - "🇩🇪 德国 | DEU #7"
-      - "🇷🇺[openproxylist.com] vmess-RU"
-      - "🇩🇪[openproxylist.com] ss-DE"
-      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🇬🇧[openproxylist.com] ss-GB #8"
+      - "🇬🇧[openproxylist.com] ss-GB #9"
+      - "🇬🇧 英国 04"
       - "🇳🇱[openproxylist.com] ss-NL"
       - "🇫🇷[openproxylist.com] ss-FR"
-      - "🇩🇪 德国 05"
-      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
-      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
-      - "美国 加州 #2"
-      - "伊朗 V2CROSS.COM"
-      - "🇩🇪 德国 | DEU #8"
-      - "🇩🇪 德国 | DEU #9"
+      - "停止更新，进群重新获取订阅"
       - "🇳🇱[openproxylist.com] ss-NL #2"
-      - "🇩🇪[openproxylist.com] ss-DE #3"
-      - "🇫🇷[openproxylist.com] ss-FR #2"
-      - "🇫🇷[openproxylist.com] ss-FR #3"
-      - "🇫🇷[openproxylist.com] ss-FR #4"
-      - "🇬🇧 英国 04"
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
       - "🇳🇱[openproxylist.com] ss-NL #3"
-      - "🇬🇧[openproxylist.com] vless-GB"
-      - "免费VPN：tt.vg/FJOE2Mm"
+      - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
+      - "🏳[www.v2nodes.com] vless"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
+      - "🇫🇷[openproxylist.com] ss-FR #2"
+      - "🇲🇩[openproxylist.com] ss-MD"
+      - "🇬🇧[openproxylist.com] ss-GB #10"
+      - "🇬🇧[openproxylist.com] ss-GB #11"
+      - "🇩🇪 德国 09"
+      - "伊朗 V2CROSS.COM"
+      - "🇩🇪 德国 | DEU #2"
+      - "🇩🇪 德国 | DEU #3"
+      - "🇩🇪 德国 | DEU #4"
+      - "🇫🇷 法国 | FRA"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱[openproxylist.com] ss-NL #4"
+      - "🇫🇷[openproxylist.com] ss-FR #3"
+      - "🇩🇪 德国 03"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇩🇪 德国 05"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
-      - "🇮🇸[openproxylist.com] ss-IS"
-      - "🇳🇱 荷兰 09"
-      - "🇫🇷 法国 09"
-      - "美国+华盛顿Cogent通信公司"
-      - "🇭🇰 香港 | HKG #2"
-      - "🇱🇰[openproxylist.com] ss-LK"
-      - "🇬🇧[openproxylist.com] ss-GB #8"
-      - "电报群：t.me/vvkj11"
-      - "🇪🇪[openproxylist.com] ss-EE"
-      - "🇬🇧[openproxylist.com] ss-GB #9"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
+      - "伊朗 V2CROSS.COM #2"
+      - "🇩🇪 德国 | DEU #5"
+      - "🇩🇪 德国 | DEU #6"
+      - "🇫🇷 法国 | FRA #2"
+      - "🇳🇱 荷兰 | NLD #2"
+      - "🇩🇪[openproxylist.com] ss-DE"
+      - "🇫🇷[openproxylist.com] ss-FR #4"
       - "🇫🇷[openproxylist.com] ss-FR #5"
       - "🇫🇷[openproxylist.com] ss-FR #6"
       - "🇫🇷[openproxylist.com] ss-FR #7"
-      - "🇫🇷 法国 04"
-      - "🇫🇷 法国 | FRA"
-      - "🇩🇪[openproxylist.com] vmess-DE"
-      - "🇪🇬[openproxylist.com] vmess-EG"
       - "🇫🇷[openproxylist.com] ss-FR #8"
       - "🇫🇷[openproxylist.com] ss-FR #9"
-      - "🇪🇸 西班牙 | ESP"
+      - "🇫🇷[openproxylist.com] ss-FR #10"
+      - "@Alirewa-S1-24"
+      - "@Alirewa-S1-93"
+      - "🇩🇪 德国 12"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1..."
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
+      - "电报群：t.me/vvkj11"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #9"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
+      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🇬🇧 英国 06"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1..."
+      - "🇩🇪[openproxylist.com] vmess-DE"
+      - "🇩🇪[openproxylist.com] ss-DE #3"
+      - "🇩🇪[openproxylist.com] ss-DE #4"
+      - "🇩🇪[openproxylist.com] ss-DE #5"
+      - "🇩🇪[openproxylist.com] ss-DE #6"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
   - name: "自动测速"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -3451,34 +3474,18 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "🇺🇸 美国 | USA"
-      - "@Alirewa-S1-36"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
-      - "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
-      - "@Hope_Net-join-us-on-Telegram"
-      - "@V2ray_Alpha-54"
-      - "@v2rayland02🌐"
-      - "[🛜]"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
-      - "TelegramID(@Outline_Vpn)+261"
-      - "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
-      - "@Hope_Net-join-us-on-Telegram #2"
-      - "@vless_vmess"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
-      - "JP VLESS-27 | free-nodes"
-      - "🇩🇪 德国 | DEU"
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "@Alirewa-S1-12"
-      - "@Alirewa-S1-14"
       - "@Alirewa-S1-17"
-      - "@Alirewa-S1-19"
-      - "@Alirewa-S1-33"
-      - "@Hope_Net-join-us-on-Telegram #3"
+      - "@v2naptv+🇳🇴"
+      - "🇺🇸 美国 | USA #2"
+      - "美国+CloudFlare节点"
+      - "美国+CloudFlare节点 #2"
+      - "🇺🇸[openproxylist.com] ss-US"
+      - "🇺🇸[openproxylist.com] vless-US"
+      - "@Alirewa-S1-11"
+      - "@Alirewa-S1-15"
+      - "@Alirewa-S1-31"
+      - "@Hope_Net-join-us-on-Telegram"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.242.236:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.24.196.20:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.95:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.71:443"
@@ -3487,37 +3494,40 @@ proxy-groups:
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.243:8443"
       - "🔒 VL-WS-NONE 🏴‍☠️ NA-172.67.217.107:8880"
       - "🔒 VL-WS-NA 🏴‍☠️ NA-104.17.27.22:80"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.66.93:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.190.131:8443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.178.127:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.179.196:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
-      - "TelegramID(@Outline_Vpn)+265"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
+      - "🔒 VL-WS-TLS 🇺🇸 US-161.145.150.11:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.227.60:443"
       - "⚜️24@oneclickvpnkeys"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.149.244:443"
-      - "@Hope_Net-join-us-on-Telegram #4"
+      - "@Hope_Net-join-us-on-Telegram #2"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.231:8443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.143.18:443"
-      - "@Hope_Net-join-us-on-Telegram #5"
-      - "@Hope_Net-join-us-on-Telegram #6"
+      - "@Hope_Net-join-us-on-Telegram #3"
       - "TelegramID(@Outline_Vpn)+260"
-      - "TelegramID(@Outline_Vpn)+265 #2"
+      - "TelegramID(@Outline_Vpn)+265"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.96.6:2096"
-      - "@Hope_Net-join-us-on-Telegram #7"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.64.146.118:8443"
       - "⚕️23@oneclickvpnkeys"
       - "@Capital_NET"
       - "TELEGRAM-anotherme_night---#TELEGRAM-ano"
+      - "@V_2rayngVpn"
+      - "@VPNSSHOCEAN"
+      - "ConfigV2RayNG"
       - "@ConfigV2RayNG👈🏻👈🏻سرورجدید"
+      - "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
       - "@icv2ray"
       - "@IRAN_V2RAY1"
       - "vless"
       - "🇳🇱+Nederland+|+@v2naptv"
+      - "@V2ray_Alpha-54"
       - "vless #2"
       - "vless #3"
-      - "🇺🇸@v2rayngvpn_1"
+      - "@v2rayland02🌐"
       - "@vpnbaz"
       - "🇺🇸�%…"
       - "8"
@@ -3525,38 +3535,39 @@ proxy-groups:
       - "TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASH"
       - "UNITED+STATES+AMERICA"
       - "عضو"
-      - "[🛜] #2"
+      - "[🛜]"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.204.183:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.18:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.98.255:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.16.54.2:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.88.15:443"
       - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.58:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.46.129:443"
-      - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+      - "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.44.166:8443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.191.234:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.111.59:443"
       - "🔒 VL-WS-NA 🏴‍☠️ NA-104.18.7.183:80"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.45.31:8443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.81.120:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.111.38:443"
-      - "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+      - "TelegramID(@Outline_Vpn)+261"
+      - "🔒 VL-WS-NONE 🏴‍☠️ NA-104.17.22.84:80"
       - "🔰49@oneclickvpnkeys"
       - "✅سرورهایبیشتردرکانال:prrofile_purple@✅"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.18.124.80:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.18.21.239:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.135.172:443"
-      - "@Hope_Net-join-us-on-Telegram #8"
+      - "@Hope_Net-join-us-on-Telegram #4"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.47.90:8443"
+      - "@Hope_Net-join-us-on-Telegram #5"
       - "🔒 VL-WS-TLS 🇨🇦 CA-23.227.39.227:443"
       - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2096"
-      - "🇸🇬[www.v2nodes.com] vless-SG-2..."
       - "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #3 #2"
       - "🇸🇬[www.v2nodes.com] vless-SG-1... #4"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL]"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL] #2"
-      - "🇯🇵 Japan, Inzai (Otsuka) | [BL] #3"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL]"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #2"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #3"
@@ -3570,84 +3581,100 @@ proxy-groups:
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #11"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #12"
       - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #13"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #14"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #15"
       - "🇸🇬 Singapore, Singapore (Jurong East) |"
       - "🇸🇬 Singapore, Singapore (Jurong East) | #2"
-      - "@Alirewa-S1-13"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-188.114.99.119:443"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
-      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.20.61.88:443"
-      - "ConfigV2RayNG"
-      - "🇩🇪@AZARBAYJAB1ᯤ++𓈆+(mci)"
-      - "@v2naptv+🇳🇴"
-      - "🔒 VL-WS-NONE 🇺🇸 US-151.101.2.168:80"
       - "🇸🇬 Singapore, Singapore (Jurong East) | #3"
-      - "@V_2rayngVpn"
-      - "@Alirewa-S1-70"
-      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.21.235.164:443"
-      - "@Alirewa-S1-4"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
-      - "@Alirewa-S1-55"
-      - "@Alirewa-S1-62"
-      - "@VPNSSHOCEAN"
-      - "🇺🇸 美国 03"
-      - "🇺🇸US_2|1.7MB/s"
-      - "@Alirewa-S1-65"
-      - "US VLESS-58 | free-nodes"
-      - "🇺🇸[openproxylist.com] ss-US"
-      - "🇺🇸[openproxylist.com] ss-US #2"
-      - "🇺🇸[openproxylist.com] ss-US #3"
-      - "瑞典+V2CROSS.COM"
-      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [ #2"
+      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | ["
+      - "🇩🇪 德国 | DEU"
+      - "🇸🇬[openproxylist.com] vless-SG"
+      - "@Alirewa-S1-12"
+      - "@Alirewa-S1-34"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.26.7.5:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.19.189.243:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.223.232:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-104.17.75.210:443"
+      - "@Hope_Net-join-us-on-Telegram #6"
+      - "@Hope_Net-join-us-on-Telegram #7"
+      - "🇺🇸@v2rayngvpn_1"
+      - "🔒 VL-WS-TLS 🇸🇪 SE-185.146.173.59:443"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-162.159.152.2:2053"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.67.73.163:443"
+      - "🔒 VL-GRPC-TLS 🏴‍☠️ NA-104.17.21.178:2096"
+      - "@vless_vmess"
+      - "🇺🇸 美国 | USA #3"
+      - "TelegramID(@Outline_Vpn)+265 #2"
+      - "🇯🇵 Japan, Inzai (Otsuka) | 🌐 | [BL] #16"
       - "🇺🇸 美国 | USA #4"
-      - "@Alirewa-S1-40"
-      - "🇺🇸 美国 12"
       - "🇺🇸 美国 | USA #5"
-      - "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
-      - "🇺🇸[openproxylist.com] ss-US #4"
-      - "🇺🇸 美国 | USA #6"
-      - "@Alirewa-S1-10"
-      - "🇺🇸 美国 | USA #7"
-      - "🇸🇬[www.v2nodes.com] vless-SG-3..."
-      - "🇺🇸[openproxylist.com] ss-US #5"
-      - "🇺🇸[openproxylist.com] ss-US #6"
-      - "@Alirewa-S1-47"
+      - "🇺🇸US_2|1.7MB/s"
+      - "🇺🇸[openproxylist.com] ss-US #2"
+      - "@Alirewa-S1-67"
+      - "🇺🇸[openproxylist.com] ss-US #3"
+      - "@Alirewa-S1-52"
+      - "@Alirewa-S1-62"
       - "🇺🇸[www.v2nodes.com] vless-US-1... #2"
-      - "美国+CloudFlare节点"
+      - "瑞典+V2CROSS.COM"
+      - "[🛜] #2"
+      - "@Alirewa-S1-44"
+      - "🇺🇸[www.v2nodes.com] vless-US-1..."
+      - "🇺🇸 美国 | USA #6"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.213.5:2053"
+      - "@Hope_Net-join-us-on-Telegram #8"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+      - "🇸🇬 Singapore, Singapore (Outram) | 🌐 | [ #2"
+      - "瑞典+V2CROSS.COM #2"
+      - "🔒 VL-WS-TLS 🏴‍☠️ NA-172.66.192.70:443"
+      - "@Alirewa-S1-59"
+      - "🇺🇸[openproxylist.com] ss-US #4"
+      - "@Alirewa-S1-5"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+      - "瑞典+V2CROSS.COM #3"
+      - "🇺🇸[openproxylist.com] ss-US #5"
+      - "@Alirewa-S1-4"
+      - "@Alirewa-S1-6"
+      - "@Alirewa-S1-96"
+      - "🇺🇸[openproxylist.com] ss-US #6"
+      - "瑞典+V2CROSS.COM #4"
+      - "🇭🇰 香港 | HKG"
+      - "🇺🇸[openproxylist.com] ss-US #7"
+      - "🇸🇬[www.v2nodes.com] vless-SG-3..."
+      - "美国+加利福尼亚州洛杉矶QuadraNet数据中心"
+      - "🇺🇸[openproxylist.com] ss-US #8"
+      - "🇺🇸[openproxylist.com] ss-US #9"
+      - "🇺🇸 美国 | USA #7"
+      - "🇺🇸[openproxylist.com] ss-US #10"
+      - "@Alirewa-S1-36"
       - "🇨🇦[openproxylist.com] ss-CA"
+      - "🇨🇦[openproxylist.com] vless-CA"
       - "🇨🇦[openproxylist.com] ss-CA #2"
       - "🇨🇦[openproxylist.com] ss-CA #3"
-      - "🇨🇦[openproxylist.com] vless-CA"
       - "🇨🇦[openproxylist.com] ss-CA #4"
-      - "🇺🇸[www.v2nodes.com] vless-US-1..."
       - "🇨🇦[openproxylist.com] ss-CA #5"
       - "🇨🇦[openproxylist.com] ss-CA #6"
       - "🇨🇦[openproxylist.com] ss-CA #7"
-      - "🇺🇸 美国 | USA #8"
+      - "🇺🇸 美国 | USA 9"
       - "🇨🇦[openproxylist.com] ss-CA #8"
-      - "🇺🇸[openproxylist.com] ss-US #7"
-      - "🇺🇸[openproxylist.com] vmess-US"
-      - "瑞典+V2CROSS.COM #2"
-      - "RU VLESS-45 | free-nodes"
-      - "🇺🇸[openproxylist.com] ss-US #8"
-      - "🇺🇸[openproxylist.com] ss-US #9"
-      - "🇺🇸[openproxylist.com] ss-US #10"
-      - "🇭🇰 香港 | HKG"
-      - "🇩🇪 德国 | DEU #2"
-      - "@Alirewa-S1-93"
-      - "🇭🇰[openproxylist.com] vmess-HK"
-      - "🇭🇰 香港 | HKG 2"
-      - "🇨🇦 加拿大 09"
-      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
-      - "🇺🇸[openproxylist.com] vmess-US #2"
-      - "@Alirewa-S1-45"
-      - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
+      - "🇺🇸 美国 12"
       - "🇺🇸[openproxylist.com] ss-US #11"
+      - "🇺🇸 美国 | USA #8"
+      - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
       - "🇺🇸[openproxylist.com] ss-US #12"
-      - "瑞典+V2CROSS.COM #3"
+      - "🇭🇰 香港 | HKG 2"
+      - "🇭🇰 香港 | HKG 4"
+      - "🇨🇦[www.v2nodes.com] vless-CA-1..."
+      - "🇺🇸[openproxylist.com] vmess-US"
+      - "🇨🇦 加拿大 09"
+      - "@Alirewa-S1-1"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+      - "@Alirewa-S1-90"
+      - "🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+      - "请加电报群防止失联"
       - "🇯🇵[openproxylist.com] ss-JP"
+      - "🏳[openproxylist.com] ss"
       - "🇯🇵[openproxylist.com] ss-JP #2"
+      - "🇯🇵 日本 11"
       - "🇯🇵[openproxylist.com] ss-JP #3"
       - "🇯🇵[openproxylist.com] ss-JP #4"
       - "🇯🇵[openproxylist.com] ss-JP #5"
@@ -3660,95 +3687,91 @@ proxy-groups:
       - "🇯🇵[openproxylist.com] ss-JP #12"
       - "🇯🇵[openproxylist.com] ss-JP #13"
       - "🇯🇵[openproxylist.com] ss-JP #14"
-      - "请加电报群防止失联"
-      - "@Alirewa-S1-92"
       - "🇯🇵[openproxylist.com] ss-JP #15"
       - "🇯🇵[openproxylist.com] ss-JP #16"
       - "🇯🇵[openproxylist.com] ss-JP #17"
+      - "🇯🇵 日本 12"
+      - "🇯🇵 日本 16"
+      - "🏳[openproxylist.com] ss #2"
       - "🇯🇵[openproxylist.com] ss-JP #18"
       - "🇯🇵[openproxylist.com] ss-JP #19"
       - "🇯🇵[openproxylist.com] ss-JP #20"
-      - "🇯🇵[openproxylist.com] ss-JP #21"
-      - "🇯🇵[openproxylist.com] ss-JP #22"
-      - "🇯🇵[openproxylist.com] ss-JP #23"
-      - "🇯🇵[openproxylist.com] ss-JP #24"
-      - "@Alirewa-S1-78"
-      - "🇩🇪 德国 12"
+      - "🇯🇵 日本 05"
+      - "🇯🇵 Japan, Minoh (Saitoaokita) | 🌐 | [BL]"
+      - "🇬🇧 英国 | GBR"
       - "🇬🇧[openproxylist.com] ss-GB"
       - "🇬🇧[openproxylist.com] ss-GB #2"
-      - "🇬🇧[openproxylist.com] ss-GB #3"
       - "🇬🇧 英国 02"
-      - "🇬🇧 英国 08"
-      - "🇩🇪 德国 09"
-      - "🇬🇧 英国 | GBR"
+      - "🇬🇧 英国 | GBR #2"
+      - "🇬🇧[openproxylist.com] ss-GB #3"
       - "🇬🇧[openproxylist.com] ss-GB #4"
+      - "🇬🇧 英国 08"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1..."
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #3"
       - "🇬🇧[openproxylist.com] ss-GB #5"
       - "🇬🇧[openproxylist.com] ss-GB #6"
       - "🇬🇧[openproxylist.com] ss-GB #7"
-      - "🇬🇧[www.v2nodes.com] vless-GB-1..."
-      - "🇬🇧 英国 | GBR #2"
-      - "🇩🇪 德国 | DEU #3"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
-      - "🇳🇿[openproxylist.com] ss-NZ"
-      - "🇩🇪 德国 | DEU #4"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1..."
-      - "🇩🇪 德国 | DEU #5"
-      - "🇩🇪 德国 | DEU #6"
-      - "🇪🇸[openproxylist.com] ss-ES"
-      - "🇪🇸[openproxylist.com] ss-ES #2"
-      - "🇪🇸[openproxylist.com] ss-ES #3"
-      - "🇪🇸[openproxylist.com] ss-ES #4"
-      - "🇪🇸[openproxylist.com] ss-ES #5"
-      - "🇪🇸[openproxylist.com] ss-ES #6"
-      - "🇭🇰[openproxylist.com] ss-HK"
-      - "🇪🇸 西班牙 03"
-      - "🇫🇷[www.v2nodes.com] vless-FR-1... #3"
-      - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
-      - "美国 加州"
-      - "🇩🇪 德国 | DEU #7"
-      - "🇷🇺[openproxylist.com] vmess-RU"
-      - "🇩🇪[openproxylist.com] ss-DE"
-      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🇬🇧[openproxylist.com] ss-GB #8"
+      - "🇬🇧[openproxylist.com] ss-GB #9"
+      - "🇬🇧 英国 04"
       - "🇳🇱[openproxylist.com] ss-NL"
       - "🇫🇷[openproxylist.com] ss-FR"
-      - "🇩🇪 德国 05"
-      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
-      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
-      - "美国 加州 #2"
-      - "伊朗 V2CROSS.COM"
-      - "🇩🇪 德国 | DEU #8"
-      - "🇩🇪 德国 | DEU #9"
+      - "停止更新，进群重新获取订阅"
       - "🇳🇱[openproxylist.com] ss-NL #2"
-      - "🇩🇪[openproxylist.com] ss-DE #3"
-      - "🇫🇷[openproxylist.com] ss-FR #2"
-      - "🇫🇷[openproxylist.com] ss-FR #3"
-      - "🇫🇷[openproxylist.com] ss-FR #4"
-      - "🇬🇧 英国 04"
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
       - "🇳🇱[openproxylist.com] ss-NL #3"
-      - "🇬🇧[openproxylist.com] vless-GB"
-      - "免费VPN：tt.vg/FJOE2Mm"
+      - "🇧🇪[openproxylist.com] ss-BE"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
+      - "🇬🇧[www.v2nodes.com] vless-GB-1... #2"
+      - "🏳[www.v2nodes.com] vless"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
+      - "🇫🇷[openproxylist.com] ss-FR #2"
+      - "🇲🇩[openproxylist.com] ss-MD"
+      - "🇬🇧[openproxylist.com] ss-GB #10"
+      - "🇬🇧[openproxylist.com] ss-GB #11"
+      - "🇩🇪 德国 09"
+      - "伊朗 V2CROSS.COM"
+      - "🇩🇪 德国 | DEU #2"
+      - "🇩🇪 德国 | DEU #3"
+      - "🇩🇪 德国 | DEU #4"
+      - "🇫🇷 法国 | FRA"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇳🇱[openproxylist.com] ss-NL #4"
+      - "🇫🇷[openproxylist.com] ss-FR #3"
+      - "🇩🇪 德国 03"
+      - "🇷🇺 俄罗斯 | RUS"
+      - "🇩🇪 德国 05"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
-      - "🇮🇸[openproxylist.com] ss-IS"
-      - "🇳🇱 荷兰 09"
-      - "🇫🇷 法国 09"
-      - "美国+华盛顿Cogent通信公司"
-      - "🇭🇰 香港 | HKG #2"
-      - "🇱🇰[openproxylist.com] ss-LK"
-      - "🇬🇧[openproxylist.com] ss-GB #8"
-      - "电报群：t.me/vvkj11"
-      - "🇪🇪[openproxylist.com] ss-EE"
-      - "🇬🇧[openproxylist.com] ss-GB #9"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
+      - "伊朗 V2CROSS.COM #2"
+      - "🇩🇪 德国 | DEU #5"
+      - "🇩🇪 德国 | DEU #6"
+      - "🇫🇷 法国 | FRA #2"
+      - "🇳🇱 荷兰 | NLD #2"
+      - "🇩🇪[openproxylist.com] ss-DE"
+      - "🇫🇷[openproxylist.com] ss-FR #4"
       - "🇫🇷[openproxylist.com] ss-FR #5"
       - "🇫🇷[openproxylist.com] ss-FR #6"
       - "🇫🇷[openproxylist.com] ss-FR #7"
-      - "🇫🇷 法国 04"
-      - "🇫🇷 法国 | FRA"
-      - "🇩🇪[openproxylist.com] vmess-DE"
-      - "🇪🇬[openproxylist.com] vmess-EG"
       - "🇫🇷[openproxylist.com] ss-FR #8"
       - "🇫🇷[openproxylist.com] ss-FR #9"
-      - "🇪🇸 西班牙 | ESP"
+      - "🇫🇷[openproxylist.com] ss-FR #10"
+      - "@Alirewa-S1-24"
+      - "@Alirewa-S1-93"
+      - "🇩🇪 德国 12"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1..."
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1... #4"
+      - "电报群：t.me/vvkj11"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #9"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #10"
+      - "🇩🇪[openproxylist.com] ss-DE #2"
+      - "🇬🇧 英国 06"
+      - "🇳🇱[www.v2nodes.com] vless-NL-1..."
+      - "🇩🇪[openproxylist.com] vmess-DE"
+      - "🇩🇪[openproxylist.com] ss-DE #3"
+      - "🇩🇪[openproxylist.com] ss-DE #4"
+      - "🇩🇪[openproxylist.com] ss-DE #5"
+      - "🇩🇪[openproxylist.com] ss-DE #6"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
 rules:
   - MATCH,TG灵风-免费节点
