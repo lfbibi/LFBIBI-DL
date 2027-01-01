@@ -2,16 +2,16 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 96,
+    "ss": 98,
     "trojan": 13,
-    "vless": 176,
-    "vmess": 15
+    "vless": 173,
+    "vmess": 16
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
       "fetched": 8,
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "free-nodes/v2rayfree",
@@ -64,5 +64,5 @@
       "kept": 17
     }
   ],
-  "updated_at": "2027-01-01T19:25:11Z"
+  "updated_at": "2027-01-01T20:16:22Z"
 }
