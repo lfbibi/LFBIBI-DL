@@ -2,16 +2,16 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 88,
-    "trojan": 10,
-    "vless": 177,
-    "vmess": 25
+    "ss": 84,
+    "trojan": 11,
+    "vless": 178,
+    "vmess": 27
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
-      "fetched": 10,
-      "kept": 10
+      "fetched": 9,
+      "kept": 7
     },
     {
       "source": "free-nodes/v2rayfree",
@@ -26,7 +26,7 @@
     {
       "source": "roosterkid/openproxylist",
       "fetched": 150,
-      "kept": 142
+      "kept": 143
     },
     {
       "source": "Alirewa/V2ray-Configs",
@@ -36,7 +36,7 @@
     {
       "source": "haiwanai/free-nodes",
       "fetched": 113,
-      "kept": 25
+      "kept": 24
     },
     {
       "source": "freenodess/freenodess",
@@ -64,5 +64,5 @@
       "kept": 21
     }
   ],
-  "updated_at": "2027-01-01T21:14:15Z"
+  "updated_at": "2027-01-01T22:14:11Z"
 }
