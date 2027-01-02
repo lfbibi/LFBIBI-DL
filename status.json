@@ -2,16 +2,16 @@
   "ok": true,
   "count": 300,
   "protocols": {
-    "ss": 79,
-    "trojan": 14,
-    "vless": 189,
+    "ss": 81,
+    "trojan": 16,
+    "vless": 185,
     "vmess": 18
   },
   "sources": [
     {
       "source": "Pawdroid/Free-servers",
-      "fetched": 9,
-      "kept": 9
+      "fetched": 11,
+      "kept": 11
     },
     {
       "source": "free-nodes/v2rayfree",
@@ -36,7 +36,7 @@
     {
       "source": "haiwanai/free-nodes",
       "fetched": 113,
-      "kept": 23
+      "kept": 24
     },
     {
       "source": "freenodess/freenodess",
@@ -46,7 +46,7 @@
     {
       "source": "chengaopan/AutoMergePublicNodes",
       "fetched": 150,
-      "kept": 60
+      "kept": 61
     },
     {
       "source": "free18/v2ray",
@@ -64,5 +64,5 @@
       "kept": 29
     }
   ],
-  "updated_at": "2027-01-02T08:25:14Z"
+  "updated_at": "2027-01-02T09:16:49Z"
 }
